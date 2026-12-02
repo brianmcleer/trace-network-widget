@@ -1,7 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: npm
-    directory: "/whats-new"
+    directory: "/trace-network"
     schedule:
       interval: weekly
       day: monday
