@@ -37,7 +37,8 @@ service's `TraceNetworkServer/trace` endpoint itself.
 - A trace network published to ArcGIS Enterprise in one feature service
   with all of its layers, branch versioned, topology enabled.
 
-**Esri Community post:** coming soon (link added after the first release).
+**Esri Community post:**
+https://community.esri.com/en/discussion/1722637/trace-network-widget-for-experience-builder
 
 **Questions, bugs, ideas:** open an issue at
 https://github.com/brianmcleer/trace-network-widget/issues
