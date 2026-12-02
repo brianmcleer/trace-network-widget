@@ -15,6 +15,8 @@ for (const [file, expected] of Object.entries(preserved)) {
     assert.equal(hash, expected)
   })
 }
+const escapeRegExp = (s) => s.replace(/[\\^$.*+?()[\]{}|]/g, '\\$&')
+
 test('manifest, package and both npm lock version fields agree', () => {
   const json = file => JSON.parse(read(file))
   const manifest = json('manifest.json'), pkg = json('package.json'), lock = json('package-lock.json')
@@ -29,8 +31,8 @@ test('manifest, package and both npm lock version fields agree', () => {
   assert.equal(pkg.license, 'Apache-2.0')
   assert.deepEqual(pkg.dependencies, {})
   assert.ok(['exb-widget', 'experience-builder', 'exb'].every(k => pkg.keywords.includes(k)))
-  assert.match(read('CHANGELOG.md'), new RegExp(`## ${pkg.version.replace(/\./g, '\\.')} `))
-  assert.match(read('src/runtime/widget.tsx'), new RegExp(`^// VERSION: ${pkg.version.replace(/\./g, '\\.')} `))
+  assert.match(read('CHANGELOG.md'), new RegExp(`## ${escapeRegExp(pkg.version)} `))
+  assert.match(read('src/runtime/widget.tsx'), new RegExp(`^// VERSION: ${escapeRegExp(pkg.version)} `))
 })
 test('Emotion JSX compiler settings remain automatic, not classic', () => {
   const config = ts.parseConfigFileTextToJson('tsconfig.json', read('tsconfig.json')).config
