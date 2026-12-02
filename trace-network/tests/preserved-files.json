@@ -1,0 +1,7 @@
+{
+  "src/runtime/theme.ts": "770c10b409ecc967eafe9e0744a1f4a759f05b834b8494aa4d9452bd43dc2ade",
+  "src/runtime/components/HelpPopup.tsx": "bf25e9d01b185c5f2b582a1a1cc3d028ffb1446955f4f9885871ad7661bede06",
+  "src/runtime/components/FirstRunHint.tsx": "c32f89f08661eb6f70f1b5be6ec32d0fb8ad341ec00c7d1c2bb147e899a20d0b",
+  "src/shared/beacon.ts": "7c27fdad1ac5157cc4647ffb7acba6d0d30302c4342db4b4383c96fb0db5eddf",
+  "src/exb-editor-shims.d.ts": "423cdd0e8c672f7a475b6fcb11f3d502041277121a1b570c0e9166caa7d09e8f"
+}

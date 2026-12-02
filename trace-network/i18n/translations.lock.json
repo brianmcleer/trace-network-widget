@@ -1,0 +1,2300 @@
+{
+  "version": 2,
+  "generator": "exb-i18n-kit",
+  "parts": {
+    "runtime": {
+      "en": "3021694e4420",
+      "keys": 114,
+      "hashes": {
+        "_widgetLabel": "6a7fc451c187",
+        "tabInputs": "bbcf64a3a280",
+        "tabResults": "612e12d29278",
+        "traceTypes": "dd0770b635ce",
+        "traceTypesPlaceholder": "7cebfbc47a2e",
+        "startingPoints": "baf9c4c2e1af",
+        "startingPointsHint": "d9e27268f391",
+        "barriers": "6e074a5aa732",
+        "barriersHint": "ffecc1a2b558",
+        "addPoint": "81cb216b9f68",
+        "clickToAdd": "20a6e64be1fa",
+        "stopAdding": "ac7b2152b35a",
+        "removePoint": "c80bfe5bbc3a",
+        "clearPoints": "4100ef4df528",
+        "runTrace": "b1b392607dea",
+        "resetInputs": "44c57abd888a",
+        "needTraceType": "9caf2adf54e9",
+        "needStartingPoint": "ae9bf7496319",
+        "typeIsolation": "e179131b7e68",
+        "typeIsolationDesc": "16b35a51c5da",
+        "typeConnected": "c2f9b7b4897f",
+        "typeConnectedDesc": "9bdbacc854e7",
+        "typeConnectedValves": "dbf8586dbb39",
+        "typeConnectedValvesDesc": "1358d787ba0c",
+        "needService": "eab2c73c5ddf",
+        "needMap": "48c2b5285a0c",
+        "needMode": "684e8cb3a00d",
+        "noResults": "f8082aa9607e",
+        "resultSummaryIsolation": "efbfbab8f247",
+        "resultSummaryConnected": "40e8cfeb8a32",
+        "featureCounts": "3c28ff5d6a86",
+        "layerPipes": "785af2a4ad3c",
+        "layerValves": "076890fea10d",
+        "layerSources": "95f9186df66a",
+        "layerOther": "d5f26d5b4723",
+        "closeHeading": "9c982ad070f6",
+        "valvesHeading": "d4bbcecc5db2",
+        "notNeededCount": "db00b6e64993",
+        "copyList": "105c19e20f78",
+        "listCopied": "75bee372966c",
+        "copyFailed": "57db86ef8850",
+        "clearResults": "389a5f3a4c03",
+        "zoomToResults": "710f5f3be7e4",
+        "zoomToValve": "87bd3bf76124",
+        "noValves": "2c0b92f0b9b3",
+        "noValvesNoSource": "eaafee2db5d7",
+        "notFed": "3d80e028a939",
+        "sourceInside": "0feefea0122b",
+        "noSourceLayer": "eae7d477290d",
+        "dirtyAreas": "4f71a112fff0",
+        "checkFirst": "a8d54fd154c3",
+        "working": "58e686ad2533",
+        "loadingData": "b1592a8649bf",
+        "statusNoFeature": "ca8afcf0b53d",
+        "statusAlreadyAdded": "204012f35492",
+        "statusAdded": "ef37e325b76b",
+        "statusDone": "a992cf980c52",
+        "statusCleared": "b19ba92cb6d4",
+        "errorTrace": "66e32cf8f8f1",
+        "errorData": "b04e7eca76f8",
+        "layerLines": "45a90b19ab5c",
+        "layerPoints": "f3c446261244",
+        "layerFlags": "ee3976fa5277",
+        "legendStart": "79a43d7ed78f",
+        "legendBarrier": "10c02649e226",
+        "legendDry": "48f782c80401",
+        "legendConnected": "c2f9b7b4897f",
+        "legendClose": "3af771621e2a",
+        "legendValve": "986d2de2ea6d",
+        "helpTitle": "c47ae15370cf",
+        "close": "bbfa773e5a63",
+        "helpIntro": "2aea71d13953",
+        "helpSearchPlaceholder": "18fa283c039e",
+        "helpNoMatches": "ae4407ee259a",
+        "helpAnd": "cffa50a32cb1",
+        "firstRunTitle": "b81f2e17e001",
+        "firstRunBody": "45ce3eb9605c",
+        "firstRunHelpLink": "2447dd6134ea",
+        "firstRunDismiss": "70afe9eff3f2",
+        "helpStartTitle": "54acc2806d4d",
+        "helpStart1": "37534b60a7d5",
+        "helpStart2": "209699fcc7dd",
+        "helpStart3": "b103dfba7cf2",
+        "helpStart4": "b08b2296543b",
+        "helpTypesTitle": "51f250c13ce5",
+        "helpTypesIntro": "11429d1ef208",
+        "helpTypeIsolation": "ecf6084a7685",
+        "helpTypeIsolation2": "8a5a9c9531bb",
+        "helpTypeConnected": "7979b8f2f4d8",
+        "helpTypeConnectedValves": "d876325d81b5",
+        "helpPointsTitle": "57be8358acdd",
+        "helpPoints1": "764daf410efc",
+        "helpPoints2": "44dac564151e",
+        "helpPoints3": "b3cd565f06eb",
+        "helpPoints4": "f63a47345dd6",
+        "helpPoints5": "6c683ffd6220",
+        "helpResultTitle": "0d386984df73",
+        "helpResult1": "642cd2a32612",
+        "helpResultIsolation": "df141be226ef",
+        "helpResult2": "c7804eb60fe1",
+        "helpResultCopy": "663e0421fdc9",
+        "helpResult3": "fa02071c3ac9",
+        "helpResultConditional": "49a023730231",
+        "helpTroubleTitle": "fd2c4e1fdd8d",
+        "helpTroubleNoPipe": "d6bd27190786",
+        "helpTroubleNotFed": "72271e2e01fa",
+        "helpTroubleWrong": "1e59baaff1cf",
+        "helpTroubleError": "34c1b04fd730",
+        "helpTroubleSetup": "9f354d6e2f3e",
+        "helpTroubleContact": "a63b05089f49",
+        "helpTipsTitle": "4cf1b54b003a",
+        "helpTips1": "dcc0a3598001",
+        "helpTips2": "7395100e3c88",
+        "helpTips3": "2a94316f418a"
+      },
+      "locales": {
+        "ar": {
+          "file": "127ac901464d",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "متصل",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "زوم النتائج",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "زوم {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "متصل",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "bg": {
+          "file": "9b1bb89ee0c7",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Свързани",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Увеличаване на резултатите",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Увеличаване до {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Свързани",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "bs": {
+          "file": "148bd657180d",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 3,
+            "stale": 0,
+            "missing": 93
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Uvećaj na rezultate",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "legendConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "ca": {
+          "file": "296a6263b24e",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Connectat",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom als resultats",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom a {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Connectat",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "cs": {
+          "file": "7a368932e820",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Připojeno",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Přiblížit k výsledkům",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Přiblížit {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Připojeno",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "da": {
+          "file": "adae66ff3ca1",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Forbundet",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom til resultater",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom til {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Forbundet",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "de": {
+          "file": "24cd35c0e89d",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Verbunden",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom auf Ergebnisse",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom bis {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Verbunden",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "el": {
+          "file": "0c501cf769bb",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Σύνδεση",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Εστίαση στα αποτελέσματα",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Εστίαση σε {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Σύνδεση",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "es": {
+          "file": "83b09fc26a83",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Conectado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom a resultados",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom a {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Conectado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "et": {
+          "file": "19bd090dc44e",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Ühendatud",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Tulemuste suurendamine",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Suurenda {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Ühendatud",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "fi": {
+          "file": "d78b05c3f831",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Yhdistetty",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Lähennä tuloksiin",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Lähennä {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Yhdistetty",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "fr": {
+          "file": "c81cf90892f5",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Connecté",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom sur les résultats",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom sur {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Connecté",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "he": {
+          "file": "515655ff26d3",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "מחובר",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "זום לתוצאות",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "זום {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "מחובר",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "hr": {
+          "file": "148bd657180d",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 3,
+            "stale": 0,
+            "missing": 93
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Uvećaj na rezultate",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "legendConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "hu": {
+          "file": "9cf5915ece70",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Csatlakozás",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Nagyítás az eredményekre",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Nagyítás {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Csatlakozás",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "id": {
+          "file": "19d698e9b1f8",
+          "counts": {
+            "esri": 16,
+            "esri-check": 2,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Terhubung",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Perbesar ke hasil",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Perbesar ke {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Terhubung",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "it": {
+          "file": "25401bdf4be1",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Collegato",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom sui risultati",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom a {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Collegato",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "ja": {
+          "file": "514d722d73d9",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "コネクテッド",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "結果のズーム",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "ズームする {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "コネクテッド",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "ko": {
+          "file": "c9e35ac2ec68",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "연결하기",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "검색 결과",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "줌에서 {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "연결하기",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "lt": {
+          "file": "450eb3e62fbf",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Prisijungta",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Priartinti rezultatus",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Padidinti iki {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Prisijungta",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "lv": {
+          "file": "3dd24caba4c4",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Savienots",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Palielināt uz rezultātiem",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Palielināt uz {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Savienots",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "no": {
+          "file": "87e502c1113f",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Tilkoblet",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom til resultater",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom til {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Tilkoblet",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "nl": {
+          "file": "d4c7e984c0b3",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Verbonden",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Naar resultaten zoomen",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoomen naar {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Verbonden",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "pl": {
+          "file": "0cfd303c7f3a",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Połączone",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Powiększenie wyników",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Powiększ {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Połączone",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "pt-br": {
+          "file": "72ad65d361a7",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Conectado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom para resultados",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom para {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Conectado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "pt-pt": {
+          "file": "829e54d57b57",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Ligado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Ampliar os resultados",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Ampliar para {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Ligado",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "ro": {
+          "file": "9f0db909bb30",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Conectat",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Mărește la rezultate",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Măreşte la {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Conectat",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "ru": {
+          "file": "8b45588a7b7c",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "подключенный",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Зум для результатов",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Зум для {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "подключенный",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "sk": {
+          "file": "f2c0b9f456f5",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Pripojený",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Priblížiť k výsledkom",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Priblížiť {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Pripojený",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "sl": {
+          "file": "cc5a06fdac39",
+          "counts": {
+            "esri": 17,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Povezan",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Povečaj na rezultate",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Povečaj {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Povezan",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "sr": {
+          "file": "8ff68adbe74b",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zumiraj na rezultate",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zumiraj na {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Spojen",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "sv": {
+          "file": "dffd3f732fba",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Ansluten",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Zoom till resultat",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zooma till {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Ansluten",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "th": {
+          "file": "cb8804c59632",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "เชื่อมต่อแล้ว",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "ปรับขนาดผลลัพธ์",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "ย่อ/ ขยาย {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "เชื่อมต่อแล้ว",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "tr": {
+          "file": "61f4bd39236c",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Connected",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Sonuçlar için Zoom",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zoom'a {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Connected",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "zh-cn": {
+          "file": "86bf4ae2401c",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "已连接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "缩放到结果",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "缩放到 {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "已连接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "uk": {
+          "file": "dc87079aeafc",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Зв'язатися",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Зомбі до результатів",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Зомбі до {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Зв'язатися",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "vi": {
+          "file": "e581a56e634d",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "Đã kết nối",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "Phóng to kết quả",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Phóng to {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "Đã kết nối",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "zh-hk": {
+          "file": "538d222f9a3c",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "已連接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "縮放到結果",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "放大到 {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "已連接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        },
+        "zh-tw": {
+          "file": "538d222f9a3c",
+          "counts": {
+            "esri": 18,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 4,
+            "stale": 0,
+            "missing": 92
+          },
+          "entries": {
+            "typeConnected": {
+              "t": "已連接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            },
+            "zoomToResults": {
+              "t": "縮放到結果",
+              "src": "machine",
+              "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "放大到 {label}",
+              "src": "machine",
+              "h": "87bd3bf76124"
+            },
+            "legendConnected": {
+              "t": "已連接",
+              "src": "machine",
+              "h": "c2f9b7b4897f"
+            }
+          }
+        }
+      }
+    },
+    "setting": {
+      "en": "e722d31feb62",
+      "keys": 29,
+      "hashes": {
+        "mapSection": "ab478f3efc84",
+        "selectMap": "df54eae9daa2",
+        "serviceSection": "98e68050f891",
+        "serviceUrl": "205e31373a30",
+        "serviceUrlHint": "b39940e1c579",
+        "serviceUrlBad": "7bf6e284ba96",
+        "readLayers": "3f430a188750",
+        "reading": "48b240d5b755",
+        "readOk": "4acbb0e61e88",
+        "readNoNetwork": "e5da99d3276c",
+        "readFailed": "33b3db4ec02b",
+        "gdbVersion": "2da600bf9404",
+        "gdbVersionHint": "3f2197520811",
+        "layersSection": "f055f18aeadc",
+        "lineLayer": "755a5d9104ce",
+        "valveLayer": "dfa37c839b58",
+        "sourceLayer": "81d015f8461d",
+        "sourceLayerHint": "3653b9387d30",
+        "otherLayers": "8b81dd6195fe",
+        "otherLayersHint": "be9c9f1caca1",
+        "labelField": "b737ba63a448",
+        "labelFieldHint": "6558ac9ebd1e",
+        "toolsSection": "4fa8cc860c52",
+        "enableShutoff": "48c8b45738c3",
+        "enableConnected": "27e22c2cf39a",
+        "enableCopy": "21d271f8be70",
+        "showHelp": "2ef6137cdf20",
+        "telemetry": "4bc6342fac4f",
+        "telemetryHint": "028998452dbd"
+      },
+      "locales": {
+        "ar": {
+          "file": "cc5a5a904d8c",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "الاسم",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "bg": {
+          "file": "3f8c9baecc3e",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Поле на наименованието",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "bs": {
+          "file": "8361a94d43e9",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Polje",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "ca": {
+          "file": "e5fdc67519e8",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Camp de nom",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "cs": {
+          "file": "f9f25b38a0a7",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Název pole",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "da": {
+          "file": "4828b2e3a6d2",
+          "counts": {
+            "esri": 3,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 25
+          },
+          "entries": {
+            "labelField": {
+              "t": "Navnefelt",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "de": {
+          "file": "7d5ebd3ed1ac",
+          "counts": {
+            "esri": 3,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 25
+          },
+          "entries": {
+            "labelField": {
+              "t": "Namefeld",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "el": {
+          "file": "cd46d486a428",
+          "counts": {
+            "esri": 3,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Πεδίο ονόματος",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "es": {
+          "file": "e2b3af3c2c80",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Nombre campo",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "et": {
+          "file": "5b0d8450134f",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Nimeväli",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "fi": {
+          "file": "93644109b715",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Nimikenttä",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "fr": {
+          "file": "cbc6ed167f82",
+          "counts": {
+            "esri": 3,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 25
+          },
+          "entries": {
+            "labelField": {
+              "t": "Champ Nom",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "he": {
+          "file": "e8df16ad9c6d",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "שם שדה",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "hr": {
+          "file": "6da870e88cfd",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Polje imena",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "hu": {
+          "file": "62461e50eacc",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Név mező",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "id": {
+          "file": "1889a5e837d3",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "ruas nama",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "it": {
+          "file": "bda8160f37d0",
+          "counts": {
+            "esri": 3,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Nome campo",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "ja": {
+          "file": "97fabba8990f",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "名前 分野",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "ko": {
+          "file": "5c84198faa22",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "이름 분야",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "lt": {
+          "file": "36495e96a914",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Pavadinimas",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "lv": {
+          "file": "ca77598a1a35",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Nosaukums",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "no": {
+          "file": "3d4cb2855368",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Navnfelt",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "nl": {
+          "file": "ab912fadf3bb",
+          "counts": {
+            "esri": 2,
+            "esri-check": 1,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 25
+          },
+          "entries": {
+            "labelField": {
+              "t": "Naamveld",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "pl": {
+          "file": "49cb9a8a7b84",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Pole nazwy",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "pt-br": {
+          "file": "2224d2629dfc",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Campo de nomes.",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "pt-pt": {
+          "file": "478e997c1b45",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Campo de nomes",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "ro": {
+          "file": "295bb77b58cd",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Câmp de nume",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "ru": {
+          "file": "439cfba26ddc",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Название поля",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "sk": {
+          "file": "baf6d35ad2a3",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Názov poľa",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "sl": {
+          "file": "105922ea7eb7",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Imeno",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "sr": {
+          "file": "4fb7c23d3db2",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Polje imena",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "sv": {
+          "file": "7b7156e09c28",
+          "counts": {
+            "esri": 3,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 25
+          },
+          "entries": {
+            "labelField": {
+              "t": "Namnfält",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "th": {
+          "file": "b8b146644af5",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "ช่องข้อมูลชื่อ",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "tr": {
+          "file": "e42a150f01ce",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Name field",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "zh-cn": {
+          "file": "1ac5df2208fc",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "名称字段",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "uk": {
+          "file": "7762926bec92",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Назва поля",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "vi": {
+          "file": "914a81009171",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "Tên trường",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "zh-hk": {
+          "file": "fac3c3e81669",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "名稱字段",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        },
+        "zh-tw": {
+          "file": "fac3c3e81669",
+          "counts": {
+            "esri": 4,
+            "esri-check": 0,
+            "community": 0,
+            "manual": 0,
+            "existing": 0,
+            "machine": 1,
+            "stale": 0,
+            "missing": 24
+          },
+          "entries": {
+            "labelField": {
+              "t": "名稱字段",
+              "src": "machine",
+              "h": "b737ba63a448"
+            }
+          }
+        }
+      }
+    }
+  }
+}

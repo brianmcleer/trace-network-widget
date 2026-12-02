@@ -1,0 +1,11 @@
+node_modules/
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.log
+
+# Community attachment zips built by publish-all.ps1 never get committed
+*.zip

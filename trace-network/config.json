@@ -1,0 +1,13 @@
+{
+  "serviceUrl": "",
+  "gdbVersion": "sde.DEFAULT",
+  "lineLayerId": 3,
+  "valveLayerId": 1,
+  "sourceLayerId": 0,
+  "otherLayerIds": [2],
+  "labelField": "assetid",
+  "enableShutoff": true,
+  "enableConnected": true,
+  "enableCopy": true,
+  "showHelp": true
+}

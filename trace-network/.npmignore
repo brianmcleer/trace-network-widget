@@ -1,0 +1,8 @@
+node_modules/
+.vs/
+Claude outputs/
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+tests/
