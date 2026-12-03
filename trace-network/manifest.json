@@ -3,7 +3,7 @@
   "label": "Trace Network",
   "type": "widget",
   "version": "1.1.0",
-  "exbVersion": "1.21.0",
+  "exbVersion": "1.22.0",
   "author": "Brian McLeer",
   "description": "Runs traces on an ArcGIS trace network from a web app. Pick a pipe on the map to list the valves that shut it off and the pipes that lose water, or to see everything connected to it. Experience Builder's own trace widget only reads utility networks.",
   "copyright": "City of Grand Junction, CO",
