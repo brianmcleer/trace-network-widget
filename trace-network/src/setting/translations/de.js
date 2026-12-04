@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Andere Punktschichten",
         otherLayersHint: "Schichtzahlen geteilt durch Kommas, z. B. Armaturen. Nur verwendet, um Ergebnisse zu zählen.",
         labelField: "Namefeld",
-        labelFieldHint: "Das in der Ventilliste angezeigte Feld, in der Regel die Asset-ID. Eine Schicht ohne dieses Feld zeigt ihre Objekt-ID an.",
+        labelFieldHint: "Das Feld, das in der Ventilliste angezeigt wird, meist die Anlagen-ID. Hat ein Layer es nicht, verwendet die Liste das Feld aus dem Pop-up-Titel, der Beschriftung oder das Anzeigefeld und danach die Objekt-ID.",
         toolsSection: "Werkzeuge",
         enableShutoff: "Trace-Typ: Ventile schließen",
         enableConnected: "Spurentypen: Angeschlossen und Angeschlossen an Ventile",

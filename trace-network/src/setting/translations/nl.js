@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Andere puntlagen",
         otherLayersHint: "Laagnummers splitsen per komma's, bijvoorbeeld fittingen. Alleen gebruikt om resultaten te tellen.",
         labelField: "Naamveld",
-        labelFieldHint: "Het veld in de kleplijst, meestal de activa ID. Een laag zonder dit veld toont zijn object-ID.",
+        labelFieldHint: "Het veld dat in de lijst met afsluiters wordt getoond, meestal de asset-ID. Heeft een laag dit veld niet, dan gebruikt de lijst het veld uit de pop-uptitel, het label of het weergaveveld en daarna de object-ID.",
         toolsSection: "Hulpmiddelen",
         enableShutoff: "Trace type: Kleppen te sluiten",
         enableConnected: "Trace types: Aangesloten en aangesloten tot kleppen",

@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Más pontrétegek",
         otherLayersHint: "A rétegek száma vesszővel osztva, például szerelvények. Csak az eredményeket számolják.",
         labelField: "Név mező",
-        labelFieldHint: "A szeleplistán feltüntetett mező, általában az eszközazonosító. A mező nélküli réteg mutatja a tárgy azonosítóját.",
+        labelFieldHint: "A szeleplistában megjelenő mező, általában az eszközazonosító. Ha a rétegben nincs ilyen, a lista az előugró ablak címének, a címkének vagy a megjelenítési mezőnek a mezőjét, majd az objektumazonosítót használja.",
         toolsSection: "Eszközök",
         enableShutoff: "Nyomkövető típusa: bezárandó szelepek",
         enableConnected: "Nyomtípusok: szelepekhez csatlakoztatva és csatlakoztatva",

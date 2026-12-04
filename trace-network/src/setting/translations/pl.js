@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Pozostałe warstwy punktowe",
         otherLayersHint: "Liczby warstwy podzielone przecinkami, na przykład łączniki. Tylko do liczenia wyników.",
         labelField: "Pole nazwy",
-        labelFieldHint: "Pole pokazane na liście zaworów, zazwyczaj identyfikator aktywów. Warstwa bez tego pola pokazuje identyfikator obiektu.",
+        labelFieldHint: "Pole wyświetlane na liście zaworów, zwykle identyfikator zasobu. Jeśli warstwa go nie ma, lista używa pola z tytułu okna podręcznego, etykiety lub pola wyświetlania, a następnie identyfikatora obiektu.",
         toolsSection: "Narzędzia",
         enableShutoff: "Typ śledzenia: Zawory do zamknięcia",
         enableConnected: "Typy śledzenia: Podłączane do zaworów",

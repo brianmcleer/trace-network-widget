@@ -1,4 +1,4 @@
-// VERSION: 1.1.0 Utility Network Trace layout - 2026-12-02
+// VERSION: 1.1.1 Esri check: cancellable requests, popups, keyboard tabs - 2026-12-04
 /**
  * Trace Network widget runtime.
  *
@@ -35,7 +35,7 @@ import { beacon } from '../shared/beacon'
 import type { BeaconHandle } from '../shared/beacon'
 import {
   buildTraceParams, parseTraceElements, planShutoff, planConnected, pickFeature,
-  traceUrl, layerUrl, cleanServiceUrl, isServiceUrl, normId, parseIdList,
+  traceUrl, layerUrl, cleanServiceUrl, isServiceUrl, normId, parseIdList, isAbortError, chooseLabelField,
   type RunTrace, type TraceStart, type LineShape, type PointShape, type TraceKind
 } from './trace'
 
@@ -155,6 +155,16 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
   const activeKinds = selectedKinds.filter((k: TraceKind) => kinds.indexOf(k) >= 0)
 
   const viewRef = useRef<any>(null)
+  const jmvRef = useRef<JimuMapView | null>(null)
+  // Saved map popup state while points are being picked; null when not suppressed.
+  const popupRestoreRef = useRef<(() => void) | null>(null)
+  // Cancels the network read and the running traces (new work, view change, unmount).
+  const dataAbortRef = useRef<AbortController | null>(null)
+  const traceAbortRef = useRef<AbortController | null>(null)
+  const goToAbortRef = useRef<AbortController | null>(null)
+  // The dirty-area check outlives one pick or run; cancelled on view change and unmount only.
+  const dirtyAbortRef = useRef<AbortController | null>(null)
+  const tabNavRef = useRef<any>(null)
   const modsRef = useRef<Mods | null>(null)
   const dataRef = useRef<NetworkData | null>(null)
   const dataKeyRef = useRef('')
@@ -197,6 +207,19 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     return () => { el.removeEventListener('calciteComboboxChange', onChange) }
   })
 
+  // ---- Tabs: keyboard (Enter, Space, arrows) changes the tab without a click event ----
+  useEffect(() => {
+    const nav = tabNavRef.current
+    if (!nav) return
+    const onTabChange = (): void => {
+      const picked: any = nav.selectedTitle || nav.querySelector('calcite-tab-title[selected]')
+      const next = picked?.getAttribute?.('data-tab')
+      if (next === 'inputs' || next === 'results') setTab(next)
+    }
+    nav.addEventListener('calciteTabChange', onTabChange)
+    return () => { nav.removeEventListener('calciteTabChange', onTabChange) }
+  })
+
   // ---- Map plumbing ----
   const removeLayers = useCallback((layers: any[]): void => {
     const view = viewRef.current
@@ -217,28 +240,70 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     flagLayerRef.current = null
   }, [removeLayers])
 
+  /**
+   * Turns the map's popup off while points are being picked, through the map component
+   * (view.popupEnabled only when there is none). The prior state is saved and put back.
+   */
+  const suppressPopups = useCallback((): void => {
+    if (popupRestoreRef.current) return
+    const mc: any = (jmvRef.current as any)?.mapComponent
+    const view = viewRef.current
+    if (mc && 'popupDisabled' in mc) {
+      const prior = mc.popupDisabled
+      mc.popupDisabled = true
+      popupRestoreRef.current = () => { try { mc.popupDisabled = prior } catch (_e) { /* map gone */ } }
+    } else if (view && 'popupEnabled' in view) {
+      const prior = view.popupEnabled
+      view.popupEnabled = false
+      popupRestoreRef.current = () => { try { view.popupEnabled = prior } catch (_e) { /* view gone */ } }
+    }
+  }, [])
+
+  const restorePopups = useCallback((): void => {
+    const restore = popupRestoreRef.current
+    popupRestoreRef.current = null
+    if (restore) restore()
+  }, [])
+
+  const abortAll = useCallback((): void => {
+    for (const ref of [dataAbortRef, traceAbortRef, goToAbortRef, dirtyAbortRef]) {
+      try { ref.current?.abort() } catch (_e) { /* already done */ }
+      ref.current = null
+    }
+  }, [])
+
   const stopPicking = useCallback((): void => {
     if (clickRef.current) { try { clickRef.current.remove() } catch (_e) { /* view gone */ } }
     clickRef.current = null
+    restorePopups()
     const container: any = viewRef.current?.container
     if (container && container.style) container.style.cursor = ''
     setPickMode('')
-  }, [])
+  }, [restorePopups])
 
   const onActiveViewChange = useCallback((jmv: JimuMapView): void => {
     stopPicking()
+    abortAll()
     removeResultLayers()
     removeFlagLayer()
     setResults([])
     setStarts([])
     setBarriers([])
+    jmvRef.current = jmv || null
     viewRef.current = jmv ? jmv.view : null
     setViewReady(!!(jmv && jmv.view))
-  }, [stopPicking, removeResultLayers, removeFlagLayer])
+  }, [stopPicking, abortAll, removeResultLayers, removeFlagLayer])
 
   useEffect(() => {
     return () => {
+      for (const ref of [dataAbortRef, traceAbortRef, goToAbortRef, dirtyAbortRef]) {
+        try { ref.current?.abort() } catch (_e) { /* already done */ }
+        ref.current = null
+      }
       if (clickRef.current) { try { clickRef.current.remove() } catch (_e) { /* view gone */ } }
+      const restore = popupRestoreRef.current
+      popupRestoreRef.current = null
+      if (restore) restore()
       const container: any = viewRef.current?.container
       if (container && container.style) container.style.cursor = ''
       for (const layer of [...resultLayersRef.current, flagLayerRef.current]) {
@@ -263,25 +328,27 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
   }, [])
 
   /** Counts the areas waiting for validation. Best effort: a failure only hides the warning. */
-  const checkDirtyAreas = useCallback(async (mods: Mods): Promise<void> => {
+  // POST keeps the signed-in user's token in the form body, not in the address.
+  const checkDirtyAreas = useCallback(async (mods: Mods, signal: AbortSignal): Promise<void> => {
     try {
-      const svc = await mods.esriRequest(cfg.serviceUrl, { query: { f: 'json' }, responseType: 'json' })
+      const opts = { method: 'post', responseType: 'json', signal }
+      const svc = await mods.esriRequest(cfg.serviceUrl, { ...opts, query: { f: 'json' } })
       const tn = (svc.data?.layers || []).find((l: any) => /trace network/i.test(String(l.type || '')))
       if (!tn) return
-      const info = await mods.esriRequest(layerUrl(cfg.serviceUrl, tn.id), { query: { f: 'json' }, responseType: 'json' })
+      const info = await mods.esriRequest(layerUrl(cfg.serviceUrl, tn.id), { ...opts, query: { f: 'json' } })
       const dirtyId = info.data?.systemLayers?.dirtyAreasLayerId
       if (typeof dirtyId !== 'number') return
       const count = await mods.esriRequest(`${layerUrl(cfg.serviceUrl, dirtyId)}/query`, {
-        query: { f: 'json', where: '1=1', returnCountOnly: true }, responseType: 'json'
+        ...opts, query: { f: 'json', where: '1=1', returnCountOnly: true }
       })
-      setDirtyCount(Number(count.data?.count) || 0)
+      if (!signal.aborted) setDirtyCount(Number(count.data?.count) || 0)
     } catch (_e) {
-      setDirtyCount(0)
+      if (!signal.aborted) setDirtyCount(0)
     }
   }, [cfg.serviceUrl])
 
   /** Reads every feature of the network layers once. The networks this is for are small. */
-  const ensureData = useCallback(async (): Promise<NetworkData> => {
+  const ensureData = useCallback(async (signal?: AbortSignal): Promise<NetworkData> => {
     const view = viewRef.current
     const key = [cfg.serviceUrl, cfg.lineLayerId, cfg.valveLayerId, cfg.sourceLayerId, cfg.otherLayerIds.join('.'), cfg.labelField, view?.spatialReference?.wkid].join('|')
     if (dataRef.current && dataKeyRef.current === key) return dataRef.current
@@ -290,23 +357,29 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
 
     const readLayer = async (layerId: number, kind: Kind): Promise<void> => {
       const layer = new mods.FeatureLayer({ url: layerUrl(cfg.serviceUrl, layerId) })
-      await layer.load()
+      await layer.load(signal ? { signal } : undefined)
       const fields: any[] = layer.fields || []
       const gidField: string | undefined = layer.globalIdField || fields.find((f: any) => f.type === 'global-id')?.name
-      if (!gidField) throw new Error(`Layer ${layerId} has no GlobalID field.`)
-      const wanted = cfg.labelField.toLowerCase()
-      const labelField: string = fields.find((f: any) => String(f.name).toLowerCase() === wanted)?.name || layer.objectIdField
+      if (!gidField) throw new Error(t('errorNoGlobalId', { layer: String(layerId) }))
+      const labelField: string = chooseLabelField({
+        fields: fields.map((f: any) => String(f.name)),
+        configured: cfg.labelField,
+        popupTitle: layer.popupTemplate?.title,
+        labelExpressions: (layer.labelingInfo || []).map((l: any) => l?.labelExpressionInfo?.expression || l?.labelExpression),
+        displayField: layer.displayField,
+        objectIdField: layer.objectIdField
+      })
       let start = 0
       for (let page = 0; page < 200; page++) {
-        const set = await layer.queryFeatures({
-          where: '1=1',
-          outFields: [gidField, labelField],
-          returnGeometry: true,
-          outSpatialReference: view.spatialReference,
-          orderByFields: [layer.objectIdField],
-          start,
-          num: PAGE_SIZE
-        })
+        // createQuery keeps any definitionExpression on the layer.
+        const q = layer.createQuery()
+        q.outFields = [gidField, labelField]
+        q.returnGeometry = true
+        q.outSpatialReference = view.spatialReference
+        q.orderByFields = [layer.objectIdField]
+        q.start = start
+        q.num = PAGE_SIZE
+        const set = await layer.queryFeatures(q, signal ? { signal } : undefined)
         const feats: any[] = set.features || []
         for (const g of feats) {
           if (!g.geometry) continue
@@ -336,9 +409,12 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     await Promise.all(jobs)
     dataRef.current = data
     dataKeyRef.current = key
-    void checkDirtyAreas(mods)
+    try { dirtyAbortRef.current?.abort() } catch (_e) { /* already done */ }
+    const dirtyCtrl = new AbortController()
+    dirtyAbortRef.current = dirtyCtrl
+    void checkDirtyAreas(mods, dirtyCtrl.signal)
     return data
-  }, [cfg, hasSource, loadMods, checkDirtyAreas])
+  }, [cfg, hasSource, loadMods, checkDirtyAreas, t])
 
   const fields = [
     { name: 'OBJECTID', type: 'oid' },
@@ -451,9 +527,13 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
   const zoomTo = useCallback((target: any, close: boolean): void => {
     const view = viewRef.current
     if (!view || !target) return
+    // A new zoom cancels the one still moving.
+    try { goToAbortRef.current?.abort() } catch (_e) { /* already done */ }
+    const ctrl = new AbortController()
+    goToAbortRef.current = ctrl
     try {
       const goal = close ? { target, scale: Math.min(Number(view.scale) || 1200, 1200) } : target
-      Promise.resolve(view.goTo(goal)).catch(() => { /* view busy */ })
+      Promise.resolve(view.goTo(goal, { signal: ctrl.signal })).catch(() => { /* cancelled or view busy */ })
     } catch (_e) { /* view closed */ }
   }, [])
 
@@ -464,10 +544,14 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     if (pickMode === mode) { stopPicking(); return }
     setErrorMsg('')
     setBusy('data')
+    try { dataAbortRef.current?.abort() } catch (_e) { /* already done */ }
+    const ctrl = new AbortController()
+    dataAbortRef.current = ctrl
     let data: NetworkData
     try {
-      data = await ensureData()
+      data = await ensureData(ctrl.signal)
     } catch (e) {
+      if (isAbortError(e) || ctrl.signal.aborted) { setBusy(''); return }
       beaconRef.current?.error(e, 'load-network')
       const msg = t('errorData', { detail: errorText(e) })
       setErrorMsg(msg)
@@ -497,10 +581,11 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
       setStatusMsg(t('statusAdded', { label: feat.label }))
       beaconRef.current?.action(mode === 'start' ? 'add-start' : 'add-barrier')
     })
+    suppressPopups()
     if (view.container && view.container.style) view.container.style.cursor = 'crosshair'
     setPickMode(mode)
     setStatusMsg(t('clickToAdd'))
-  }, [busy, pickMode, ensureData, stopPicking, t])
+  }, [busy, pickMode, ensureData, stopPicking, suppressPopups, t])
 
   const removeFlag = useCallback((mode: PickMode, fid: string): void => {
     if (mode === 'start') setStarts((prev: Flag[]) => prev.filter((f: Flag) => f.feat.id !== fid))
@@ -526,19 +611,24 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     if (activeKinds.length === 0) { setErrorMsg(t('needTraceType')); return }
     if (starts.length === 0) { setErrorMsg(t('needStartingPoint')); return }
     stopPicking()
+    try { traceAbortRef.current?.abort() } catch (_e) { /* already done */ }
+    const ctrl = new AbortController()
+    traceAbortRef.current = ctrl
+    const signal = ctrl.signal
     setBusy('trace')
     setErrorMsg('')
     setStatusMsg(t('working'))
     try {
       const mods = await loadMods()
-      const data = await ensureData()
+      const data = await ensureData(signal)
       const run: RunTrace = async (s: TraceStart[], b: string[]): Promise<Set<string>> => {
         const res = await mods.esriRequest(traceUrl(cfg.serviceUrl), {
           method: 'post',
           responseType: 'json',
+          signal,
           query: buildTraceParams(s, b, cfg.gdbVersion)
         })
-        return parseTraceElements(res.data)
+        return parseTraceElements(res.data, t('errorNoResult'))
       }
       const startList: TraceStart[] = starts.map((f: Flag) => ({ globalId: f.feat.id, edge: f.edge }))
       const barrierIds = barriers.map((f: Flag) => f.feat.id)
@@ -591,6 +681,7 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
         beaconRef.current?.action('trace', kind)
       }
 
+      if (signal.aborted) return
       drawResults(mods, out)
       setResults(out)
       setTab('results')
@@ -598,11 +689,14 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
       const extent = [...out.flatMap((r: TraceResult) => r.lineFeats), ...out.flatMap((r: TraceResult) => r.pointFeats)].map((i) => i.feat.geometry)
       if (extent.length) zoomTo(extent, false)
     } catch (e) {
+      // A cancelled run (new run, view change, widget closed) is not a failure.
+      if (isAbortError(e) || signal.aborted) return
       beaconRef.current?.error(e, 'trace')
       const msg = t('errorTrace', { detail: errorText(e) })
       setErrorMsg(msg)
       setStatusMsg(msg)
     } finally {
+      if (traceAbortRef.current === ctrl) traceAbortRef.current = null
       setBusy('')
     }
   }, [activeKinds, starts, barriers, cfg, hasSource, loadMods, ensureData, drawResults, stopPicking, zoomTo, t])
@@ -884,9 +978,9 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
       {!setupMessage && (
         <React.Fragment>
           <div style={{ display: 'flex', alignItems: 'stretch', borderBottom: `1px solid ${tokens.divider}` }}>
-            <calcite-tab-nav style={{ flex: 1 }}>
-              <calcite-tab-title selected={tab === 'inputs'} onClick={() => { setTab('inputs') }}>{t('tabInputs')}</calcite-tab-title>
-              <calcite-tab-title selected={tab === 'results'} onClick={() => { setTab('results') }}>{t('tabResults')}</calcite-tab-title>
+            <calcite-tab-nav ref={tabNavRef} style={{ flex: 1 }}>
+              <calcite-tab-title data-tab="inputs" selected={tab === 'inputs'} onClick={() => { setTab('inputs') }}>{t('tabInputs')}</calcite-tab-title>
+              <calcite-tab-title data-tab="results" selected={tab === 'results'} onClick={() => { setTab('results') }}>{t('tabResults')}</calcite-tab-title>
             </calcite-tab-nav>
             {cfg.showHelp && (
               <Button size="sm" type="tertiary" icon onClick={openHelp} title={t('helpTitle')} aria-label={t('helpTitle')} style={{ alignSelf: 'center', marginRight: '4px' }}>

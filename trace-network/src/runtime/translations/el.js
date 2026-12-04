@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Τα αποτελέσματα είναι εντάξει.",
         errorTrace: "Το ίχνος δεν τελείωσε. {detail}",
         errorData: "Το δίκτυο δεν μπορούσε να διαβαστεί. {detail}",
+        errorNoGlobalId: "Το θεματικό επίπεδο {layer} δεν έχει πεδίο GlobalID.",
+        errorNoResult: "Η ανίχνευση δεν επέστρεψε αποτέλεσμα.",
         layerLines: "Σωλήνες ιχνοστοιχείων",
         layerPoints: "Βαλβίδες ιχνηλάτησης",
         layerFlags: "Εντοπισμός σημείων εκκίνησης και εμποδίων",

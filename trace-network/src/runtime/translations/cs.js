@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Výsledky prověřeny.",
         errorTrace: "Stopy nedošly. {detail}",
         errorData: "Síť se nedá přečíst. {detail}",
+        errorNoGlobalId: "Vrstva {layer} nemá pole GlobalID.",
+        errorNoResult: "Trasování nevrátilo žádný výsledek.",
         layerLines: "Stopové trubky",
         layerPoints: "Terénní vyklápěcí ventily",
         layerFlags: "Výchozí body tratě a bariéry",

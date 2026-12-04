@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "undo-type",
         otherLayersHint: "Lapisan nomor dibagi dengan koma, misalnya fitting. Hanya digunakan untuk menghitung hasil.",
         labelField: "ruas nama",
-        labelFieldHint: "Bidang yang ditunjukkan dalam daftar katup, biasanya ID aset. Lapisan tanpa field ini menunjukkan ID objek.",
+        labelFieldHint: "Bidang yang ditampilkan di daftar katup, biasanya ID aset. Jika layer tidak memilikinya, daftar memakai bidang dari judul pop-up, label, atau bidang tampilan, lalu ID objek.",
         toolsSection: "Alat",
         enableShutoff: "Jenis trace: Katup untuk ditutup",
         enableConnected: "Tipe trace: Terhubung dan Terhubung ke katup",

@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Outras camadas de pontos",
         otherLayersHint: "Números de camadas divididos por vírgulas, por exemplo acessórios. Só costumava contar os resultados.",
         labelField: "Campo de nomes.",
-        labelFieldHint: "O campo mostrado na lista de válvulas, geralmente a identificação do ativo. Uma camada sem este campo mostra seu objeto de identificação.",
+        labelFieldHint: "O campo mostrado na lista de válvulas, geralmente o ID do ativo. Se uma camada não o tiver, a lista usa o campo do título do pop-up, do rótulo ou de exibição e, depois, o ID do objeto.",
         toolsSection: "Ferramentas",
         enableShutoff: "Tipo de rastreamento: válvulas para fechar",
         enableConnected: "Tipos de traços: conectados e conectados a válvulas",

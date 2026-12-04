@@ -1,6 +1,6 @@
 {
   "name": "trace-network",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Trace network widget for ArcGIS Experience Builder. Pick a pipe on the map to list the valves that shut it off, or to see everything connected to it.",
   "keywords": [
     "exb-widget",

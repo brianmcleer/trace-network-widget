@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "其他点层",
         otherLayersHint: "层数以逗号分割,例如配件. 只用来计算结果.",
         labelField: "名称字段",
-        labelFieldHint: "阀门列表中显示的字段,通常是资产ID. 没有此字段的图层显示其对象ID 。",
+        labelFieldHint: "阀门列表中显示的字段，通常是资产 ID。如果图层没有该字段，列表会依次使用弹出窗口标题、标注或显示字段，最后使用对象 ID。",
         toolsSection: "工具",
         enableShutoff: "追踪类型: 关闭阀门",
         enableConnected: "追踪类型: 连接和连接到阀门",

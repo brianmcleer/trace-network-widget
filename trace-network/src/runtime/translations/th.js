@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "ผลชัดเจน",
         errorTrace: "ร่องรอยยังไม่เสร็จ {detail}",
         errorData: "ไม่สามารถอ่านเครือข่ายได้ {detail}",
+        errorNoGlobalId: "ชั้นข้อมูล {layer} ไม่มีฟิลด์ GlobalID",
+        errorNoResult: "การติดตามไม่ได้ส่งผลลัพธ์กลับมา",
         layerLines: "แทร็กเสียง",
         layerPoints: "แปรงทาสี",
         layerFlags: "ค้นหาจุดเริ่มและอุปสรรค",

@@ -71,7 +71,9 @@ test('trace response: ids are read, server errors are thrown with their message'
   const ok = T.parseTraceElements({ traceResults: { elements: [{ networkSourceId: 6, globalId: '{ab}', objectId: 1 }, { globalId: '{CD}' }] } })
   assert.deepEqual([...ok], ['AB', 'CD'])
   assert.throws(() => T.parseTraceElements({ error: { code: 400, message: 'Invalid trace location.', details: ['x'] } }), /Invalid trace location\. x/)
-  assert.throws(() => T.parseTraceElements({ success: false }), /no result/)
+  assert.throws(() => T.parseTraceElements({ success: false }, 'The trace returned no result.'), /no result/)
+  // The fallback text comes from the caller's translations, not from trace.ts.
+  assert.throws(() => T.parseTraceElements(null, 'Kein Ergebnis.'), /^Error: Kein Ergebnis\.$/)
 })
 
 test('shutoff on a loop: both sides are closed and the far valve is not needed', async () => {
@@ -191,4 +193,32 @@ test('id lists accept text or arrays and drop anything that is not a layer numbe
   assert.deepEqual(T.parseIdList('2, 5 x 7'), [2, 5, 7])
   assert.deepEqual(T.parseIdList([2, '3', -1, 1.5]), [2, 3])
   assert.deepEqual(T.parseIdList(null), [])
+})
+
+test('cancelled requests are told apart from failed ones', () => {
+  assert.ok(T.isAbortError({ name: 'AbortError', message: 'Aborted' }))
+  assert.ok(T.isAbortError({ name: 'request:abort' }))
+  assert.ok(T.isAbortError({ code: 20 }))
+  assert.ok(!T.isAbortError(new Error('Invalid trace location.')))
+  assert.ok(!T.isAbortError(null))
+  const ctrl = new AbortController(); ctrl.abort()
+  assert.ok(T.isAbortError(ctrl.signal.reason))
+})
+
+test('label templates and expressions name their fields', () => {
+  assert.deepEqual(T.fieldsInTemplate('Valve {assetid} ({status})'), ['assetid', 'status'])
+  assert.deepEqual(T.fieldsInTemplate('$feature.AssetID + " " + $feature["Size"]'), ['AssetID', 'Size'])
+  assert.deepEqual(T.fieldsInTemplate('[facilityid]'), ['facilityid'])
+  assert.deepEqual(T.fieldsInTemplate(null), [])
+})
+
+test('label field: settings first, then Esri order, names matched without case', () => {
+  const fields = ['OBJECTID', 'GlobalID', 'AssetID', 'FacilityID', 'Name']
+  const base = { fields, objectIdField: 'OBJECTID' }
+  assert.equal(T.chooseLabelField({ ...base, configured: 'assetid', popupTitle: '{Name}' }), 'AssetID')
+  // Set field missing from the layer: popup title, then labeling, then display field, then the object id.
+  assert.equal(T.chooseLabelField({ ...base, configured: 'nope', popupTitle: '{name}', labelExpressions: ['$feature.FacilityID'], displayField: 'AssetID' }), 'Name')
+  assert.equal(T.chooseLabelField({ ...base, configured: 'nope', labelExpressions: [null, '$feature.facilityid'], displayField: 'AssetID' }), 'FacilityID')
+  assert.equal(T.chooseLabelField({ ...base, configured: '', displayField: 'assetid' }), 'AssetID')
+  assert.equal(T.chooseLabelField({ ...base, configured: '', displayField: 'Gone' }), 'OBJECTID')
 })

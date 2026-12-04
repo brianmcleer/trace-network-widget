@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "清除了結果。",
         errorTrace: "追蹤沒有完成。 {detail}",
         errorData: "網路無法讀取 。 {detail}",
+        errorNoGlobalId: "圖層 {layer} 沒有 GlobalID 欄位。",
+        errorNoResult: "追蹤沒有傳回結果。",
         layerLines: "追蹤結果管道",
         layerPoints: "追蹤結果阀門",
         layerFlags: "追蹤起始點和障礙",

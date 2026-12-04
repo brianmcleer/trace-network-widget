@@ -24,7 +24,7 @@ test('manifest, package and both npm lock version fields agree', () => {
   assert.equal(lock.version, pkg.version)
   assert.equal(lock.packages[''].version, pkg.version)
   assert.equal(manifest.name, pkg.name)
-  assert.equal(manifest.exbVersion, '1.21.0')
+  assert.equal(manifest.exbVersion, '1.22.0')
   assert.deepEqual(manifest.dependency, ['jimu-arcgis'])
   assert.equal(manifest.author, 'Brian McLeer')
   assert.equal(pkg.author, 'Brian McLeer')
@@ -106,5 +106,66 @@ test('all TypeScript and TSX source files transpile with automatic Emotion JSX',
     })
     assert.equal((result.diagnostics || []).filter(d => d.category === ts.DiagnosticCategory.Error).length, 0, file)
     if (file.endsWith('.tsx')) assert.match(result.outputText, /@emotion\/react\/jsx-runtime/, file)
+  }
+})
+
+test('Esri check: tokens stay out of addresses', () => {
+  const setting = read('src/setting/setting.tsx')
+  assert.doesNotMatch(setting, /[?&]token=/)
+  assert.match(setting, /method: 'POST'/)
+  const widget = read('src/runtime/widget.tsx')
+  assert.doesNotMatch(widget, /[?&]token=/)
+  // Every esri/request call is a POST (token in the form body).
+  const opts = read('src/runtime/widget.tsx').match(/const opts = \{[^}]*\}/)
+  assert.ok(opts && /method: 'post'/.test(opts[0]))
+  assert.match(widget, /esriRequest\(traceUrl\(cfg\.serviceUrl\), \{\s*method: 'post'/)
+})
+test('Esri check: queries, trace requests and zooms can be cancelled', () => {
+  const widget = read('src/runtime/widget.tsx')
+  assert.match(widget, /layer\.createQuery\(\)/)
+  assert.doesNotMatch(widget, /queryFeatures\(\{/)
+  assert.match(widget, /layer\.queryFeatures\(q, signal/)
+  assert.match(widget, /layer\.load\(signal/)
+  assert.match(widget, /view\.goTo\(goal, \{ signal: ctrl\.signal \}\)/)
+  assert.match(widget, /signal,\s*query: buildTraceParams/)
+  assert.match(widget, /isAbortError\(e\) \|\| signal\.aborted\) return/)
+  // Unmount cancels everything still running.
+  assert.match(widget, /for \(const ref of \[dataAbortRef, traceAbortRef, goToAbortRef, dirtyAbortRef\]\)/)
+})
+test('Esri check: popups go through the map component and are restored', () => {
+  const widget = read('src/runtime/widget.tsx')
+  assert.match(widget, /mc\.popupDisabled = true/)
+  assert.match(widget, /mc\.popupDisabled = prior/)
+  assert.match(widget, /view\.popupEnabled = prior/)
+  assert.doesNotMatch(widget, /popupEnabled = true|popupDisabled = false/)
+  for (const bad of [/esri\/widgets/, /highlightOptions/, /\.watch\(/, /esri\/geometry\/projection/, /geometryEngine/, /__esri/, /view\.ui\b/, /breakpoints/]) assert.doesNotMatch(widget, bad)
+})
+test('Esri check: tabs follow the keyboard, error text is translated', () => {
+  const widget = read('src/runtime/widget.tsx')
+  assert.match(widget, /addEventListener\('calciteTabChange'/)
+  assert.match(widget, /data-tab="inputs"/)
+  assert.match(widget, /data-tab="results"/)
+  assert.doesNotMatch(widget, /new Error\(`/)
+  assert.doesNotMatch(read('src/runtime/trace.ts'), /returned no result/)
+})
+test('Esri check: settings "Read layers" request can be cancelled', () => {
+  const setting = read('src/setting/setting.tsx')
+  assert.match(setting, /fetch\(clean, \{ method: 'POST', body, signal: ctrl\.signal \}\)/)
+  assert.match(setting, /useEffect\(\(\) => \(\) => \{ try \{ readAbortRef\.current\?\.abort\(\)/)
+  assert.match(setting, /if \(ctrl\.signal\.aborted\) return/)
+})
+test('translations: every locale has every key, placeholders match English', () => {
+  const { loadTs } = require('./load-ts.cjs')
+  const loadJs = f => { let out; const System = { register: (d, fn) => fn(o => { out = o }).execute() }; new Function('System', read(f))(System); return out }
+  const ph = s => (String(s).match(/\{\w+\}/g) || []).sort().join(',')
+  for (const part of ['runtime', 'setting']) {
+    const en = loadTs(`src/${part}/translations/default.ts`).default
+    for (const loc of JSON.parse(read('manifest.json')).translatedLocales.filter(l => l !== 'en')) {
+      const m = loadJs(`src/${part}/translations/${loc}.js`)
+      for (const k of Object.keys(en)) {
+        assert.equal(typeof m[k], 'string', `${part} ${loc} ${k}`)
+        assert.equal(ph(m[k]), ph(en[k]), `${part} ${loc} ${k} placeholders`)
+      }
+    }
   }
 })

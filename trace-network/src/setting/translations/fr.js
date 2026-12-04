@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Autres couches ponctuelles",
         otherLayersHint: "Nombres de couches divisés par virgules, par exemple les raccords. Utilisé seulement pour compter les résultats.",
         labelField: "Champ Nom",
-        labelFieldHint: "Le champ indiqué dans la liste des vannes, habituellement l'identifiant de l'actif. Un calque sans ce champ affiche son identifiant d'objet.",
+        labelFieldHint: "Le champ affiché dans la liste des vannes, en général l'identifiant de l'équipement. Si une couche ne l'a pas, la liste utilise le champ du titre de la fenêtre contextuelle, de l'étiquette ou d'affichage, puis l'identifiant d'objet.",
         toolsSection: "Outils",
         enableShutoff: "Trace type: Valves à fermer",
         enableConnected: "Types de traces: connecté et connecté jusqu'aux vannes",

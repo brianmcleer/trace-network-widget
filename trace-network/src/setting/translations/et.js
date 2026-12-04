@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Muud punktikihid",
         otherLayersHint: "Kihiarvud jagatud komadega, näiteks liitmikud. Kasutatakse ainult tulemuste lugemiseks.",
         labelField: "Nimeväli",
-        labelFieldHint: "Väli, mida näidatakse klapiloendis, tavaliselt vara ID. Kiht ilma selle väljata näitab oma objekti ID- d.",
+        labelFieldHint: "Ventiilide loendis näidatav väli, tavaliselt vara ID. Kui kihil seda pole, kasutab loend hüpikakna pealkirja, märgise või kuvavälja ja siis objekti ID-d.",
         toolsSection: "Töövahendid",
         enableShutoff: "Jälje tüüp: sulguvad ventiilid",
         enableConnected: "Jäljetüübid: ühendatud ja ühendatud klappidega",

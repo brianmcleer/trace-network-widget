@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "I risultati sono sgomberati.",
         errorTrace: "La traccia non ha finito. {detail}",
         errorData: "La rete non poteva essere letta. {detail}",
+        errorNoGlobalId: "Il layer {layer} non ha un campo GlobalID.",
+        errorNoResult: "Il tracciamento non ha restituito alcun risultato.",
         layerLines: "Tubi di risultato Trace",
         layerPoints: "Valvole di risultato Trace",
         layerFlags: "Tracciare punti di partenza e barriere",

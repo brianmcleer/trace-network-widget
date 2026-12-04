@@ -69,6 +69,8 @@ export default {
   statusCleared: 'Results cleared.',
   errorTrace: 'The trace did not finish. {detail}',
   errorData: 'The network could not be read. {detail}',
+  errorNoGlobalId: 'Layer {layer} has no GlobalID field.',
+  errorNoResult: 'The trace returned no result.',
 
   // Map layers
   layerLines: 'Trace result pipes',

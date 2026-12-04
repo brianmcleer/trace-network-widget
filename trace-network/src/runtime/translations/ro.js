@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Rezultatele sunt libere.",
         errorTrace: "Urma nu s-a terminat. {detail}",
         errorData: "Reţeaua nu putea fi citită. {detail}",
+        errorNoGlobalId: "Stratul {layer} nu are un câmp GlobalID.",
+        errorNoResult: "Urmărirea nu a returnat niciun rezultat.",
         layerLines: "Conducte rezultate Trace",
         layerPoints: "Valve rezultate de urmărire",
         layerFlags: "Trace puncte de pornire și bariere",

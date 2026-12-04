@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Результати очищені.",
         errorTrace: "Слід не закінчувався. {detail}",
         errorData: "Мережа не може прочитати. {detail}",
+        errorNoGlobalId: "Шар {layer} не має поля GlobalID.",
+        errorNoResult: "Трасування не повернуло результату.",
         layerLines: "Труба удару",
         layerPoints: "Клапани результату Trace",
         layerFlags: "Торгові точки та бар'єри",

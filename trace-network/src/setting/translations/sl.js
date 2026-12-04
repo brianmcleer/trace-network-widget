@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Druge točkovne plasti",
         otherLayersHint: "številke plasti, razdeljene z vejicami, na primer pribor. Včasih so šteli samo rezultate.",
         labelField: "Imeno",
-        labelFieldHint: "Polje, prikazano na seznamu ventilov, običajno ID sredstva. Plast brez tega polja kaže ID predmeta.",
+        labelFieldHint: "Polje, prikazano na seznamu ventilov, običajno ID sredstva. Če ga sloj nima, seznam uporabi polje iz naslova pojavnega okna, oznake ali prikaznega polja, nato pa ID predmeta.",
         toolsSection: "Orodja",
         enableShutoff: "Vrsta sledi: ventili za zaprtje",
         enableConnected: "Vrste sledi: Povezane in povezane z ventili",

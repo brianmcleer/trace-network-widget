@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Ergebnisse geklärt.",
         errorTrace: "Die Spur endete nicht. {detail}",
         errorData: "Das Netzwerk konnte nicht gelesen werden. {detail}",
+        errorNoGlobalId: "Layer {layer} hat kein GlobalID-Feld.",
+        errorNoResult: "Die Verfolgung hat kein Ergebnis zurückgegeben.",
         layerLines: "Rückverfolgungsrohre",
         layerPoints: "Rückschlagventile",
         layerFlags: "Startpunkte und Barrieren zurückverfolgen",

@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "結果はクリアされます。",
         errorTrace: "トレースは終わりませんでした。 {detail}",
         errorData: "ネットワークは読み取れません。 {detail}",
+        errorNoGlobalId: "レイヤー {layer} に GlobalID フィールドがありません。",
+        errorNoResult: "トレースから結果が返されませんでした。",
         layerLines: "トレース結果パイプ",
         layerPoints: "Traceの結果弁",
         layerFlags: "スタートポイントとバリアをトレース",

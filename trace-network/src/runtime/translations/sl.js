@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Rezultati potrjeni.",
         errorTrace: "Sled ni končala. {detail}",
         errorData: "Mreže ni bilo moč prebrati. {detail}",
+        errorNoGlobalId: "Sloj {layer} nima polja GlobalID.",
+        errorNoResult: "Sledenje ni vrnilo rezultata.",
         layerLines: "Cevi s sledmi",
         layerPoints: "ventili s sledmi",
         layerFlags: "Izhodiščna mesta in ovire v sledovih",

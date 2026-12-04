@@ -1,4 +1,4 @@
-// VERSION: 1.0.0 Trace Network widget, pure trace logic - 2026-12-02
+// VERSION: 1.1.1 Esri check: label field order, cancel detection - 2026-12-04
 //
 // Everything in this file is plain TypeScript with no imports, so the settings panel can
 // use it (no Maps SDK there) and the tests can run it with node --test.
@@ -91,12 +91,15 @@ export function buildTraceParams (starts: TraceStart[], barriers: string[], gdbV
   return params
 }
 
-/** Reads the ids out of a trace response. Throws with the server's words when it failed. */
-export function parseTraceElements (json: any): Set<string> {
+/**
+ * Reads the ids out of a trace response. Throws with the server's words when it failed, or
+ * with noResultMessage (translated by the caller) when the server gave no words.
+ */
+export function parseTraceElements (json: any, noResultMessage = ''): Set<string> {
   if (!json || json.error || json.success === false || !json.traceResults) {
     const e = json && json.error
     const detail = e && Array.isArray(e.details) && e.details.length ? ` ${e.details.join(' ')}` : ''
-    throw new Error(e && e.message ? `${e.message}${detail}` : 'The trace returned no result.')
+    throw new Error(e && e.message ? `${e.message}${detail}` : noResultMessage)
   }
   const out = new Set<string>()
   const elements: any[] = json.traceResults.elements || []
@@ -282,4 +285,59 @@ export function guessLayers (layers: ServiceLayerInfo[]): LayerGuess {
 export function parseIdList (text: any): number[] {
   if (Array.isArray(text)) return text.map(Number).filter((n: number) => Number.isInteger(n) && n >= 0)
   return String(text == null ? '' : text).split(/[,\s]+/).filter((s: string) => /^\d+$/.test(s)).map(Number)
+}
+
+/**
+ * true when the error is a cancelled request (AbortController, esri/request or goTo). A
+ * cancelled request is not a failed one: the widget shows nothing for it.
+ */
+export function isAbortError (e: any): boolean {
+  if (!e) return false
+  const name = String(e.name || '')
+  return name === 'AbortError' || /^(request:)?abort/i.test(name) || e.code === 20
+}
+
+/** The field names a label template or expression reads: {assetid}, $feature.assetid, $feature["assetid"], [assetid]. */
+export function fieldsInTemplate (text: any): string[] {
+  const s = String(text == null ? '' : text)
+  const out: string[] = []
+  const add = (n: string): void => { if (n && out.indexOf(n) === -1) out.push(n) }
+  for (const m of Array.from(s.matchAll(/\{([A-Za-z_][A-Za-z0-9_.]*)\}/g))) add(m[1])
+  for (const m of Array.from(s.matchAll(/\$feature\.([A-Za-z_][A-Za-z0-9_]*)/g))) add(m[1])
+  for (const m of Array.from(s.matchAll(/\$feature\[\s*["']([^"']+)["']\s*\]/g))) add(m[1])
+  for (const m of Array.from(s.matchAll(/\[([A-Za-z_][A-Za-z0-9_]*)\]/g))) add(m[1])
+  return out
+}
+
+export interface LabelSources {
+  /** Field names in the layer. */
+  fields: string[]
+  /** The field set in the widget settings. */
+  configured?: string
+  /** The layer's popup title, when the service has one. */
+  popupTitle?: any
+  /** Label expressions from the layer's labelingInfo. */
+  labelExpressions?: any[]
+  displayField?: string
+  objectIdField: string
+}
+
+/**
+ * The field that names a feature in lists. The field set in the settings wins; after that
+ * Esri's order: popup title field, labeling field, display field, object id. Names are
+ * matched without case and returned as the layer spells them.
+ */
+export function chooseLabelField (src: LabelSources): string {
+  const byLower: { [k: string]: string } = {}
+  for (const f of src.fields || []) byLower[String(f).toLowerCase()] = f
+  const real = (n: any): string => byLower[String(n == null ? '' : n).toLowerCase()] || ''
+  const candidates: string[] = [String(src.configured || '')]
+  candidates.push(...fieldsInTemplate(src.popupTitle))
+  for (const e of src.labelExpressions || []) candidates.push(...fieldsInTemplate(e))
+  candidates.push(String(src.displayField || ''))
+  for (const c of candidates) {
+    const hit = real(c)
+    if (hit) return hit
+  }
+  return src.objectIdField
 }

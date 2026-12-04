@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Tulokset ovat kunnossa.",
         errorTrace: "Jäljitys ei päättynyt. {detail}",
         errorData: "Verkkoa ei voitu lukea. {detail}",
+        errorNoGlobalId: "Tasolla {layer} ei ole GlobalID-kenttää.",
+        errorNoResult: "Jäljitys ei palauttanut tulosta.",
         layerLines: "Jäljitysputket",
         layerPoints: "Jäljitysventtiilit",
         layerFlags: "Lähtökohdat ja esteet",

@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Andre punktlag",
         otherLayersHint: "Lagtall fordelt på komma, for eksempel beslag. Bare brukt til å telle resultater.",
         labelField: "Navnfelt",
-        labelFieldHint: "Feltet som er vist på ventillisten, vanligvis aktiv-ID. Et lag uten dette feltet viser objekt-ID.",
+        labelFieldHint: "Feltet som vises i ventillisten, vanligvis aktiva-ID. Hvis et lag ikke har det, bruker listen feltet fra hurtigvindustittelen, etiketten eller visningsfeltet, og deretter objekt-ID.",
         toolsSection: "Verktøy",
         enableShutoff: "Sportype: Ventiler til å lukke",
         enableConnected: "Sportyper: Koblet til og koblet til ventiler",

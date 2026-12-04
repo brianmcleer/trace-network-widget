@@ -1,4 +1,4 @@
-# Trace Network widget (Experience Builder 1.21)
+# Trace Network widget (Experience Builder 1.22)
 
 Runs traces on an ArcGIS **trace network** from an Experience Builder app.
 

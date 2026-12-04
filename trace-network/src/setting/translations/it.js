@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Altri strati di punti",
         otherLayersHint: "Numeri di livello separati da virgole, per esempio raccordi. Solo usato per contare i risultati.",
         labelField: "Nome campo",
-        labelFieldHint: "Il campo mostrato nell'elenco delle valvole, di solito l'asset ID. Uno strato senza questo campo mostra il suo ID oggetto.",
+        labelFieldHint: "Il campo mostrato nell'elenco delle valvole, di solito l'ID dell'asset. Se un layer non lo ha, l'elenco usa il campo del titolo del pop-up, dell'etichetta o di visualizzazione e poi l'ID oggetto.",
         toolsSection: "Strumenti",
         enableShutoff: "Tipo di traccia: Valvole da chiudere",
         enableConnected: "Tipi di traccia: Collegato e collegato alle valvole",

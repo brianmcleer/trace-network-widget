@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Ostatní bodové vrstvy",
         otherLayersHint: "Čísla vrstev rozdělena čárkami, například fitinky. Jen jsem počítal výsledky.",
         labelField: "Název pole",
-        labelFieldHint: "Pole uvedené v seznamu ventilů, obvykle ID aktiva. Vrstva bez tohoto pole ukazuje ID objektu.",
+        labelFieldHint: "Pole zobrazené v seznamu ventilů, obvykle ID majetku. Pokud ho vrstva nemá, seznam použije pole z titulku vyskakovacího okna, popisku nebo zobrazovací pole a potom ID objektu.",
         toolsSection: "Nástroje",
         enableShutoff: "Typ stopy: Ventily ke zavření",
         enableConnected: "Traťové typy: Připojeno a připojeno k ventilům",

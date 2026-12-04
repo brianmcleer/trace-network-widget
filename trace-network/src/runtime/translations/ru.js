@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Результаты прояснились.",
         errorTrace: "След не закончился. {detail}",
         errorData: "Сеть читать не удалось. {detail}",
+        errorNoGlobalId: "В слое {layer} нет поля GlobalID.",
+        errorNoResult: "Трассировка не вернула результата.",
         layerLines: "Трубы слежения",
         layerPoints: "Отследить результат клапанов",
         layerFlags: "Отслеживание начальных точек и барьеров",

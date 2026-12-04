@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Andra punktlager",
         otherLayersHint: "Lagernummer delas av kommatecken, till exempel inredningar. Används endast för att räkna resultat.",
         labelField: "Namnfält",
-        labelFieldHint: "Fältet som visas i ventillistan, vanligtvis tillgångs-ID. Ett lager utan detta fält visar sitt objekt-ID.",
+        labelFieldHint: "Fältet som visas i ventillistan, oftast tillgångs-ID. Om ett lager saknar det använder listan fältet från popup-rubriken, etiketten eller visningsfältet och sedan objekt-ID.",
         toolsSection: "Verktyg",
         enableShutoff: "Trace typ: ventiler att stänga",
         enableConnected: "Spårtyper: Anslutna och anslutna till ventiler",

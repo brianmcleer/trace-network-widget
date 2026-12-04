@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "3021694e4420",
-      "keys": 114,
+      "en": "da9cd9db6c9a",
+      "keys": 116,
       "hashes": {
         "_widgetLabel": "6a7fc451c187",
         "tabInputs": "bbcf64a3a280",
@@ -66,6 +66,8 @@
         "statusCleared": "b19ba92cb6d4",
         "errorTrace": "66e32cf8f8f1",
         "errorData": "b04e7eca76f8",
+        "errorNoGlobalId": "fe064063fc09",
+        "errorNoResult": "86a7cc99ef40",
         "layerLines": "45a90b19ab5c",
         "layerPoints": "f3c446261244",
         "layerFlags": "ee3976fa5277",
@@ -123,14 +125,14 @@
       },
       "locales": {
         "ar": {
-          "file": "5da14001bf7e",
+          "file": "c35e21a23a87",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 102,
+            "machine": 99,
             "stale": 0,
             "missing": 0
           },
@@ -266,8 +268,8 @@
               "h": "3c28ff5d6a86"
             },
             "layerPipes": {
-              "t": "Pipes",
-              "src": "machine",
+              "t": "الأنابيب",
+              "src": "manual",
               "h": "785af2a4ad3c"
             },
             "layerValves": {
@@ -405,6 +407,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "الطبقة {layer} لا تحتوي على حقل GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "لم يُرجع التتبع أي نتيجة.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "الأنابيب الناتجة عن التعقب",
               "src": "machine",
@@ -426,8 +438,8 @@
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
-              "t": "Barrier",
-              "src": "machine",
+              "t": "حاجز",
+              "src": "manual",
               "h": "10c02649e226"
             },
             "legendDry": {
@@ -446,8 +458,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "صمام",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -648,12 +660,12 @@
           }
         },
         "bg": {
-          "file": "40ebad87293b",
+          "file": "373b4818c018",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -930,6 +942,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Слой {layer} няма поле GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Трасирането не върна резултат.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Тръби с резултат от проследяването",
               "src": "machine",
@@ -1173,47 +1195,542 @@
           }
         },
         "bs": {
-          "file": "cc9180af7c30",
+          "file": "c505949af2fb",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 99,
             "existing": 0,
             "machine": 4,
             "stale": 0,
-            "missing": 98
+            "missing": 1
           },
           "entries": {
+            "traceTypes": {
+              "t": "Vrste praćenja ({count})",
+              "src": "manual",
+              "h": "dd0770b635ce"
+            },
+            "traceTypesPlaceholder": {
+              "t": "Odaberite praćenja",
+              "src": "manual",
+              "h": "7cebfbc47a2e"
+            },
+            "startingPoints": {
+              "t": "Početne tačke ({count})",
+              "src": "manual",
+              "h": "baf9c4c2e1af"
+            },
+            "startingPointsHint": {
+              "t": "Dodajte početne tačke za praćenje.",
+              "src": "manual",
+              "h": "d9e27268f391"
+            },
+            "barriers": {
+              "t": "Barijere ({count})",
+              "src": "manual",
+              "h": "6e074a5aa732"
+            },
+            "barriersHint": {
+              "t": "Dodajte barijere za praćenje.",
+              "src": "manual",
+              "h": "ffecc1a2b558"
+            },
+            "clickToAdd": {
+              "t": "Kliknite cijev ili ventil na mapi.",
+              "src": "manual",
+              "h": "20a6e64be1fa"
+            },
+            "stopAdding": {
+              "t": "Završi dodavanje",
+              "src": "manual",
+              "h": "ac7b2152b35a"
+            },
+            "removePoint": {
+              "t": "Ukloni {label}",
+              "src": "manual",
+              "h": "c80bfe5bbc3a"
+            },
             "clearPoints": {
               "t": "Ukloni",
               "src": "machine",
               "h": "4100ef4df528"
+            },
+            "needTraceType": {
+              "t": "Odaberite barem jednu vrstu praćenja.",
+              "src": "manual",
+              "h": "9caf2adf54e9"
+            },
+            "needStartingPoint": {
+              "t": "Dodajte barem jednu početnu tačku.",
+              "src": "manual",
+              "h": "ae9bf7496319"
+            },
+            "typeIsolation": {
+              "t": "Ventili za zatvaranje",
+              "src": "manual",
+              "h": "e179131b7e68"
+            },
+            "typeIsolationDesc": {
+              "t": "Pronalazi ventile koji isključuju početne tačke i cijevi koje ostaju bez vode.",
+              "src": "manual",
+              "h": "16b35a51c5da"
             },
             "typeConnected": {
               "t": "Spojen",
               "src": "machine",
               "h": "c2f9b7b4897f"
             },
+            "typeConnectedDesc": {
+              "t": "Pronalazi svaku cijev i tačku spojenu s početnim tačkama.",
+              "src": "manual",
+              "h": "9bdbacc854e7"
+            },
+            "typeConnectedValves": {
+              "t": "Spojeno do ventila",
+              "src": "manual",
+              "h": "dbf8586dbb39"
+            },
+            "typeConnectedValvesDesc": {
+              "t": "Pronalazi ono što je spojeno s početnim tačkama i zaustavlja se na najbližim ventilima.",
+              "src": "manual",
+              "h": "1358d787ba0c"
+            },
+            "needService": {
+              "t": "Ovaj alat još nije podešen. Vlasnik aplikacije treba dodati adresu servisa u postavkama widgeta.",
+              "src": "manual",
+              "h": "eab2c73c5ddf"
+            },
+            "needMap": {
+              "t": "Ovaj alat nije povezan s mapom. Vlasnik aplikacije treba odabrati mapu u postavkama widgeta.",
+              "src": "manual",
+              "h": "48c2b5285a0c"
+            },
+            "needMode": {
+              "t": "Sve vrste praćenja su isključene u postavkama widgeta.",
+              "src": "manual",
+              "h": "684e8cb3a00d"
+            },
+            "noResults": {
+              "t": "Pokrenite praćenje da biste ovdje vidjeli rezultate.",
+              "src": "manual",
+              "h": "f8082aa9607e"
+            },
+            "resultSummaryIsolation": {
+              "t": "Ventila za zatvaranje: {valves}, cijevi bez vode: {pipes}",
+              "src": "manual",
+              "h": "efbfbab8f247"
+            },
+            "resultSummaryConnected": {
+              "t": "Cijevi: {pipes}, ventila: {valves}",
+              "src": "manual",
+              "h": "40e8cfeb8a32"
+            },
+            "featureCounts": {
+              "t": "Pronađeni objekti",
+              "src": "manual",
+              "h": "3c28ff5d6a86"
+            },
+            "layerPipes": {
+              "t": "Cijevi",
+              "src": "manual",
+              "h": "785af2a4ad3c"
+            },
+            "layerValves": {
+              "t": "Ventili",
+              "src": "manual",
+              "h": "076890fea10d"
+            },
+            "layerSources": {
+              "t": "Pumpe",
+              "src": "manual",
+              "h": "95f9186df66a"
+            },
+            "layerOther": {
+              "t": "Ostale tačke",
+              "src": "manual",
+              "h": "d5f26d5b4723"
+            },
+            "closeHeading": {
+              "t": "Ventili za zatvaranje ({count})",
+              "src": "manual",
+              "h": "9c982ad070f6"
+            },
+            "valvesHeading": {
+              "t": "Ventili ({count})",
+              "src": "manual",
+              "h": "d4bbcecc5db2"
+            },
+            "notNeededCount": {
+              "t": "Obližnji ventili koje ostali već odsijecaju: {count}",
+              "src": "manual",
+              "h": "db00b6e64993"
+            },
+            "copyList": {
+              "t": "Kopiraj listu",
+              "src": "manual",
+              "h": "105c19e20f78"
+            },
+            "listCopied": {
+              "t": "Lista je kopirana.",
+              "src": "manual",
+              "h": "75bee372966c"
+            },
+            "copyFailed": {
+              "t": "Lista nije mogla biti kopirana. Označite tekst i kopirajte ga ručno.",
+              "src": "manual",
+              "h": "57db86ef8850"
+            },
             "zoomToResults": {
               "t": "Uvećaj na rezultate",
               "src": "machine",
               "h": "710f5f3be7e4"
             },
+            "zoomToValve": {
+              "t": "Zumiraj na {label}",
+              "src": "manual",
+              "h": "87bd3bf76124"
+            },
+            "noValves": {
+              "t": "Između ovih cijevi i pumpe nema ventila. Isključite ih na pumpi.",
+              "src": "manual",
+              "h": "2c0b92f0b9b3"
+            },
+            "noValvesNoSource": {
+              "t": "Oko ovih cijevi nisu pronađeni ventili.",
+              "src": "manual",
+              "h": "eaafee2db5d7"
+            },
+            "notFed": {
+              "t": "Mapa ne prikazuje pumpu spojenu s početnim tačkama, pa lista sadrži svaki ventil oko njih. U podacima o cijevima možda postoji prekid.",
+              "src": "manual",
+              "h": "3d80e028a939"
+            },
+            "sourceInside": {
+              "t": "Unutar ove dionice nalazi se pumpa. Pored zatvaranja ovih ventila isključite i pumpu.",
+              "src": "manual",
+              "h": "0feefea0122b"
+            },
+            "noSourceLayer": {
+              "t": "Sloj pumpi nije postavljen, pa lista sadrži svaki ventil oko početnih tačaka.",
+              "src": "manual",
+              "h": "eae7d477290d"
+            },
+            "dirtyAreas": {
+              "t": "Mreža ima izmijenjenih područja koja još treba validirati: {count}. Rezultati u njihovoj blizini možda nisu ažurni.",
+              "src": "manual",
+              "h": "4f71a112fff0"
+            },
+            "checkFirst": {
+              "t": "Prije zatvaranja bilo čega provjerite rezultat prema onome što znate s terena.",
+              "src": "manual",
+              "h": "a8d54fd154c3"
+            },
+            "working": {
+              "t": "Praćenje...",
+              "src": "manual",
+              "h": "58e686ad2533"
+            },
+            "loadingData": {
+              "t": "Čitanje mreže...",
+              "src": "manual",
+              "h": "b1592a8649bf"
+            },
+            "statusNoFeature": {
+              "t": "Tu ništa nije pronađeno. Zumirajte i kliknite tačno na cijev ili ventil.",
+              "src": "manual",
+              "h": "ca8afcf0b53d"
+            },
+            "statusAlreadyAdded": {
+              "t": "{label} je već na listi.",
+              "src": "manual",
+              "h": "204012f35492"
+            },
+            "statusAdded": {
+              "t": "Dodano: {label}.",
+              "src": "manual",
+              "h": "ef37e325b76b"
+            },
+            "statusDone": {
+              "t": "Praćenje je završeno. Pogledajte karticu Rezultati.",
+              "src": "manual",
+              "h": "a992cf980c52"
+            },
+            "statusCleared": {
+              "t": "Rezultati su obrisani.",
+              "src": "manual",
+              "h": "b19ba92cb6d4"
+            },
+            "errorTrace": {
+              "t": "Praćenje nije završeno. {detail}",
+              "src": "manual",
+              "h": "66e32cf8f8f1"
+            },
+            "errorData": {
+              "t": "Mreža nije mogla biti pročitana. {detail}",
+              "src": "manual",
+              "h": "b04e7eca76f8"
+            },
+            "errorNoGlobalId": {
+              "t": "Sloj {layer} nema polje GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Praćenje nije vratilo rezultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
+            "layerLines": {
+              "t": "Cijevi iz rezultata praćenja",
+              "src": "manual",
+              "h": "45a90b19ab5c"
+            },
+            "layerPoints": {
+              "t": "Ventili iz rezultata praćenja",
+              "src": "manual",
+              "h": "f3c446261244"
+            },
+            "layerFlags": {
+              "t": "Početne tačke i barijere praćenja",
+              "src": "manual",
+              "h": "ee3976fa5277"
+            },
+            "legendStart": {
+              "t": "Početna tačka",
+              "src": "manual",
+              "h": "79a43d7ed78f"
+            },
+            "legendBarrier": {
+              "t": "Barijera",
+              "src": "manual",
+              "h": "10c02649e226"
+            },
+            "legendDry": {
+              "t": "Bez vode",
+              "src": "manual",
+              "h": "48f782c80401"
+            },
             "legendConnected": {
               "t": "Spojen",
               "src": "machine",
               "h": "c2f9b7b4897f"
+            },
+            "legendClose": {
+              "t": "Ventil za zatvaranje",
+              "src": "manual",
+              "h": "3af771621e2a"
+            },
+            "legendValve": {
+              "t": "Ventil",
+              "src": "manual",
+              "h": "986d2de2ea6d"
+            },
+            "helpIntro": {
+              "t": "Ovaj alat prati kako su cijevi spojene i odgovara na pitanja poput toga koje ventile treba zatvoriti. Odaberite temu ispod.",
+              "src": "manual",
+              "h": "2aea71d13953"
+            },
+            "helpSearchPlaceholder": {
+              "t": "Pretraži ovaj vodič",
+              "src": "manual",
+              "h": "18fa283c039e"
+            },
+            "helpNoMatches": {
+              "t": "Ništa u ovom vodiču ne odgovara toj riječi.",
+              "src": "manual",
+              "h": "ae4407ee259a"
+            },
+            "firstRunBody": {
+              "t": "Odaberite vrstu praćenja, dodajte početnu tačku na mapi, zatim pritisnite Pokreni.",
+              "src": "manual",
+              "h": "45ce3eb9605c"
+            },
+            "helpStartTitle": {
+              "t": "Počnite ovdje",
+              "src": "manual",
+              "h": "54acc2806d4d"
+            },
+            "helpStart1": {
+              "t": "Pod \"{types}\" odaberite šta želite saznati.",
+              "src": "manual",
+              "h": "37534b60a7d5"
+            },
+            "helpStart2": {
+              "t": "Pod \"{starts}\" pritisnite \"{add}\" i kliknite cijev ili ventil na mapi.",
+              "src": "manual",
+              "h": "209699fcc7dd"
+            },
+            "helpStart3": {
+              "t": "Pritisnite \"{run}\".",
+              "src": "manual",
+              "h": "b103dfba7cf2"
+            },
+            "helpStart4": {
+              "t": "Panel se prebacuje na \"{results}\". Rezultat je obojen i na mapi.",
+              "src": "manual",
+              "h": "b08b2296543b"
+            },
+            "helpTypesTitle": {
+              "t": "Vrste praćenja",
+              "src": "manual",
+              "h": "51f250c13ce5"
+            },
+            "helpTypesIntro": {
+              "t": "Možete odabrati više od jedne. Svaka dobija svoj rezultat.",
+              "src": "manual",
+              "h": "11429d1ef208"
+            },
+            "helpTypeIsolation": {
+              "t": "\"{name}\" služi za popravke. Navodi ventile koji isključuju vaše početne tačke i prikazuje cijevi koje ostaju bez vode.",
+              "src": "manual",
+              "h": "ecf6084a7685"
+            },
+            "helpTypeIsolation2": {
+              "t": "Voda za navodnjavanje je pod pritiskom i može doći s više strana. Alat provjerava svaku stranu, pa ventil dolazi na listu samo ako voda i dalje može doći do njega.",
+              "src": "manual",
+              "h": "8a5a9c9531bb"
+            },
+            "helpTypeConnected": {
+              "t": "\"{name}\" prikazuje sve što je spojeno s vašim početnim tačkama. Dio koji se ne osvijetli nije spojen u podacima mape, što je često mali prekid koji vrijedi prijaviti.",
+              "src": "manual",
+              "h": "7979b8f2f4d8"
+            },
+            "helpTypeConnectedValves": {
+              "t": "\"{name}\" prikazuje samo dio između najbližih ventila.",
+              "src": "manual",
+              "h": "d876325d81b5"
+            },
+            "helpPointsTitle": {
+              "t": "Početne tačke i barijere",
+              "src": "manual",
+              "h": "57be8358acdd"
+            },
+            "helpPoints1": {
+              "t": "Početna tačka je mjesto gdje praćenje počinje. Dodajte koliko god vam treba.",
+              "src": "manual",
+              "h": "764daf410efc"
+            },
+            "helpPoints2": {
+              "t": "Barijera je mjesto kroz koje praćenje ne može proći, na primjer ventil za koji već znate da je zatvoren.",
+              "src": "manual",
+              "h": "44dac564151e"
+            },
+            "helpPoints3": {
+              "t": "Klik tačno na ventil bira ventil. Klik bilo gdje drugdje na cijevi bira cijev.",
+              "src": "manual",
+              "h": "b3cd565f06eb"
+            },
+            "helpPoints4": {
+              "t": "Svaka tačka se prikazuje na mapi: zelena za početnu tačku, crvena za barijeru. Uklonite je pomoću X pored nje na listi.",
+              "src": "manual",
+              "h": "f63a47345dd6"
+            },
+            "helpPoints5": {
+              "t": "Pritisnite \"{reset}\" da obrišete sve tačke i počnete ispočetka.",
+              "src": "manual",
+              "h": "6c683ffd6220"
+            },
+            "helpResultTitle": {
+              "t": "Čitanje rezultata",
+              "src": "manual",
+              "h": "0d386984df73"
+            },
+            "helpResult1": {
+              "t": "Otvorite rezultat da vidite šta je pronađeno, prebrojano po slojevima.",
+              "src": "manual",
+              "h": "642cd2a32612"
+            },
+            "helpResultIsolation": {
+              "t": "Za \"{name}\" crveni ventili na mapi su oni koje treba zatvoriti, a narandžaste cijevi ostaju bez vode.",
+              "src": "manual",
+              "h": "df141be226ef"
+            },
+            "helpResult2": {
+              "t": "Kliknite ventil na listi da zumirate mapu na njega.",
+              "src": "manual",
+              "h": "c7804eb60fe1"
+            },
+            "helpResultCopy": {
+              "t": "Pritisnite \"{copy}\" da zalijepite listu ventila u e-mail ili radni nalog.",
+              "src": "manual",
+              "h": "663e0421fdc9"
+            },
+            "helpResult3": {
+              "t": "Pritisnite \"{clear}\" da uklonite boje s mape.",
+              "src": "manual",
+              "h": "fa02071c3ac9"
+            },
+            "helpResultConditional": {
+              "t": "Žuta napomena u rezultatu znači da je alat pronašao nešto što treba ponovo provjeriti, na primjer izmjenu koja nije validirana.",
+              "src": "manual",
+              "h": "49a023730231"
+            },
+            "helpTroubleTitle": {
+              "t": "Ako nešto pođe po zlu",
+              "src": "manual",
+              "h": "fd2c4e1fdd8d"
+            },
+            "helpTroubleNoPipe": {
+              "t": "Ako alat kaže da ništa nije pronađeno, zumirajte bliže i kliknite tačno na liniju ili ventil.",
+              "src": "manual",
+              "h": "d6bd27190786"
+            },
+            "helpTroubleNotFed": {
+              "t": "Ako alat kaže da nijedna pumpa nije spojena s početnim tačkama, podaci mape negdje između njih imaju prekid. Lista ventila i dalje sadrži svaki ventil oko njih.",
+              "src": "manual",
+              "h": "72271e2e01fa"
+            },
+            "helpTroubleWrong": {
+              "t": "Ako nedostaje ventil koji očekujete, možda nije prikačen na cijev u podacima mape. Prijavite to da se podaci isprave.",
+              "src": "manual",
+              "h": "1e59baaff1cf"
+            },
+            "helpTroubleError": {
+              "t": "Ako se praćenje ne završi, sačekajte trenutak i ponovo pritisnite \"{run}\".",
+              "src": "manual",
+              "h": "34c1b04fd730"
+            },
+            "helpTroubleSetup": {
+              "t": "Ako panel kaže da alat nije podešen, vlasnik aplikacije treba dovršiti postavke widgeta.",
+              "src": "manual",
+              "h": "9f354d6e2f3e"
+            },
+            "helpTroubleContact": {
+              "t": "Još uvijek ne ide? Obratite se GIS odjeljenju.",
+              "src": "manual",
+              "h": "a63b05089f49"
+            },
+            "helpTipsTitle": {
+              "t": "Savjeti",
+              "src": "manual",
+              "h": "4cf1b54b003a"
+            },
+            "helpTips1": {
+              "t": "Rezultat je dobar koliko i podaci mape. Prije zatvaranja bilo čega provjerite ga prema onome što znate s terena.",
+              "src": "manual",
+              "h": "dcc0a3598001"
+            },
+            "helpTips2": {
+              "t": "Uključite slojeve ventila i cijevi na mapi da se boje lakše čitaju.",
+              "src": "manual",
+              "h": "7395100e3c88"
+            },
+            "helpTips3": {
+              "t": "Promijenite tačke i ponovo pritisnite \"{run}\" kad god želite. Stari rezultat se zamjenjuje.",
+              "src": "manual",
+              "h": "2a94316f418a"
             }
           }
         },
         "ca": {
-          "file": "b269dfe4ba22",
+          "file": "000a6d94ccb5",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -1490,6 +2007,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "La capa {layer} no té cap camp GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "El traçat no ha retornat cap resultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Traça les canonades de resultats",
               "src": "machine",
@@ -1733,12 +2260,12 @@
           }
         },
         "cs": {
-          "file": "ebeea8fb63d2",
+          "file": "cd00040c1659",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -2015,6 +2542,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Vrstva {layer} nemá pole GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Trasování nevrátilo žádný výsledek.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Stopové trubky",
               "src": "machine",
@@ -2258,12 +2795,12 @@
           }
         },
         "da": {
-          "file": "7cbbbc5f5bf5",
+          "file": "e5d77c2c9194",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -2540,6 +3077,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Lag {layer} har intet GlobalID-felt.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Sporingen returnerede intet resultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Spor resulterende rør",
               "src": "machine",
@@ -2783,12 +3330,12 @@
           }
         },
         "de": {
-          "file": "d494a4884c1d",
+          "file": "cc0aabc274b3",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -3065,6 +3612,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Layer {layer} hat kein GlobalID-Feld.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Die Verfolgung hat kein Ergebnis zurückgegeben.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Rückverfolgungsrohre",
               "src": "machine",
@@ -3308,12 +3865,12 @@
           }
         },
         "el": {
-          "file": "d6a0af44580e",
+          "file": "75a61f1ca2ba",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -3590,6 +4147,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Το θεματικό επίπεδο {layer} δεν έχει πεδίο GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Η ανίχνευση δεν επέστρεψε αποτέλεσμα.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Σωλήνες ιχνοστοιχείων",
               "src": "machine",
@@ -3833,14 +4400,14 @@
           }
         },
         "es": {
-          "file": "686d078ef79c",
+          "file": "e98a3e3cf29a",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 6,
             "existing": 0,
-            "machine": 102,
+            "machine": 98,
             "stale": 0,
             "missing": 0
           },
@@ -3886,8 +4453,8 @@
               "h": "20a6e64be1fa"
             },
             "stopAdding": {
-              "t": "Done adding",
-              "src": "machine",
+              "t": "Terminar de agregar",
+              "src": "manual",
               "h": "ac7b2152b35a"
             },
             "removePoint": {
@@ -4016,8 +4583,8 @@
               "h": "105c19e20f78"
             },
             "listCopied": {
-              "t": "List copied.",
-              "src": "machine",
+              "t": "Lista copiada.",
+              "src": "manual",
               "h": "75bee372966c"
             },
             "copyFailed": {
@@ -4115,9 +4682,19 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "La capa {layer} no tiene un campo GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "El rastreo no devolvió ningún resultado.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
-              "t": "Trace result pipes",
-              "src": "machine",
+              "t": "Tuberías del resultado del rastreo",
+              "src": "manual",
               "h": "45a90b19ab5c"
             },
             "layerPoints": {
@@ -4136,8 +4713,8 @@
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
-              "t": "Barrier",
-              "src": "machine",
+              "t": "Barrera",
+              "src": "manual",
               "h": "10c02649e226"
             },
             "legendDry": {
@@ -4358,14 +4935,14 @@
           }
         },
         "et": {
-          "file": "0808db49a62c",
+          "file": "2c59351b0b31",
           "counts": {
-            "esri": 12,
-            "esri-check": 0,
+            "esri": 11,
+            "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 102,
+            "machine": 101,
             "stale": 0,
             "missing": 0
           },
@@ -4640,6 +5217,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Kihil {layer} pole GlobalID välja.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Jälitus ei andnud tulemust.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Jälitustulemuse torud",
               "src": "machine",
@@ -4661,8 +5248,8 @@
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
-              "t": "Barrier",
-              "src": "machine",
+              "t": "Tõke",
+              "src": "manual",
               "h": "10c02649e226"
             },
             "legendDry": {
@@ -4883,12 +5470,12 @@
           }
         },
         "fi": {
-          "file": "f6b58f5384be",
+          "file": "94c2027027b3",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -5165,6 +5752,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Tasolla {layer} ei ole GlobalID-kenttää.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Jäljitys ei palauttanut tulosta.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Jäljitysputket",
               "src": "machine",
@@ -5408,14 +6005,14 @@
           }
         },
         "fr": {
-          "file": "a3f6efa0dac2",
+          "file": "01013c75a9c7",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 102,
+            "machine": 99,
             "stale": 0,
             "missing": 0
           },
@@ -5556,8 +6153,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Vannes",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -5576,8 +6173,8 @@
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valves ({count})",
-              "src": "machine",
+              "t": "Vannes ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -5690,6 +6287,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "La couche {layer} n'a pas de champ GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Le traçage n'a renvoyé aucun résultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Tracer les tubes de résultat",
               "src": "machine",
@@ -5731,8 +6338,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Vanne",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -5933,14 +6540,14 @@
           }
         },
         "he": {
-          "file": "3e1924b6dd37",
+          "file": "3dcbad6b7ea8",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 102,
+            "machine": 99,
             "stale": 0,
             "missing": 0
           },
@@ -6081,8 +6688,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "מגופים",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -6101,8 +6708,8 @@
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valves ({count})",
-              "src": "machine",
+              "t": "מגופים ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -6215,6 +6822,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "לשכבה {layer} אין שדה GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "המעקב לא החזיר תוצאה.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "תוצאה של צינורות",
               "src": "machine",
@@ -6256,8 +6873,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "מגוף",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -6458,16 +7075,16 @@
           }
         },
         "hr": {
-          "file": "a6a9f913c56e",
+          "file": "3167b1ed73c1",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 11,
             "existing": 0,
-            "machine": 100,
+            "machine": 93,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6515,6 +7132,11 @@
               "src": "machine",
               "h": "ac7b2152b35a"
             },
+            "removePoint": {
+              "t": "Ukloni {label}",
+              "src": "manual",
+              "h": "c80bfe5bbc3a"
+            },
             "clearPoints": {
               "t": "Ukloni",
               "src": "machine",
@@ -6531,8 +7153,8 @@
               "h": "ae9bf7496319"
             },
             "typeIsolation": {
-              "t": "Valute za zatvaranje",
-              "src": "machine",
+              "t": "Ventili za zatvaranje",
+              "src": "manual",
               "h": "e179131b7e68"
             },
             "typeIsolationDesc": {
@@ -6601,8 +7223,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valute",
-              "src": "machine",
+              "t": "Ventili",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -6616,13 +7238,13 @@
               "h": "d5f26d5b4723"
             },
             "closeHeading": {
-              "t": "Valute za zatvaranje ({count})",
-              "src": "machine",
+              "t": "Ventili za zatvaranje ({count})",
+              "src": "manual",
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valute ({count})",
-              "src": "machine",
+              "t": "Ventili ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -6649,6 +7271,11 @@
               "t": "Uvećaj na rezultate",
               "src": "machine",
               "h": "710f5f3be7e4"
+            },
+            "zoomToValve": {
+              "t": "Zumiraj na {label}",
+              "src": "manual",
+              "h": "87bd3bf76124"
             },
             "noValves": {
               "t": "Nema ventila između ovih cijevi i pumpe.",
@@ -6730,6 +7357,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Sloj {layer} nema polje GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Praćenje nije vratilo rezultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Cijevi za praćenje rezultata",
               "src": "machine",
@@ -6766,13 +7403,13 @@
               "h": "c2f9b7b4897f"
             },
             "legendClose": {
-              "t": "Valve to close",
-              "src": "machine",
+              "t": "Ventil za zatvaranje",
+              "src": "manual",
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Ventil",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -6791,8 +7428,8 @@
               "h": "ae4407ee259a"
             },
             "firstRunBody": {
-              "t": "Odaberite vrstu traga, dodajte početnu točku na karti, zatim pritisnite Run.",
-              "src": "machine",
+              "t": "Odaberite vrstu traga, dodajte početnu točku na karti, zatim pritisnite Pokreni.",
+              "src": "manual",
               "h": "45ce3eb9605c"
             },
             "helpStartTitle": {
@@ -6973,12 +7610,12 @@
           }
         },
         "hu": {
-          "file": "171b1ff3885e",
+          "file": "65ee54f29d65",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -7255,6 +7892,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "A(z) {layer} rétegnek nincs GlobalID mezője.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "A nyomkövetés nem adott eredményt.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Nyomtávcső",
               "src": "machine",
@@ -7498,14 +8145,14 @@
           }
         },
         "id": {
-          "file": "360df89891b8",
+          "file": "0e65c1cf9130",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 6,
             "existing": 0,
-            "machine": 102,
+            "machine": 98,
             "stale": 0,
             "missing": 0
           },
@@ -7536,8 +8183,8 @@
               "h": "d9e27268f391"
             },
             "barriers": {
-              "t": "Barriers ({count})",
-              "src": "machine",
+              "t": "Penghalang ({count})",
+              "src": "manual",
               "h": "6e074a5aa732"
             },
             "barriersHint": {
@@ -7651,8 +8298,8 @@
               "h": "076890fea10d"
             },
             "layerSources": {
-              "t": "Pumps",
-              "src": "machine",
+              "t": "Pompa",
+              "src": "manual",
               "h": "95f9186df66a"
             },
             "layerOther": {
@@ -7736,8 +8383,8 @@
               "h": "a8d54fd154c3"
             },
             "working": {
-              "t": "Tracing...",
-              "src": "machine",
+              "t": "Menelusuri...",
+              "src": "manual",
               "h": "58e686ad2533"
             },
             "loadingData": {
@@ -7780,6 +8427,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Layer {layer} tidak memiliki bidang GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Penelusuran tidak mengembalikan hasil.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Jejak pipa hasil",
               "src": "machine",
@@ -7801,8 +8458,8 @@
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
-              "t": "Barrier",
-              "src": "machine",
+              "t": "Penghalang",
+              "src": "manual",
               "h": "10c02649e226"
             },
             "legendDry": {
@@ -8023,12 +8680,12 @@
           }
         },
         "it": {
-          "file": "9eafdaf4367f",
+          "file": "839bb8d418b2",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -8305,6 +8962,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Il layer {layer} non ha un campo GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Il tracciamento non ha restituito alcun risultato.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Tubi di risultato Trace",
               "src": "machine",
@@ -8548,12 +9215,12 @@
           }
         },
         "ja": {
-          "file": "23182763e77b",
+          "file": "d19fb6406028",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -8830,6 +9497,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "レイヤー {layer} に GlobalID フィールドがありません。",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "トレースから結果が返されませんでした。",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "トレース結果パイプ",
               "src": "machine",
@@ -9073,12 +9750,12 @@
           }
         },
         "ko": {
-          "file": "08c7aa226da4",
+          "file": "816ac0b8a57d",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -9355,6 +10032,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "레이어 {layer}에 GlobalID 필드가 없습니다.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "추적 결과가 반환되지 않았습니다.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "공급 업체",
               "src": "machine",
@@ -9598,12 +10285,12 @@
           }
         },
         "lt": {
-          "file": "9dd6e31a4e09",
+          "file": "fa1e716e2247",
           "counts": {
             "esri": 11,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -9880,6 +10567,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Sluoksnis {layer} neturi GlobalID lauko.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Sekimas negrąžino rezultato.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Sekti rezultatų vamzdžius",
               "src": "machine",
@@ -10123,12 +10820,12 @@
           }
         },
         "lv": {
-          "file": "79cb9619bd68",
+          "file": "d3ca2d3a48cd",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -10405,6 +11102,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Slānim {layer} nav GlobalID lauka.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Izsekošana neatgrieza rezultātu.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Izsekošanas rezultātu caurules",
               "src": "machine",
@@ -10648,14 +11355,14 @@
           }
         },
         "no": {
-          "file": "a5ce82836d49",
+          "file": "8909dbc805b8",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 7,
             "existing": 0,
-            "machine": 102,
+            "machine": 97,
             "stale": 0,
             "missing": 0
           },
@@ -10796,8 +11503,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Ventiler",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -10816,8 +11523,8 @@
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valves ({count})",
-              "src": "machine",
+              "t": "Ventiler ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -10886,8 +11593,8 @@
               "h": "a8d54fd154c3"
             },
             "working": {
-              "t": "Tracing...",
-              "src": "machine",
+              "t": "Sporer...",
+              "src": "manual",
               "h": "58e686ad2533"
             },
             "loadingData": {
@@ -10930,6 +11637,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Laget {layer} har ikke noe GlobalID-felt.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Sporingen returnerte ikke noe resultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Sporresultatrør",
               "src": "machine",
@@ -10951,8 +11668,8 @@
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
-              "t": "Barrier",
-              "src": "machine",
+              "t": "Barriere",
+              "src": "manual",
               "h": "10c02649e226"
             },
             "legendDry": {
@@ -10971,8 +11688,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Ventil",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -11173,14 +11890,14 @@
           }
         },
         "nl": {
-          "file": "a57a3114a39a",
+          "file": "20ddc69bfd45",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 102,
+            "machine": 100,
             "stale": 0,
             "missing": 0
           },
@@ -11191,8 +11908,8 @@
               "h": "6a7fc451c187"
             },
             "traceTypes": {
-              "t": "Trace types ({count})",
-              "src": "machine",
+              "t": "Traceringstypen ({count})",
+              "src": "manual",
               "h": "dd0770b635ce"
             },
             "traceTypesPlaceholder": {
@@ -11455,6 +12172,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Laag {layer} heeft geen GlobalID-veld.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "De tracering gaf geen resultaat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Trace resultaat pijpen",
               "src": "machine",
@@ -11546,8 +12273,8 @@
               "h": "b08b2296543b"
             },
             "helpTypesTitle": {
-              "t": "Trace types",
-              "src": "machine",
+              "t": "Traceringstypen",
+              "src": "manual",
               "h": "51f250c13ce5"
             },
             "helpTypesIntro": {
@@ -11698,12 +12425,12 @@
           }
         },
         "pl": {
-          "file": "165784221e67",
+          "file": "896bf7670310",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -11980,6 +12707,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Warstwa {layer} nie ma pola GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Śledzenie nie zwróciło wyniku.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Rury śledzące",
               "src": "machine",
@@ -12223,12 +12960,12 @@
           }
         },
         "pt-br": {
-          "file": "9786ce231858",
+          "file": "33367be82001",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -12505,6 +13242,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "A camada {layer} não tem um campo GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "O rastreamento não retornou nenhum resultado.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Rastros de canos de resultado",
               "src": "machine",
@@ -12748,12 +13495,12 @@
           }
         },
         "pt-pt": {
-          "file": "038cb2e6e4e4",
+          "file": "9411bdcdb5f9",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -13030,6 +13777,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "A camada {layer} não tem um campo GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "O traçado não devolveu nenhum resultado.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Tubos de resultado de traços",
               "src": "machine",
@@ -13273,12 +14030,12 @@
           }
         },
         "ro": {
-          "file": "3507ebce3465",
+          "file": "817c51083085",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -13555,6 +14312,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Stratul {layer} nu are un câmp GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Urmărirea nu a returnat niciun rezultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Conducte rezultate Trace",
               "src": "machine",
@@ -13798,12 +14565,12 @@
           }
         },
         "ru": {
-          "file": "ae9214eee506",
+          "file": "3e9e84a8dd11",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -14080,6 +14847,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "В слое {layer} нет поля GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Трассировка не вернула результата.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Трубы слежения",
               "src": "machine",
@@ -14323,12 +15100,12 @@
           }
         },
         "sk": {
-          "file": "9989139ffa7f",
+          "file": "459dea232c76",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -14605,6 +15382,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Vrstva {layer} nemá pole GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Trasovanie nevrátilo žiadny výsledok.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Stopové výstupné potrubia",
               "src": "machine",
@@ -14848,12 +15635,12 @@
           }
         },
         "sl": {
-          "file": "24d5cbfde090",
+          "file": "4420af7396bb",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -15130,6 +15917,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Sloj {layer} nima polja GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Sledenje ni vrnilo rezultata.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Cevi s sledmi",
               "src": "machine",
@@ -15373,14 +16170,14 @@
           }
         },
         "sr": {
-          "file": "2b5f29310d7e",
+          "file": "fa2c6805c6ce",
           "counts": {
-            "esri": 12,
+            "esri": 11,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 27,
             "existing": 0,
-            "machine": 102,
+            "machine": 78,
             "stale": 0,
             "missing": 0
           },
@@ -15406,8 +16203,8 @@
               "h": "baf9c4c2e1af"
             },
             "startingPointsHint": {
-              "t": "Dodaj poèetne taèke za trag.",
-              "src": "machine",
+              "t": "Dodaj početne tačke za trag.",
+              "src": "manual",
               "h": "d9e27268f391"
             },
             "barriers": {
@@ -15446,8 +16243,8 @@
               "h": "9caf2adf54e9"
             },
             "needStartingPoint": {
-              "t": "Dodaj bar jednu polaznu taèku.",
-              "src": "machine",
+              "t": "Dodaj bar jednu polaznu tačku.",
+              "src": "manual",
               "h": "ae9bf7496319"
             },
             "typeIsolation": {
@@ -15456,8 +16253,8 @@
               "h": "e179131b7e68"
             },
             "typeIsolationDesc": {
-              "t": "Pronalazi ventile koji gase polazne taèke i cevi koje gube vodu.",
-              "src": "machine",
+              "t": "Pronalazi ventile koji gase polazne tačke i cevi koje gube vodu.",
+              "src": "manual",
               "h": "16b35a51c5da"
             },
             "typeConnected": {
@@ -15466,8 +16263,8 @@
               "h": "c2f9b7b4897f"
             },
             "typeConnectedDesc": {
-              "t": "Pronalazi svaku cev i taèku spojenu sa polaznim taèkama.",
-              "src": "machine",
+              "t": "Pronalazi svaku cev i tačku spojenu sa polaznim tačkama.",
+              "src": "manual",
               "h": "9bdbacc854e7"
             },
             "typeConnectedValves": {
@@ -15476,8 +16273,8 @@
               "h": "dbf8586dbb39"
             },
             "typeConnectedValvesDesc": {
-              "t": "Nalazi ono što je spojeno sa polaznim taèkama, zaustavlja se kod najbližih ventila.",
-              "src": "machine",
+              "t": "Nalazi ono što je spojeno sa polaznim tačkama, zaustavlja se kod najbližih ventila.",
+              "src": "manual",
               "h": "1358d787ba0c"
             },
             "needService": {
@@ -15491,8 +16288,8 @@
               "h": "48c2b5285a0c"
             },
             "needMode": {
-              "t": "Svaki tip traga je iskljuèen u postavkama vidžeta.",
-              "src": "machine",
+              "t": "Svaki tip traga je isključen u postavkama vidžeta.",
+              "src": "manual",
               "h": "684e8cb3a00d"
             },
             "noResults": {
@@ -15521,8 +16318,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Ventili",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -15531,8 +16328,8 @@
               "h": "95f9186df66a"
             },
             "layerOther": {
-              "t": "Druge taèke.",
-              "src": "machine",
+              "t": "Druge tačke.",
+              "src": "manual",
               "h": "d5f26d5b4723"
             },
             "closeHeading": {
@@ -15541,8 +16338,8 @@
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valves ({count})",
-              "src": "machine",
+              "t": "Ventili ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -15586,13 +16383,13 @@
               "h": "eaafee2db5d7"
             },
             "notFed": {
-              "t": "Mapa ne pokazuje pumpu spojenu sa polaznim taèkama, tako da lista drži svaki ventil oko sebe.",
-              "src": "machine",
+              "t": "Mapa ne pokazuje pumpu spojenu sa polaznim tačkama, tako da lista drži svaki ventil oko sebe.",
+              "src": "manual",
               "h": "3d80e028a939"
             },
             "sourceInside": {
-              "t": "Pumpa se nalazi u ovom delu, iskljuèuje pumpu i zatvara ventile.",
-              "src": "machine",
+              "t": "Pumpa se nalazi u ovom delu, isključuje pumpu i zatvara ventile.",
+              "src": "manual",
               "h": "0feefea0122b"
             },
             "noSourceLayer": {
@@ -15641,8 +16438,8 @@
               "h": "a992cf980c52"
             },
             "statusCleared": {
-              "t": "Rezultati su èisti.",
-              "src": "machine",
+              "t": "Rezultati su čisti.",
+              "src": "manual",
               "h": "b19ba92cb6d4"
             },
             "errorTrace": {
@@ -15655,6 +16452,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Sloj {layer} nema polje GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Praćenje nije vratilo rezultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Tragovi su rezultat cevi.",
               "src": "machine",
@@ -15666,13 +16473,13 @@
               "h": "f3c446261244"
             },
             "layerFlags": {
-              "t": "Tragovi startnih taèaka i barijera.",
-              "src": "machine",
+              "t": "Tragovi startnih tačaka i barijera.",
+              "src": "manual",
               "h": "ee3976fa5277"
             },
             "legendStart": {
-              "t": "Poèetna taèka.",
-              "src": "machine",
+              "t": "Početna tačka.",
+              "src": "manual",
               "h": "79a43d7ed78f"
             },
             "legendBarrier": {
@@ -15696,8 +16503,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Ventil",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -15706,23 +16513,28 @@
               "h": "2aea71d13953"
             },
             "helpSearchPlaceholder": {
-              "t": "Pretražite ovaj vodiè.",
-              "src": "machine",
+              "t": "Pretražite ovaj vodič.",
+              "src": "manual",
               "h": "18fa283c039e"
             },
             "helpNoMatches": {
-              "t": "Ništa u ovom vodièu ne odgovara toj reèi.",
-              "src": "machine",
+              "t": "Ništa u ovom vodiču ne odgovara toj reči.",
+              "src": "manual",
               "h": "ae4407ee259a"
             },
             "firstRunBody": {
-              "t": "Izaberi tip traga, dodaj polaznu taèku na mapi, onda pritisni Trèanje.",
-              "src": "machine",
+              "t": "Izaberi tip traga, dodaj polaznu tačku na mapi, onda pritisni Pokreni.",
+              "src": "manual",
               "h": "45ce3eb9605c"
             },
+            "firstRunHelpLink": {
+              "t": "Otvori vodič.",
+              "src": "manual",
+              "h": "2447dd6134ea"
+            },
             "helpStartTitle": {
-              "t": "Poèni ovde.",
-              "src": "machine",
+              "t": "Počni ovde.",
+              "src": "manual",
               "h": "54acc2806d4d"
             },
             "helpStart1": {
@@ -15781,8 +16593,8 @@
               "h": "57be8358acdd"
             },
             "helpPoints1": {
-              "t": "Poèetna taèka je gde trag poèinje.",
-              "src": "machine",
+              "t": "Početna tačka je gde trag počinje.",
+              "src": "manual",
               "h": "764daf410efc"
             },
             "helpPoints2": {
@@ -15791,13 +16603,13 @@
               "h": "44dac564151e"
             },
             "helpPoints3": {
-              "t": "Klikom pravo na ventil bira se ventil, klikom bilo gde drugo na cev provlaèi se cev.",
-              "src": "machine",
+              "t": "Klikom pravo na ventil bira se ventil, klikom bilo gde drugo na cev provlači se cev.",
+              "src": "manual",
               "h": "b3cd565f06eb"
             },
             "helpPoints4": {
-              "t": "Svaka taèka pokazuje na mapi: zelena za startnu taèku, crvena za barijeru.",
-              "src": "machine",
+              "t": "Svaka tačka pokazuje na mapi: zelena za startnu tačku, crvena za barijeru.",
+              "src": "manual",
               "h": "f63a47345dd6"
             },
             "helpPoints5": {
@@ -15851,13 +16663,13 @@
               "h": "d6bd27190786"
             },
             "helpTroubleNotFed": {
-              "t": "Ako alat kaže da nijedna pumpa nije spojena sa polaznim taèkama, podaci mape imaju prazninu negde izmeðu njih.",
-              "src": "machine",
+              "t": "Ako alat kaže da nijedna pumpa nije spojena sa polaznim tačkama, podaci mape imaju prazninu negde izmeðu njih.",
+              "src": "manual",
               "h": "72271e2e01fa"
             },
             "helpTroubleWrong": {
-              "t": "Ako nedostaje ventil koji oèekujete, možda neæe biti ispucan u cevi u podacima mape.",
-              "src": "machine",
+              "t": "Ako nedostaje ventil koji očekujete, možda neæe biti ispucan u cevi u podacima mape.",
+              "src": "manual",
               "h": "1e59baaff1cf"
             },
             "helpTroubleError": {
@@ -15898,14 +16710,14 @@
           }
         },
         "sv": {
-          "file": "0d76de692a62",
+          "file": "253ef100b057",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 9,
             "existing": 0,
-            "machine": 102,
+            "machine": 95,
             "stale": 0,
             "missing": 0
           },
@@ -15951,8 +16763,8 @@
               "h": "20a6e64be1fa"
             },
             "stopAdding": {
-              "t": "Done adding",
-              "src": "machine",
+              "t": "Klar",
+              "src": "manual",
               "h": "ac7b2152b35a"
             },
             "removePoint": {
@@ -16041,13 +16853,13 @@
               "h": "3c28ff5d6a86"
             },
             "layerPipes": {
-              "t": "Pipes",
-              "src": "machine",
+              "t": "Ledningar",
+              "src": "manual",
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Ventiler",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -16076,8 +16888,8 @@
               "h": "db00b6e64993"
             },
             "copyList": {
-              "t": "Copy list",
-              "src": "machine",
+              "t": "Kopiera lista",
+              "src": "manual",
               "h": "105c19e20f78"
             },
             "listCopied": {
@@ -16136,8 +16948,8 @@
               "h": "a8d54fd154c3"
             },
             "working": {
-              "t": "Tracing...",
-              "src": "machine",
+              "t": "Spårar...",
+              "src": "manual",
               "h": "58e686ad2533"
             },
             "loadingData": {
@@ -16180,9 +16992,19 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Lagret {layer} har inget GlobalID-fält.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Spårningen gav inget resultat.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
-              "t": "Trace result pipes",
-              "src": "machine",
+              "t": "Ledningar i spårningsresultatet",
+              "src": "manual",
               "h": "45a90b19ab5c"
             },
             "layerPoints": {
@@ -16221,8 +17043,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Ventil",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -16423,12 +17245,12 @@
           }
         },
         "th": {
-          "file": "03ba0373b729",
+          "file": "19a0d3595587",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -16705,6 +17527,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "ชั้นข้อมูล {layer} ไม่มีฟิลด์ GlobalID",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "การติดตามไม่ได้ส่งผลลัพธ์กลับมา",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "แทร็กเสียง",
               "src": "machine",
@@ -16948,14 +17780,14 @@
           }
         },
         "tr": {
-          "file": "ba86385f6bf6",
+          "file": "3c73d47f4773",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 9,
             "existing": 0,
-            "machine": 102,
+            "machine": 95,
             "stale": 0,
             "missing": 0
           },
@@ -17026,8 +17858,8 @@
               "h": "ae9bf7496319"
             },
             "typeIsolation": {
-              "t": "Valves to close",
-              "src": "machine",
+              "t": "Kapatılacak vanalar",
+              "src": "manual",
               "h": "e179131b7e68"
             },
             "typeIsolationDesc": {
@@ -17036,8 +17868,8 @@
               "h": "16b35a51c5da"
             },
             "typeConnected": {
-              "t": "Connected",
-              "src": "machine",
+              "t": "Bağlı",
+              "src": "manual",
               "h": "c2f9b7b4897f"
             },
             "typeConnectedDesc": {
@@ -17091,13 +17923,13 @@
               "h": "3c28ff5d6a86"
             },
             "layerPipes": {
-              "t": "Pipes",
-              "src": "machine",
+              "t": "Borular",
+              "src": "manual",
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Vanalar",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -17186,8 +18018,8 @@
               "h": "a8d54fd154c3"
             },
             "working": {
-              "t": "Tracing...",
-              "src": "machine",
+              "t": "İzleniyor...",
+              "src": "manual",
               "h": "58e686ad2533"
             },
             "loadingData": {
@@ -17230,6 +18062,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "{layer} katmanında GlobalID alanı yok.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "İzleme sonuç döndürmedi.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Trace result borular",
               "src": "machine",
@@ -17261,8 +18103,8 @@
               "h": "48f782c80401"
             },
             "legendConnected": {
-              "t": "Connected",
-              "src": "machine",
+              "t": "Bağlı",
+              "src": "manual",
               "h": "c2f9b7b4897f"
             },
             "legendClose": {
@@ -17271,8 +18113,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Vana",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -17473,12 +18315,12 @@
           }
         },
         "zh-cn": {
-          "file": "23f1a1acb95b",
+          "file": "5e580df54278",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -17755,6 +18597,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "图层 {layer} 没有 GlobalID 字段。",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "追踪未返回结果。",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "追踪结果管道",
               "src": "machine",
@@ -17998,12 +18850,12 @@
           }
         },
         "uk": {
-          "file": "86e3e0ae2586",
+          "file": "0ecd74a79617",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -18280,6 +19132,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Шар {layer} не має поля GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Трасування не повернуло результату.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Труба удару",
               "src": "machine",
@@ -18523,14 +19385,14 @@
           }
         },
         "vi": {
-          "file": "92b2045f2d12",
+          "file": "2934ef75741b",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 5,
             "existing": 0,
-            "machine": 102,
+            "machine": 99,
             "stale": 0,
             "missing": 0
           },
@@ -18671,8 +19533,8 @@
               "h": "785af2a4ad3c"
             },
             "layerValves": {
-              "t": "Valves",
-              "src": "machine",
+              "t": "Van",
+              "src": "manual",
               "h": "076890fea10d"
             },
             "layerSources": {
@@ -18691,8 +19553,8 @@
               "h": "9c982ad070f6"
             },
             "valvesHeading": {
-              "t": "Valves ({count})",
-              "src": "machine",
+              "t": "Van ({count})",
+              "src": "manual",
               "h": "d4bbcecc5db2"
             },
             "notNeededCount": {
@@ -18805,6 +19667,16 @@
               "src": "machine",
               "h": "b04e7eca76f8"
             },
+            "errorNoGlobalId": {
+              "t": "Lớp {layer} không có trường GlobalID.",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "Truy vết không trả về kết quả.",
+              "src": "manual",
+              "h": "86a7cc99ef40"
+            },
             "layerLines": {
               "t": "Đường ống kết quả",
               "src": "machine",
@@ -18846,8 +19718,8 @@
               "h": "3af771621e2a"
             },
             "legendValve": {
-              "t": "Valve",
-              "src": "machine",
+              "t": "Van",
+              "src": "manual",
               "h": "986d2de2ea6d"
             },
             "helpIntro": {
@@ -19048,12 +19920,12 @@
           }
         },
         "zh-hk": {
-          "file": "4546efd4dffe",
+          "file": "e0f145988b87",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -19329,6 +20201,16 @@
               "t": "網路無法讀取 。 {detail}",
               "src": "machine",
               "h": "b04e7eca76f8"
+            },
+            "errorNoGlobalId": {
+              "t": "圖層 {layer} 沒有 GlobalID 欄位。",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "追蹤沒有傳回結果。",
+              "src": "manual",
+              "h": "86a7cc99ef40"
             },
             "layerLines": {
               "t": "追蹤結果管道",
@@ -19573,12 +20455,12 @@
           }
         },
         "zh-tw": {
-          "file": "4546efd4dffe",
+          "file": "e0f145988b87",
           "counts": {
             "esri": 12,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 102,
             "stale": 0,
@@ -19854,6 +20736,16 @@
               "t": "網路無法讀取 。 {detail}",
               "src": "machine",
               "h": "b04e7eca76f8"
+            },
+            "errorNoGlobalId": {
+              "t": "圖層 {layer} 沒有 GlobalID 欄位。",
+              "src": "manual",
+              "h": "fe064063fc09"
+            },
+            "errorNoResult": {
+              "t": "追蹤沒有傳回結果。",
+              "src": "manual",
+              "h": "86a7cc99ef40"
             },
             "layerLines": {
               "t": "追蹤結果管道",
@@ -20100,7 +20992,7 @@
       }
     },
     "setting": {
-      "en": "e722d31feb62",
+      "en": "43b0f91df946",
       "keys": 29,
       "hashes": {
         "mapSection": "ab478f3efc84",
@@ -20124,7 +21016,7 @@
         "otherLayers": "8b81dd6195fe",
         "otherLayersHint": "be9c9f1caca1",
         "labelField": "b737ba63a448",
-        "labelFieldHint": "6558ac9ebd1e",
+        "labelFieldHint": "c2de0e1b704d",
         "toolsSection": "4fa8cc860c52",
         "enableShutoff": "48c8b45738c3",
         "enableConnected": "27e22c2cf39a",
@@ -20135,14 +21027,14 @@
       },
       "locales": {
         "ar": {
-          "file": "c7c23dd91a95",
+          "file": "136ab833daaf",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -20238,9 +21130,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "الحقل المبين في قائمة الصمامات، عادة هويّة الأصول. طبقة بدون هذا الحقل تظهر هويتها",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "الحقل المعروض في قائمة الصمامات، وعادةً ما يكون معرّف الأصل. إذا لم يكن في الطبقة، تستخدم القائمة حقل عنوان النافذة المنبثقة أو التسمية أو حقل العرض، ثم معرّف الكائن.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "نوع المسار:",
@@ -20275,14 +21167,14 @@
           }
         },
         "bg": {
-          "file": "e867c08076e0",
+          "file": "810f6729838b",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -20378,9 +21270,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Полето, показано в списъка с клапите, обикновено идентификацията на актива. Слоят без това поле показва самоличността на обекта.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Полето, показано в списъка с кранове, обикновено ID на актива. Ако слоят го няма, списъкът използва полето от заглавието на изскачащия прозорец, етикета или полето за показване, а след това ID на обекта.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Тип трасиране: Вентили за затваряне",
@@ -20415,34 +21307,154 @@
           }
         },
         "bs": {
-          "file": "8361a94d43e9",
+          "file": "231a9817a7dc",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 24,
             "existing": 0,
             "machine": 1,
             "stale": 0,
-            "missing": 24
+            "missing": 0
           },
           "entries": {
+            "selectMap": {
+              "t": "Mapa na kojoj se crta praćenje",
+              "src": "manual",
+              "h": "df54eae9daa2"
+            },
+            "serviceSection": {
+              "t": "Servis mreže praćenja",
+              "src": "manual",
+              "h": "98e68050f891"
+            },
+            "serviceUrl": {
+              "t": "Adresa servisa objekata",
+              "src": "manual",
+              "h": "205e31373a30"
+            },
+            "serviceUrlHint": {
+              "t": "Servis koji sadrži mrežu praćenja, završava se s /FeatureServer. Sloj mreže praćenja i svaki sloj u njoj moraju biti u ovom jednom servisu.",
+              "src": "manual",
+              "h": "b39940e1c579"
+            },
+            "serviceUrlBad": {
+              "t": "Adresa se mora završavati s /FeatureServer.",
+              "src": "manual",
+              "h": "7bf6e284ba96"
+            },
+            "readLayers": {
+              "t": "Učitaj slojeve",
+              "src": "manual",
+              "h": "3f430a188750"
+            },
+            "reading": {
+              "t": "Čitanje...",
+              "src": "manual",
+              "h": "48b240d5b755"
+            },
+            "readOk": {
+              "t": "Slojevi su učitani. Provjerite brojeve ispod.",
+              "src": "manual",
+              "h": "4acbb0e61e88"
+            },
+            "readNoNetwork": {
+              "t": "Slojevi su učitani, ali ovaj servis nema sloj mreže praćenja. Praćenja neće uspjeti.",
+              "src": "manual",
+              "h": "e5da99d3276c"
+            },
+            "readFailed": {
+              "t": "Servis nije mogao biti pročitan. Provjerite adresu i da ste prijavljeni na ovaj portal. Brojeve slojeva i dalje možete upisati ručno.",
+              "src": "manual",
+              "h": "33b3db4ec02b"
+            },
+            "gdbVersionHint": {
+              "t": "Ostavite sde.DEFAULT osim ako vlasnik podataka koristi drugi naziv zadane verzije.",
+              "src": "manual",
+              "h": "3f2197520811"
+            },
+            "lineLayer": {
+              "t": "Broj sloja cijevi",
+              "src": "manual",
+              "h": "755a5d9104ce"
+            },
+            "valveLayer": {
+              "t": "Broj sloja ventila",
+              "src": "manual",
+              "h": "dfa37c839b58"
+            },
+            "sourceLayer": {
+              "t": "Broj sloja pumpi ili izvora",
+              "src": "manual",
+              "h": "81d015f8461d"
+            },
+            "sourceLayerHint": {
+              "t": "Koristite -1 kada mreža nema sloj izvora. Lista ventila tada sadrži svaki ventil oko odabrane cijevi.",
+              "src": "manual",
+              "h": "3653b9387d30"
+            },
+            "otherLayers": {
+              "t": "Ostali slojevi tačaka",
+              "src": "manual",
+              "h": "8b81dd6195fe"
+            },
+            "otherLayersHint": {
+              "t": "Brojevi slojeva odvojeni zarezima, na primjer fitinzi. Koriste se samo za brojanje rezultata.",
+              "src": "manual",
+              "h": "be9c9f1caca1"
+            },
             "labelField": {
               "t": "Polje",
               "src": "machine",
               "h": "b737ba63a448"
+            },
+            "labelFieldHint": {
+              "t": "Polje prikazano na listi ventila, obično ID imovine. Ako ga sloj nema, lista koristi polje iz naslova iskačućeg prozora, oznake ili polje za prikaz, a zatim ID objekta.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
+            },
+            "enableShutoff": {
+              "t": "Vrsta praćenja: Ventili za zatvaranje",
+              "src": "manual",
+              "h": "48c8b45738c3"
+            },
+            "enableConnected": {
+              "t": "Vrste praćenja: Spojeno i Spojeno do ventila",
+              "src": "manual",
+              "h": "27e22c2cf39a"
+            },
+            "enableCopy": {
+              "t": "Dugme Kopiraj listu",
+              "src": "manual",
+              "h": "21d271f8be70"
+            },
+            "showHelp": {
+              "t": "Dugme za pomoć i savjet pri prvom pokretanju",
+              "src": "manual",
+              "h": "2ef6137cdf20"
+            },
+            "telemetry": {
+              "t": "Šalji anonimne brojeve korištenja",
+              "src": "manual",
+              "h": "4bc6342fac4f"
+            },
+            "telemetryHint": {
+              "t": "Samo brojevi i greške, u tabelu na ovom portalu ako je postavljena. Pogledajte README.",
+              "src": "manual",
+              "h": "028998452dbd"
             }
           }
         },
         "ca": {
-          "file": "fd5a9725be96",
+          "file": "fe6462c9d278",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -20538,9 +21550,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "El camp mostrat a la llista de vàlvules, normalment l' ID d' actiu. Una capa sense aquest camp mostra el seu ID d' objecte.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "El camp que es mostra a la llista de vàlvules, normalment l'ID de l'actiu. Si una capa no el té, la llista fa servir el camp del títol de la finestra emergent, de l'etiqueta o de visualització i, després, l'ID de l'objecte.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipus de traça: Valves a tancar",
@@ -20575,14 +21587,14 @@
           }
         },
         "cs": {
-          "file": "1a25253fa5e7",
+          "file": "9b0b1a39a889",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -20678,9 +21690,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Pole uvedené v seznamu ventilů, obvykle ID aktiva. Vrstva bez tohoto pole ukazuje ID objektu.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Pole zobrazené v seznamu ventilů, obvykle ID majetku. Pokud ho vrstva nemá, seznam použije pole z titulku vyskakovacího okna, popisku nebo zobrazovací pole a potom ID objektu.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Typ stopy: Ventily ke zavření",
@@ -20715,14 +21727,14 @@
           }
         },
         "da": {
-          "file": "e2db76a1c9be",
+          "file": "d7f79a9ac157",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 26,
+            "machine": 25,
             "stale": 0,
             "missing": 0
           },
@@ -20823,9 +21835,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Feltet vist i ventillisten, normalt aktiv ID. Et lag uden dette felt viser dets objekt-id.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Feltet, der vises på ventillisten, normalt aktiv-ID. Hvis et lag ikke har det, bruger listen lagets pop op-titelfelt, etiketfelt eller visningsfelt og derefter objekt-ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Sportype: Ventiler til lukning",
@@ -20860,14 +21872,14 @@
           }
         },
         "de": {
-          "file": "42c6ad98a4fb",
+          "file": "01dbcd2db415",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 26,
+            "machine": 25,
             "stale": 0,
             "missing": 0
           },
@@ -20968,9 +21980,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Das in der Ventilliste angezeigte Feld, in der Regel die Asset-ID. Eine Schicht ohne dieses Feld zeigt ihre Objekt-ID an.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Das Feld, das in der Ventilliste angezeigt wird, meist die Anlagen-ID. Hat ein Layer es nicht, verwendet die Liste das Feld aus dem Pop-up-Titel, der Beschriftung oder das Anzeigefeld und danach die Objekt-ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace-Typ: Ventile schließen",
@@ -21005,14 +22017,14 @@
           }
         },
         "el": {
-          "file": "aa1a9033cde8",
+          "file": "38d49631a183",
           "counts": {
             "esri": 3,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21108,9 +22120,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Το πεδίο που εμφανίζεται στη λίστα βαλβίδων, συνήθως το περιουσιακό στοιχείο ID. Ένα στρώμα χωρίς αυτό το πεδίο δείχνει την ταυτότητα του αντικειμένου του.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Το πεδίο που εμφανίζεται στη λίστα βανών, συνήθως το αναγνωριστικό στοιχείου. Αν ένα επίπεδο δεν το έχει, η λίστα χρησιμοποιεί το πεδίο του τίτλου αναδυόμενου παραθύρου, της ετικέτας ή το πεδίο εμφάνισης και μετά το αναγνωριστικό αντικειμένου.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Τύπος ανίχνευσης: Βαλβίδες για κλείσιμο",
@@ -21145,14 +22157,14 @@
           }
         },
         "es": {
-          "file": "a64f9437a9f4",
+          "file": "2dcfb2792ab0",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21248,9 +22260,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "El campo mostrado en la lista de válvulas, generalmente el ID de activos. Una capa sin este campo muestra su ID de objeto.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "El campo que se muestra en la lista de válvulas, normalmente el ID del activo. Si una capa no lo tiene, la lista usa el campo del título de la ventana emergente, de la etiqueta o de visualización y, después, el ID del objeto.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipo de rastro: Válvulas para cerrar",
@@ -21285,14 +22297,14 @@
           }
         },
         "et": {
-          "file": "bc0ada66a111",
+          "file": "396fc1377c12",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21388,9 +22400,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Väli, mida näidatakse klapiloendis, tavaliselt vara ID. Kiht ilma selle väljata näitab oma objekti ID- d.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Ventiilide loendis näidatav väli, tavaliselt vara ID. Kui kihil seda pole, kasutab loend hüpikakna pealkirja, märgise või kuvavälja ja siis objekti ID-d.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Jälje tüüp: sulguvad ventiilid",
@@ -21425,14 +22437,14 @@
           }
         },
         "fi": {
-          "file": "ef0cd1c7f28e",
+          "file": "532027d8523d",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21528,9 +22540,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Venttiililuettelossa oleva kenttä, yleensä omaisuuserätunnus. Ilman tätä kenttää oleva kerros näyttää objektitunnisteensa.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Venttiililuettelossa näytettävä kenttä, yleensä omaisuuden tunnus. Jos tasolla ei ole sitä, luettelo käyttää ponnahdusikkunan otsikon, nimiön tai näyttökentän kenttää ja sitten kohteen tunnusta.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace tyyppi: Venttiilit sulkea",
@@ -21565,14 +22577,14 @@
           }
         },
         "fr": {
-          "file": "dfa78a4ff7b0",
+          "file": "15d924a8a86e",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 26,
+            "machine": 25,
             "stale": 0,
             "missing": 0
           },
@@ -21673,9 +22685,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Le champ indiqué dans la liste des vannes, habituellement l'identifiant de l'actif. Un calque sans ce champ affiche son identifiant d'objet.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Le champ affiché dans la liste des vannes, en général l'identifiant de l'équipement. Si une couche ne l'a pas, la liste utilise le champ du titre de la fenêtre contextuelle, de l'étiquette ou d'affichage, puis l'identifiant d'objet.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace type: Valves à fermer",
@@ -21710,14 +22722,14 @@
           }
         },
         "he": {
-          "file": "a3e53c642e16",
+          "file": "bde7ee53e382",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21813,9 +22825,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "השדה המוצג ברשימת השסתום, בדרך כלל מזהה הנכס. שכבה ללא שדה זה מראה את מזהה האובייקט שלו.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "השדה שמוצג ברשימת המגופים, בדרך כלל מזהה הנכס. אם הוא לא קיים בשכבה, הרשימה משתמשת בשדה של כותרת החלון הקופץ, של התווית או בשדה התצוגה, ואחר כך במזהה האובייקט.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "סוג Trace: Valves to Close",
@@ -21850,14 +22862,14 @@
           }
         },
         "hr": {
-          "file": "f4a1eca8f09a",
+          "file": "e3a13fe91600",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -21953,9 +22965,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Polje prikazano u popisu ventila, obično ID imovine. Sloj bez ovog polja pokazuje svoj objekt ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Polje prikazano u popisu ventila, obično ID imovine. Ako ga sloj nema, popis koristi polje iz naslova skočnog prozora, oznake ili polje za prikaz, a zatim ID objekta.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Vrsta traga: ventili za zatvaranje",
@@ -21990,14 +23002,14 @@
           }
         },
         "hu": {
-          "file": "35821b98d007",
+          "file": "523f185c0736",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22093,9 +23105,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "A szeleplistán feltüntetett mező, általában az eszközazonosító. A mező nélküli réteg mutatja a tárgy azonosítóját.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "A szeleplistában megjelenő mező, általában az eszközazonosító. Ha a rétegben nincs ilyen, a lista az előugró ablak címének, a címkének vagy a megjelenítési mezőnek a mezőjét, majd az objektumazonosítót használja.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Nyomkövető típusa: bezárandó szelepek",
@@ -22130,14 +23142,14 @@
           }
         },
         "id": {
-          "file": "112d10cbd5eb",
+          "file": "2ca504380254",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22233,9 +23245,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Bidang yang ditunjukkan dalam daftar katup, biasanya ID aset. Lapisan tanpa field ini menunjukkan ID objek.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Bidang yang ditampilkan di daftar katup, biasanya ID aset. Jika layer tidak memilikinya, daftar memakai bidang dari judul pop-up, label, atau bidang tampilan, lalu ID objek.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Jenis trace: Katup untuk ditutup",
@@ -22270,14 +23282,14 @@
           }
         },
         "it": {
-          "file": "610f08145659",
+          "file": "a276944efdeb",
           "counts": {
             "esri": 3,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22373,9 +23385,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Il campo mostrato nell'elenco delle valvole, di solito l'asset ID. Uno strato senza questo campo mostra il suo ID oggetto.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Il campo mostrato nell'elenco delle valvole, di solito l'ID dell'asset. Se un layer non lo ha, l'elenco usa il campo del titolo del pop-up, dell'etichetta o di visualizzazione e poi l'ID oggetto.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipo di traccia: Valvole da chiudere",
@@ -22410,14 +23422,14 @@
           }
         },
         "ja": {
-          "file": "6afd9d6b64f0",
+          "file": "d15c799fa7b2",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22513,9 +23525,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "バルブリストに表示されているフィールドは、通常、アセットIDです。 このフィールドのないレイヤーはオブジェクトIDを表示します。",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "バルブ リストに表示するフィールド (通常はアセット ID)。レイヤーにない場合は、ポップアップ タイトル、ラベル、表示フィールドの順に使い、最後にオブジェクト ID を使います。",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "トレースのタイプ: 近い弁",
@@ -22550,14 +23562,14 @@
           }
         },
         "ko": {
-          "file": "3cf41be661a9",
+          "file": "453694ab4491",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22653,9 +23665,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "밸브 목록에 표시된 필드는 보통 자산 ID입니다. 이 필드없이 레이어는 객체 ID를 보여줍니다.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "밸브 목록에 표시되는 필드로, 보통 자산 ID입니다. 레이어에 이 필드가 없으면 팝업 제목, 레이블 또는 표시 필드를 차례로 사용하고, 그다음 객체 ID를 사용합니다.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace 유형: 닫히는 벨브",
@@ -22690,14 +23702,14 @@
           }
         },
         "lt": {
-          "file": "a9d630567cba",
+          "file": "f36aa0c8d74f",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22793,9 +23805,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Vožtuvų sąraše rodomas laukas, paprastai turto ID. Be šio lauko sluoksnis rodo savo objekto ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Vožtuvų sąraše rodomas laukas, paprastai turto ID. Jei sluoksnis jo neturi, sąrašas naudoja iššokančio lango pavadinimo, etiketės ar rodymo lauką, o tada objekto ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Sekti tipą: Vožtuvai uždaryti",
@@ -22830,14 +23842,14 @@
           }
         },
         "lv": {
-          "file": "791e84632aea",
+          "file": "97be7daf2866",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -22933,9 +23945,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Vārstu sarakstā norādītais lauks, parasti aktīvu ID. Slānis bez šī lauka parāda tā objekta ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Vārstu sarakstā rādītais lauks, parasti aktīva ID. Ja slānim tā nav, saraksts izmanto uznirstošā loga virsraksta, etiķetes vai attēlošanas lauku, pēc tam objekta ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace tips: Vārsti jāaizver",
@@ -22970,14 +23982,14 @@
           }
         },
         "no": {
-          "file": "e04f426058c3",
+          "file": "567725b3fcf4",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23073,9 +24085,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Feltet som er vist på ventillisten, vanligvis aktiv-ID. Et lag uten dette feltet viser objekt-ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Feltet som vises i ventillisten, vanligvis aktiva-ID. Hvis et lag ikke har det, bruker listen feltet fra hurtigvindustittelen, etiketten eller visningsfeltet, og deretter objekt-ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Sportype: Ventiler til å lukke",
@@ -23110,14 +24122,14 @@
           }
         },
         "nl": {
-          "file": "f4cc7bbcb19f",
+          "file": "03e6cf0906ed",
           "counts": {
             "esri": 2,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 26,
+            "machine": 25,
             "stale": 0,
             "missing": 0
           },
@@ -23213,9 +24225,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Het veld in de kleplijst, meestal de activa ID. Een laag zonder dit veld toont zijn object-ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Het veld dat in de lijst met afsluiters wordt getoond, meestal de asset-ID. Heeft een laag dit veld niet, dan gebruikt de lijst het veld uit de pop-uptitel, het label of het weergaveveld en daarna de object-ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "toolsSection": {
               "t": "Hulpmiddelen",
@@ -23255,14 +24267,14 @@
           }
         },
         "pl": {
-          "file": "3af2b35393ad",
+          "file": "3d2401872cf5",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23358,9 +24370,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Pole pokazane na liście zaworów, zazwyczaj identyfikator aktywów. Warstwa bez tego pola pokazuje identyfikator obiektu.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Pole wyświetlane na liście zaworów, zwykle identyfikator zasobu. Jeśli warstwa go nie ma, lista używa pola z tytułu okna podręcznego, etykiety lub pola wyświetlania, a następnie identyfikatora obiektu.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Typ śledzenia: Zawory do zamknięcia",
@@ -23395,14 +24407,14 @@
           }
         },
         "pt-br": {
-          "file": "97baacfa8f94",
+          "file": "b82776a3e772",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23498,9 +24510,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "O campo mostrado na lista de válvulas, geralmente a identificação do ativo. Uma camada sem este campo mostra seu objeto de identificação.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "O campo mostrado na lista de válvulas, geralmente o ID do ativo. Se uma camada não o tiver, a lista usa o campo do título do pop-up, do rótulo ou de exibição e, depois, o ID do objeto.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipo de rastreamento: válvulas para fechar",
@@ -23535,14 +24547,14 @@
           }
         },
         "pt-pt": {
-          "file": "ed6ee8e069ff",
+          "file": "dba5d026b043",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23638,9 +24650,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "O campo mostrado na lista de válvulas, geralmente o ID do ativo. Uma camada sem este campo mostra o ID do objeto.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "O campo apresentado na lista de válvulas, normalmente o ID do ativo. Se uma camada não o tiver, a lista usa o campo do título da janela pop-up, da etiqueta ou de apresentação e, depois, o ID do objeto.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipo de traço: Válvulas para fechar",
@@ -23675,14 +24687,14 @@
           }
         },
         "ro": {
-          "file": "5bd09bc6720f",
+          "file": "9d4c8f3cf1e6",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23778,9 +24790,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Câmpul prezentat în lista valvei, de obicei, ID-ul activului. Un strat fără acest câmp arată identitatea obiectului.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Câmpul afișat în lista de vane, de obicei ID-ul activului. Dacă un strat nu îl are, lista folosește câmpul din titlul ferestrei pop-up, al etichetei sau câmpul de afișare, apoi ID-ul obiectului.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tipul de urmărire: Valve de închis",
@@ -23815,14 +24827,14 @@
           }
         },
         "ru": {
-          "file": "b095dffcdf77",
+          "file": "6ee0cdd4006a",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -23918,9 +24930,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Поле, указанное в списке клапанов, обычно идентификатор актива. Слой без этого поля показывает свой идентификатор объекта.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Поле, которое показывается в списке задвижек, обычно ID объекта учёта. Если в слое его нет, список берёт поле из заголовка всплывающего окна, надписи или поле отображения, а затем ID объекта.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Оригинальное название: Valves to Close",
@@ -23955,14 +24967,14 @@
           }
         },
         "sk": {
-          "file": "ea9616fbb8fa",
+          "file": "c3c45e9e3088",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -24058,9 +25070,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Pole uvedené v zozname ventilov, zvyčajne ID aktíva. Vrstva bez tohto poľa zobrazuje ID objektu.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Pole zobrazené v zozname ventilov, zvyčajne ID majetku. Ak ho vrstva nemá, zoznam použije pole z nadpisu kontextového okna, menovky alebo zobrazovacie pole a potom ID objektu.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Typ stopy: Ventily zavrieť",
@@ -24095,14 +25107,14 @@
           }
         },
         "sl": {
-          "file": "58729f848de4",
+          "file": "8b103933f5bf",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -24198,9 +25210,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Polje, prikazano na seznamu ventilov, običajno ID sredstva. Plast brez tega polja kaže ID predmeta.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Polje, prikazano na seznamu ventilov, običajno ID sredstva. Če ga sloj nima, seznam uporabi polje iz naslova pojavnega okna, oznake ali prikaznega polja, nato pa ID predmeta.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Vrsta sledi: ventili za zaprtje",
@@ -24235,14 +25247,14 @@
           }
         },
         "sr": {
-          "file": "a00d9cbaf1bd",
+          "file": "fe0ef2627696",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 25,
+            "machine": 22,
             "stale": 0,
             "missing": 0
           },
@@ -24288,8 +25300,8 @@
               "h": "4acbb0e61e88"
             },
             "readNoNetwork": {
-              "t": "Slojevi su oèitani, ali ovaj servis nema mrežni sloj.",
-              "src": "machine",
+              "t": "Slojevi su očitani, ali ovaj servis nema mrežni sloj.",
+              "src": "manual",
               "h": "e5da99d3276c"
             },
             "readFailed": {
@@ -24323,8 +25335,8 @@
               "h": "3653b9387d30"
             },
             "otherLayers": {
-              "t": "Drugi slojevi taèke",
-              "src": "machine",
+              "t": "Drugi slojevi tačke",
+              "src": "manual",
               "h": "8b81dd6195fe"
             },
             "otherLayersHint": {
@@ -24338,9 +25350,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Polje prikazano u listi ventila, obièno ID imovine. Sloj bez ovog polja pokazuje svoj ID objekta.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Polje prikazano u listi ventila, obično ID imovine. Ako ga sloj nema, lista koristi polje iz naslova iskačućeg prozora, oznake ili polje za prikaz, a zatim ID objekta.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Tip traga: ventili za zatvaranje",
@@ -24375,14 +25387,14 @@
           }
         },
         "sv": {
-          "file": "371f3d53614f",
+          "file": "974d4c3eecdf",
           "counts": {
             "esri": 3,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 26,
+            "machine": 25,
             "stale": 0,
             "missing": 0
           },
@@ -24483,9 +25495,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Fältet som visas i ventillistan, vanligtvis tillgångs-ID. Ett lager utan detta fält visar sitt objekt-ID.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Fältet som visas i ventillistan, oftast tillgångs-ID. Om ett lager saknar det använder listan fältet från popup-rubriken, etiketten eller visningsfältet och sedan objekt-ID.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Trace typ: ventiler att stänga",
@@ -24520,14 +25532,14 @@
           }
         },
         "th": {
-          "file": "f4c0745e2015",
+          "file": "e4e9e36592a0",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -24623,9 +25635,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "สนามที่แสดงในรายการวาล์ว โดยปกติจะเป็นหมายเลขสินทรัพย์ เลเยอร์โดยไม่แสดงหมายเลขวัตถุ",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "ฟิลด์ที่แสดงในรายการวาล์ว ซึ่งมักเป็นรหัสสินทรัพย์ หากชั้นข้อมูลไม่มีฟิลด์นี้ รายการจะใช้ฟิลด์จากชื่อป๊อปอัป ป้ายกำกับ หรือฟิลด์แสดงผล แล้วจึงใช้รหัสวัตถุ",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "รูปแบบการไล่ระดับสี",
@@ -24660,14 +25672,14 @@
           }
         },
         "tr": {
-          "file": "f06c1271420c",
+          "file": "307533eae545",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 25,
+            "machine": 22,
             "stale": 0,
             "missing": 0
           },
@@ -24758,18 +25770,18 @@
               "h": "be9c9f1caca1"
             },
             "labelField": {
-              "t": "Name field",
-              "src": "machine",
+              "t": "Ad alanı",
+              "src": "manual",
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "valf listesinde gösterilen alan genellikle varlık kimliği. Bu alan olmadan bir tabaka nesne kimliğini gösterir.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Vana listesinde gösterilen alan, genellikle varlık kimliği. Katmanda yoksa liste açılır pencere başlığı, etiket veya görüntüleme alanını, ardından nesne kimliğini kullanır.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
-              "t": "Trace type: Valves to close",
-              "src": "machine",
+              "t": "İzleme türü: Kapatılacak vanalar",
+              "src": "manual",
               "h": "48c8b45738c3"
             },
             "enableConnected": {
@@ -24800,14 +25812,14 @@
           }
         },
         "zh-cn": {
-          "file": "58ea30e3ac1b",
+          "file": "b6a5660dcf6d",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -24903,9 +25915,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "阀门列表中显示的字段,通常是资产ID. 没有此字段的图层显示其对象ID 。",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "阀门列表中显示的字段，通常是资产 ID。如果图层没有该字段，列表会依次使用弹出窗口标题、标注或显示字段，最后使用对象 ID。",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "追踪类型: 关闭阀门",
@@ -24940,14 +25952,14 @@
           }
         },
         "uk": {
-          "file": "44fea9f3ce6f",
+          "file": "3abc136f206f",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -25043,9 +26055,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "поле відображається в списку клапанів, як правило, ідентифікатор активу. Шар без цього поля показує ідентифікатор об'єкта.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Поле, яке показується у списку засувок, зазвичай ID активу. Якщо в шарі його немає, список бере поле із заголовка спливного вікна, підпису або поле відображення, а потім ID об'єкта.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Тип лотка: Клапани закрити",
@@ -25080,14 +26092,14 @@
           }
         },
         "vi": {
-          "file": "73da437b495c",
+          "file": "540733da27f5",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -25183,9 +26195,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "Cánh đồng hiển thị trong danh sách van, thường là ID tài sản. Một lớp không có lĩnh vực này cho thấy mã nhận diện đối tượng.",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "Trường hiển thị trong danh sách van, thường là ID tài sản. Nếu lớp không có trường này, danh sách dùng trường từ tiêu đề cửa sổ bật lên, nhãn hoặc trường hiển thị, sau đó là ID đối tượng.",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "Kiểu vết: Valves để đóng",
@@ -25220,14 +26232,14 @@
           }
         },
         "zh-hk": {
-          "file": "4a4e9e3d8a4f",
+          "file": "e1bd3d4ca545",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -25323,9 +26335,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "阀門清單中顯示的字段, 一般是資產代碼 。 沒有此字段的層顯示其物件代碼 。",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "閥門清單中顯示的欄位，通常是資產 ID。如果圖層沒有此欄位，清單會依次使用彈出視窗標題、標籤或顯示欄位，最後使用物件 ID。",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "追蹤型態: 要關閉的阀門",
@@ -25360,14 +26372,14 @@
           }
         },
         "zh-tw": {
-          "file": "4a4e9e3d8a4f",
+          "file": "e1bd3d4ca545",
           "counts": {
             "esri": 4,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
-            "machine": 25,
+            "machine": 24,
             "stale": 0,
             "missing": 0
           },
@@ -25463,9 +26475,9 @@
               "h": "b737ba63a448"
             },
             "labelFieldHint": {
-              "t": "阀門清單中顯示的字段, 一般是資產代碼 。 沒有此字段的層顯示其物件代碼 。",
-              "src": "machine",
-              "h": "6558ac9ebd1e"
+              "t": "閥門清單中顯示的欄位，通常是資產 ID。如果圖層沒有此欄位，清單會依次使用彈出視窗標題、標籤或顯示欄位，最後使用物件 ID。",
+              "src": "manual",
+              "h": "c2de0e1b704d"
             },
             "enableShutoff": {
               "t": "追蹤型態: 要關閉的阀門",

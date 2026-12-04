@@ -32,7 +32,7 @@ service's `TraceNetworkServer/trace` endpoint itself.
 
 ## Requirements
 
-- ArcGIS Experience Builder 1.21 (Developer Edition) or the matching
+- ArcGIS Experience Builder 1.22 (Developer Edition) or the matching
   ArcGIS Enterprise release.
 - A trace network published to ArcGIS Enterprise in one feature service
   with all of its layers, branch versioned, topology enabled.
@@ -105,17 +105,17 @@ repo's `trace-network/` subfolder, commits, and pushes to GitHub. With
 powershell -ExecutionPolicy Bypass -File .\publish.ps1
 
 # Code update plus a new release
-powershell -ExecutionPolicy Bypass -File .\publish.ps1 -Release v1.1.0
+powershell -ExecutionPolicy Bypass -File .\publish.ps1 -Release v1.1.1
 ```
 
 First run creates the GitHub repo with the `gh` CLI. Later runs just push.
 The script reads from
-`C:\arcgis-experience-builder-1.21\client\your-extensions\widgets\trace-network`.
+`C:\arcgis-experience-builder-1.22\client\your-extensions\widgets\trace-network`.
 Edit the three variables at the top of `publish.ps1` if any of that changes.
 
 ## Version compatibility
 
-Built and tested on Experience Builder Developer Edition 1.21.
+Built and tested on Experience Builder Developer Edition 1.22 (ArcGIS Maps SDK for JavaScript 5.2.0).
 
 <!-- exb-i18n:languages -->
 ## Languages

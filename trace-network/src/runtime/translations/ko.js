@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "결과 정리.",
         errorTrace: "추적이 완료되지 않았습니다. {detail}",
         errorData: "네트워크는 읽을 수 없습니다. {detail}",
+        errorNoGlobalId: "레이어 {layer}에 GlobalID 필드가 없습니다.",
+        errorNoResult: "추적 결과가 반환되지 않았습니다.",
         layerLines: "공급 업체",
         layerPoints: "Trace 결과 밸브",
         layerFlags: "추적 시작점 및 장벽",

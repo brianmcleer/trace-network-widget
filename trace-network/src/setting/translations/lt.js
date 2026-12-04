@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Kiti taškiniai sluoksniai",
         otherLayersHint: "Sluoksnio numeriai padalinti kableliais, pavyzdžiui, jungiamosiomis detalėmis. Naudojamas tik rezultatams skaičiuoti.",
         labelField: "Pavadinimas",
-        labelFieldHint: "Vožtuvų sąraše rodomas laukas, paprastai turto ID. Be šio lauko sluoksnis rodo savo objekto ID.",
+        labelFieldHint: "Vožtuvų sąraše rodomas laukas, paprastai turto ID. Jei sluoksnis jo neturi, sąrašas naudoja iššokančio lango pavadinimo, etiketės ar rodymo lauką, o tada objekto ID.",
         toolsSection: "Įrankiai",
         enableShutoff: "Sekti tipą: Vožtuvai uždaryti",
         enableConnected: "Sekti tipus: prijungti ir prijungti prie ventilių",

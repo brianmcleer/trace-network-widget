@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "清除了结果。",
         errorTrace: "追踪没有完成。 {detail}",
         errorData: "网络无法读取 。 {detail}",
+        errorNoGlobalId: "图层 {layer} 没有 GlobalID 字段。",
+        errorNoResult: "追踪未返回结果。",
         layerLines: "追踪结果管道",
         layerPoints: "追踪结果阀",
         layerFlags: "追踪起点和障碍",

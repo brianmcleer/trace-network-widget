@@ -2,6 +2,23 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.1.1 (2026-12-04)
+
+Esri check for Experience Builder 1.22 (ArcGIS Maps SDK for JavaScript 5.2.0, Calcite 5.2.0).
+
+- Fixed: the settings "Read layers" button sent the sign-in token in the address. It now goes in a POST form body. The dirty-area check also uses POST.
+- Fixed: Inputs and Results tabs did not switch from the keyboard (Enter, Space, arrow keys). They now follow Calcite's tab change event.
+- Fixed: layer reads, trace requests and map zooms can be cancelled. A new run, a map change or closing the widget cancels work still running, and a cancelled request no longer shows as an error.
+- Changed: the map's popup is turned off through the map component while starting points or barriers are being picked, and put back the way it was after.
+- Changed: when the label field in the settings is not in a layer, the list label follows Esri's order: popup title field, labeling field, display field, then the object id.
+- Changed: layer reads start from `layer.createQuery()` so a definition expression on the layer is kept.
+- Changed: "no GlobalID field" and "trace returned no result" errors come from the translation files, translated into all 39 languages.
+- Changed: the settings "Read layers" request is cancelled when another starts or the settings panel closes.
+- Changed: the label field hint in the settings describes the new fallback order.
+- Translations: Bosnian finished (was 15%). Croatian "valves" no longer reads as "currencies", Serbian "č" no longer shows as "è", and English leftovers in Arabic, Spanish, Estonian, French, Hebrew, Croatian, Indonesian, Dutch, Norwegian, Serbian, Swedish, Turkish and Vietnamese are translated.
+- Docs: added `docs/esri-guidance.md`, Esri's developer guidance and how the widget meets it.
+- Tests: Esri check tests added; the version test now expects Experience Builder 1.22.0.
+
 ## 1.1.0 (2026-12-02)
 
 - Changed: the panel now copies the layout of Esri's Utility Network Trace widget, built from the same Calcite components. An Inputs tab has Trace types, Starting points and Barriers blocks and a round Run button. A Results tab has one block per trace with feature counts by layer, the valve list and a Clear results button.

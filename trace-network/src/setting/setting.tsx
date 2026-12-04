@@ -1,9 +1,10 @@
-// VERSION: 1.0.0 First release - 2026-12-02
+// VERSION: 1.1.1 Esri check: token in the form body - 2026-12-04
 /**
  * Trace Network widget settings.
  *
  * No Maps SDK imports here (WIDGETHANDOFF: nothing from esri/* under src/setting). The
- * "Read layers" button uses a plain fetch with the builder's portal token.
+ * "Read layers" button uses a plain fetch with the builder's portal token, sent as a POST
+ * form field so it never sits in the address (server logs, proxies, browser history).
  */
 import { React, hooks, SessionManager } from 'jimu-core'
 import { type AllWidgetSettingProps } from 'jimu-for-builder'
@@ -14,7 +15,7 @@ import defaultMessages from './translations/default'
 import { useTokens } from '../runtime/theme'
 import { cleanServiceUrl, isServiceUrl, guessLayers, parseIdList, type ServiceLayerInfo } from '../runtime/trace'
 
-const { useState, useCallback } = React
+const { useState, useCallback, useEffect, useRef } = React
 
 type ReadState = '' | 'reading' | 'ok' | 'noNetwork' | 'failed'
 
@@ -32,6 +33,9 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
   const [otherText, setOtherText] = useState<string>(parseIdList(Array.from(value('otherLayerIds') || [])).join(', '))
   const [readState, setReadState] = useState<ReadState>('')
   const [layers, setLayers] = useState<ServiceLayerInfo[]>([])
+  // Cancels a "Read layers" request still running when another starts or the panel closes.
+  const readAbortRef = useRef<AbortController | null>(null)
+  useEffect(() => () => { try { readAbortRef.current?.abort() } catch (_e) { /* already done */ } }, [])
 
   const setConfig = useCallback((key: string, v: any): void => {
     onSettingChange({ id, config: (config as any).set(key, v) })
@@ -52,11 +56,17 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
   const readLayers = useCallback(async (): Promise<void> => {
     const clean = cleanServiceUrl(urlText)
     if (!isServiceUrl(clean)) return
+    try { readAbortRef.current?.abort() } catch (_e) { /* already done */ }
+    const ctrl = new AbortController()
+    readAbortRef.current = ctrl
     setReadState('reading')
     try {
       let token = ''
       try { token = SessionManager.getInstance().getMainSession()?.token || '' } catch (_e) { token = '' }
-      const res = await fetch(`${clean}?f=json${token ? `&token=${encodeURIComponent(token)}` : ''}`)
+      const body = new URLSearchParams({ f: 'json' })
+      if (token) body.set('token', token)
+      // A form-encoded POST is a simple CORS request, so no preflight is needed.
+      const res = await fetch(clean, { method: 'POST', body, signal: ctrl.signal })
       const json = await res.json()
       if (!json || json.error || !Array.isArray(json.layers)) throw new Error('no layers')
       const found: ServiceLayerInfo[] = json.layers.map((l: any) => ({ id: l.id, name: l.name, geometryType: l.geometryType, type: l.type }))
@@ -72,6 +82,7 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
       setLayers(found)
       setReadState(found.some((l: ServiceLayerInfo) => /trace network/i.test(String(l.type || ''))) ? 'ok' : 'noNetwork')
     } catch (_e) {
+      if (ctrl.signal.aborted) return
       setLayers([])
       setReadState('failed')
     }

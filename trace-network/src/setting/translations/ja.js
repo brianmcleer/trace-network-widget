@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "他のポイント層",
         otherLayersHint: "例えば、コンマでレイヤー番号を分割します。 結果のカウントにのみ使用されます。",
         labelField: "名前 分野",
-        labelFieldHint: "バルブリストに表示されているフィールドは、通常、アセットIDです。 このフィールドのないレイヤーはオブジェクトIDを表示します。",
+        labelFieldHint: "バルブ リストに表示するフィールド (通常はアセット ID)。レイヤーにない場合は、ポップアップ タイトル、ラベル、表示フィールドの順に使い、最後にオブジェクト ID を使います。",
         toolsSection: "ツール",
         enableShutoff: "トレースのタイプ: 近い弁",
         enableConnected: "トレースのタイプ: 接続され、弁まで接続される",

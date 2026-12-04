@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "שכבות נקודה אחרות",
         otherLayersHint: "מספרי שכבתיים מחולקים על ידי קוממס, למשל מתאימים. רק בשימוש כדי לספור תוצאות.",
         labelField: "שם שדה",
-        labelFieldHint: "השדה המוצג ברשימת השסתום, בדרך כלל מזהה הנכס. שכבה ללא שדה זה מראה את מזהה האובייקט שלו.",
+        labelFieldHint: "השדה שמוצג ברשימת המגופים, בדרך כלל מזהה הנכס. אם הוא לא קיים בשכבה, הרשימה משתמשת בשדה של כותרת החלון הקופץ, של התווית או בשדה התצוגה, ואחר כך במזהה האובייקט.",
         toolsSection: "כלים",
         enableShutoff: "סוג Trace: Valves to Close",
         enableConnected: "סוגי Trace: Connected and Connected to שסתום",

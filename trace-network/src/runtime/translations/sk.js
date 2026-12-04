@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Výsledky vymazané.",
         errorTrace: "Stopa sa neskončila. {detail}",
         errorData: "Sieť nemohla byť prečítaná. {detail}",
+        errorNoGlobalId: "Vrstva {layer} nemá pole GlobalID.",
+        errorNoResult: "Trasovanie nevrátilo žiadny výsledok.",
         layerLines: "Stopové výstupné potrubia",
         layerPoints: "Stopové výstupné ventily",
         layerFlags: "Stopové východiská a bariéry",

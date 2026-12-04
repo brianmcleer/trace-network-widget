@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Các lớp điểm khác",
         otherLayersHint: "Số lớp được chia bởi dấu phẩy, ví dụ thích hợp. Chỉ dùng để đếm kết quả.",
         labelField: "Tên trường",
-        labelFieldHint: "Cánh đồng hiển thị trong danh sách van, thường là ID tài sản. Một lớp không có lĩnh vực này cho thấy mã nhận diện đối tượng.",
+        labelFieldHint: "Trường hiển thị trong danh sách van, thường là ID tài sản. Nếu lớp không có trường này, danh sách dùng trường từ tiêu đề cửa sổ bật lên, nhãn hoặc trường hiển thị, sau đó là ID đối tượng.",
         toolsSection: "Công cụ",
         enableShutoff: "Kiểu vết: Valves để đóng",
         enableConnected: "Kiểu vết: đã kết nối và kết nối với van",

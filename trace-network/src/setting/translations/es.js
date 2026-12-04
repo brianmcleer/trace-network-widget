@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Otras capas de puntos",
         otherLayersHint: "Números de capas divididos por comas, por ejemplo accesorios. Sólo se utiliza para contar resultados.",
         labelField: "Nombre campo",
-        labelFieldHint: "El campo mostrado en la lista de válvulas, generalmente el ID de activos. Una capa sin este campo muestra su ID de objeto.",
+        labelFieldHint: "El campo que se muestra en la lista de válvulas, normalmente el ID del activo. Si una capa no lo tiene, la lista usa el campo del título de la ventana emergente, de la etiqueta o de visualización y, después, el ID del objeto.",
         toolsSection: "Herramientas",
         enableShutoff: "Tipo de rastro: Válvulas para cerrar",
         enableConnected: "Tipos de rastro: Conectados y conectados a válvulas",

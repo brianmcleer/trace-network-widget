@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Resultats netejats.",
         errorTrace: "La traça no ha acabat. {detail}",
         errorData: "No s' ha pogut llegir la xarxa. {detail}",
+        errorNoGlobalId: "La capa {layer} no té cap camp GlobalID.",
+        errorNoResult: "El traçat no ha retornat cap resultat.",
         layerLines: "Traça les canonades de resultats",
         layerPoints: "Separacions resultants de traça",
         layerFlags: "Traça els punts d' inici i les barreres",

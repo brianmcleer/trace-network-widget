@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Resultados limpos.",
         errorTrace: "O rastro não terminou. {detail}",
         errorData: "A rede não podia ser lida. {detail}",
+        errorNoGlobalId: "A camada {layer} não tem um campo GlobalID.",
+        errorNoResult: "O rastreamento não retornou nenhum resultado.",
         layerLines: "Rastros de canos de resultado",
         layerPoints: "Válvulas de resultado de rastreamento",
         layerFlags: "Rastreie pontos de partida e barreiras.",

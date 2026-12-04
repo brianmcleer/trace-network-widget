@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Alte straturi de puncte",
         otherLayersHint: "Numerele straturilor împărțite pe vigmă, de exemplu accesorii. Folosit doar pentru a număra rezultatele.",
         labelField: "Câmp de nume",
-        labelFieldHint: "Câmpul prezentat în lista valvei, de obicei, ID-ul activului. Un strat fără acest câmp arată identitatea obiectului.",
+        labelFieldHint: "Câmpul afișat în lista de vane, de obicei ID-ul activului. Dacă un strat nu îl are, lista folosește câmpul din titlul ferestrei pop-up, al etichetei sau câmpul de afișare, apoi ID-ul obiectului.",
         toolsSection: "Instrumente",
         enableShutoff: "Tipul de urmărire: Valve de închis",
         enableConnected: "Tipuri de urmărire: Conectat și conectat la supape",

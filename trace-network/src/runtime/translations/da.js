@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Resultaterne er ryddet.",
         errorTrace: "Sporet sluttede ikke. {detail}",
         errorData: "Netværket kunne ikke læses. {detail}",
+        errorNoGlobalId: "Lag {layer} har intet GlobalID-felt.",
+        errorNoResult: "Sporingen returnerede intet resultat.",
         layerLines: "Spor resulterende rør",
         layerPoints: "Spor resulterende ventiler",
         layerFlags: "Sporets udgangspunkter og barrierer",

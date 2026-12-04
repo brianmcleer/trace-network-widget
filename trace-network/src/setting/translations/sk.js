@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Ostatné bodové vrstvy",
         otherLayersHint: "Vrstvové čísla rozdelené čiarkami, napríklad tvarovkami. Používa sa len na sčítanie výsledkov.",
         labelField: "Názov poľa",
-        labelFieldHint: "Pole uvedené v zozname ventilov, zvyčajne ID aktíva. Vrstva bez tohto poľa zobrazuje ID objektu.",
+        labelFieldHint: "Pole zobrazené v zozname ventilov, zvyčajne ID majetku. Ak ho vrstva nemá, zoznam použije pole z nadpisu kontextového okna, menovky alebo zobrazovacie pole a potom ID objektu.",
         toolsSection: "Nástroje",
         enableShutoff: "Typ stopy: Ventily zavrieť",
         enableConnected: "Typy Trace: Pripojené a pripojené k ventilom",

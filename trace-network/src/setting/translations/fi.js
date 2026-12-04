@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Muut pistetasot",
         otherLayersHint: "Layer numerot jaettu pilkuilla, esimerkiksi varusteet. Hän laski vain tuloksia.",
         labelField: "Nimikenttä",
-        labelFieldHint: "Venttiililuettelossa oleva kenttä, yleensä omaisuuserätunnus. Ilman tätä kenttää oleva kerros näyttää objektitunnisteensa.",
+        labelFieldHint: "Venttiililuettelossa näytettävä kenttä, yleensä omaisuuden tunnus. Jos tasolla ei ole sitä, luettelo käyttää ponnahdusikkunan otsikon, nimiön tai näyttökentän kenttää ja sitten kohteen tunnusta.",
         toolsSection: "Työkalut",
         enableShutoff: "Trace tyyppi: Venttiilit sulkea",
         enableConnected: "Jäljitystyypit: Yhdistetty ja yhdistetty venttiilit",

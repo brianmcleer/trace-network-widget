@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "ostali slojevi od poprečnog presjeka",
         otherLayersHint: "Brojevi sloja podijeljeni po zarezima, na primjer ugradnje. Koristi se samo za brojanje rezultata.",
         labelField: "Polje imena",
-        labelFieldHint: "Polje prikazano u popisu ventila, obično ID imovine. Sloj bez ovog polja pokazuje svoj objekt ID.",
+        labelFieldHint: "Polje prikazano u popisu ventila, obično ID imovine. Ako ga sloj nema, popis koristi polje iz naslova skočnog prozora, oznake ili polje za prikaz, a zatim ID objekta.",
         toolsSection: "Alati",
         enableShutoff: "Vrsta traga: ventili za zatvaranje",
         enableConnected: "Tipovi tragova: Spojeni i spojeni do ventila",

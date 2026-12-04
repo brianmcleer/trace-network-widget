@@ -22,7 +22,7 @@ export default {
   otherLayers: 'Other point layers',
   otherLayersHint: 'Layer numbers split by commas, for example fittings. Only used to count results.',
   labelField: 'Name field',
-  labelFieldHint: 'The field shown in the valve list, usually the asset ID. A layer without this field shows its object ID.',
+  labelFieldHint: 'The field shown in the valve list, usually the asset ID. If a layer does not have it, the list uses the layer\'s popup title, label or display field, then its object ID.',
 
   toolsSection: 'Tools',
   enableShutoff: 'Trace type: Valves to close',

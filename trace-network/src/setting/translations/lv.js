@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Citi punktveida slāņi",
         otherLayersHint: "Slāņa skaitļi sadalīti ar komatiem, piemēram, piederumi. Izmanto tikai rezultātu saskaitīšanai.",
         labelField: "Nosaukums",
-        labelFieldHint: "Vārstu sarakstā norādītais lauks, parasti aktīvu ID. Slānis bez šī lauka parāda tā objekta ID.",
+        labelFieldHint: "Vārstu sarakstā rādītais lauks, parasti aktīva ID. Ja slānim tā nav, saraksts izmanto uznirstošā loga virsraksta, etiķetes vai attēlošanas lauku, pēc tam objekta ID.",
         toolsSection: "Rīki",
         enableShutoff: "Trace tips: Vārsti jāaizver",
         enableConnected: "Mikroshēmu tipi: Savienoti un savienoti ar vārstiem",

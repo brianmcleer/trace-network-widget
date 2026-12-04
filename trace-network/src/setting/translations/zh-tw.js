@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "其他點層",
         otherLayersHint: "層數以逗號分割, 例如配號 。 只數結果",
         labelField: "名稱字段",
-        labelFieldHint: "阀門清單中顯示的字段, 一般是資產代碼 。 沒有此字段的層顯示其物件代碼 。",
+        labelFieldHint: "閥門清單中顯示的欄位，通常是資產 ID。如果圖層沒有此欄位，清單會依次使用彈出視窗標題、標籤或顯示欄位，最後使用物件 ID。",
         toolsSection: "工具",
         enableShutoff: "追蹤型態: 要關閉的阀門",
         enableConnected: "追蹤類型: 連接到阀門",

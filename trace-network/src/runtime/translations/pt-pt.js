@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Resultados limpos.",
         errorTrace: "O rasto não terminou. {detail}",
         errorData: "A rede não pôde ser lida. {detail}",
+        errorNoGlobalId: "A camada {layer} não tem um campo GlobalID.",
+        errorNoResult: "O traçado não devolveu nenhum resultado.",
         layerLines: "Tubos de resultado de traços",
         layerPoints: "Válvulas de traçado",
         layerFlags: "Rastrear pontos de partida e barreiras",

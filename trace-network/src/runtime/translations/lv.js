@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Rezultāti noskaidroti.",
         errorTrace: "Markas nepabeidza. {detail}",
         errorData: "Tīklu neizdevās nolasīt. {detail}",
+        errorNoGlobalId: "Slānim {layer} nav GlobalID lauka.",
+        errorNoResult: "Izsekošana neatgrieza rezultātu.",
         layerLines: "Izsekošanas rezultātu caurules",
         layerPoints: "Ceļa ventiļi",
         layerFlags: "Izsekošanas sākumpunkti un šķēršļi",

@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Altres capes de punt",
         otherLayersHint: "Nombre de capes dividit per comes, per exemple apropiats. Només eren resultats.",
         labelField: "Camp de nom",
-        labelFieldHint: "El camp mostrat a la llista de vàlvules, normalment l' ID d' actiu. Una capa sense aquest camp mostra el seu ID d' objecte.",
+        labelFieldHint: "El camp que es mostra a la llista de vàlvules, normalment l'ID de l'actiu. Si una capa no el té, la llista fa servir el camp del títol de la finestra emergent, de l'etiqueta o de visualització i, després, l'ID de l'objecte.",
         toolsSection: "Eines",
         enableShutoff: "Tipus de traça: Valves a tancar",
         enableConnected: "Tipus de traça: Connectat i connectat fins a vàlvules",

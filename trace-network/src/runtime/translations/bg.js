@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Резултатите са изчистени.",
         errorTrace: "Проследяването не свърши. {detail}",
         errorData: "Мрежата не може да бъде прочетена. {detail}",
+        errorNoGlobalId: "Слой {layer} няма поле GlobalID.",
+        errorNoResult: "Трасирането не върна резултат.",
         layerLines: "Тръби с резултат от проследяването",
         layerPoints: "Клапани за трасиране",
         layerFlags: "Проследяване на изходните точки и бариери",

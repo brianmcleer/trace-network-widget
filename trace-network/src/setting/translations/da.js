@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "Andre punktlag",
         otherLayersHint: "Lag numre delt efter kommaer, for eksempel fittings. Kun brugt til at tælle resultater.",
         labelField: "Navnefelt",
-        labelFieldHint: "Feltet vist i ventillisten, normalt aktiv ID. Et lag uden dette felt viser dets objekt-id.",
+        labelFieldHint: "Feltet, der vises på ventillisten, normalt aktiv-ID. Hvis et lag ikke har det, bruger listen lagets pop op-titelfelt, etiketfelt eller visningsfelt og derefter objekt-ID.",
         toolsSection: "Værktøjer",
         enableShutoff: "Sportype: Ventiler til lukning",
         enableConnected: "Spor typer: Forbundet og forbundet op til ventiler",

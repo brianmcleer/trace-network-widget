@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Rezultatai patvirtinti.",
         errorTrace: "Sekimas nebaigtas. {detail}",
         errorData: "Tinklo nepavyko perskaityti. {detail}",
+        errorNoGlobalId: "Sluoksnis {layer} neturi GlobalID lauko.",
+        errorNoResult: "Sekimas negrąžino rezultato.",
         layerLines: "Sekti rezultatų vamzdžius",
         layerPoints: "Skriejiko velenai",
         layerFlags: "Sekti išeities taškus ir kliūtis",

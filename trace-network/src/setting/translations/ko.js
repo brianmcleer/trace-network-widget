@@ -24,7 +24,7 @@ System.register([], function (e) {
         otherLayers: "다른 점 층",
         otherLayersHint: "예를 들어 피팅을 위해 commas에 의해 분할 레이어 번호. 결과 계산에만 사용됩니다.",
         labelField: "이름 분야",
-        labelFieldHint: "밸브 목록에 표시된 필드는 보통 자산 ID입니다. 이 필드없이 레이어는 객체 ID를 보여줍니다.",
+        labelFieldHint: "밸브 목록에 표시되는 필드로, 보통 자산 ID입니다. 레이어에 이 필드가 없으면 팝업 제목, 레이블 또는 표시 필드를 차례로 사용하고, 그다음 객체 ID를 사용합니다.",
         toolsSection: "도구",
         enableShutoff: "Trace 유형: 닫히는 벨브",
         enableConnected: "Trace 유형 : 연결 및 밸브 연결",

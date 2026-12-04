@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Az eredmények rendben.",
         errorTrace: "A nyom nem fejeződött be. {detail}",
         errorData: "A hálózatot nem lehetett leolvasni. {detail}",
+        errorNoGlobalId: "A(z) {layer} rétegnek nincs GlobalID mezője.",
+        errorNoResult: "A nyomkövetés nem adott eredményt.",
         layerLines: "Nyomtávcső",
         layerPoints: "Nyomkövető szelep",
         layerFlags: "Nyomon követési pontok és akadályok",

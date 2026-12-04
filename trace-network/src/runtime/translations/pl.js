@@ -63,6 +63,8 @@ System.register([], function (e) {
         statusCleared: "Wyniki oczyszczone.",
         errorTrace: "Ślad się nie skończył. {detail}",
         errorData: "Sieci nie można było odczytać. {detail}",
+        errorNoGlobalId: "Warstwa {layer} nie ma pola GlobalID.",
+        errorNoResult: "Śledzenie nie zwróciło wyniku.",
         layerLines: "Rury śledzące",
         layerPoints: "Zawory śledzące",
         layerFlags: "Ślady punktów wyjściowych i barier",
