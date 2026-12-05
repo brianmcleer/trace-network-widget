@@ -83,7 +83,7 @@ Grab the latest `trace-network.zip` from the
 [Releases](../../releases) page, extract it, and drop the `trace-network/`
 folder into your EB install at `client/your-extensions/widgets/trace-network/`.
 `manifest.json` must sit directly in that folder, not one level deeper.
-Then run `npm install` in the `client` folder and restart.
+Then run `pnpm install` in the `client` folder and restart.
 
 Full install steps, settings and troubleshooting are in
 [`trace-network/README.md`](trace-network/README.md).
