@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "\"{name}\"a térképen lévő piros szelepeket kell bezárni, a narancssárga csövek pedig elvesztik a vizet.",
         helpResult2: "Kattintson egy billentyűre a listában, hogy a térkép ráközelítsen.",
         helpResultCopy: "Nyomja meg \"{copy}\"hogy a szeleplistát e-mailbe vagy munkamegbízásba illessze.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Nyomja meg \"{clear}\"hogy levegyék a színeket a térképről.",
         helpResultConditional: "A sárga jegyzet egy eredmény azt jelenti, hogy az eszköz talált valamit, hogy dupla ellenőrzés, mint például egy szerkesztő, hogy nem validált.",
         helpTroubleTitle: "Ha valami rosszul sül el",

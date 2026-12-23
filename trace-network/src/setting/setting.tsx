@@ -1,4 +1,4 @@
-// VERSION: 1.1.1 Esri check: token in the form body - 2026-12-04
+// VERSION: 1.2.0 Trace results as data switch (off by default) - 2026-12-23
 /**
  * Trace Network widget settings.
  *
@@ -6,7 +6,7 @@
  * "Read layers" button uses a plain fetch with the builder's portal token, sent as a POST
  * form field so it never sits in the address (server logs, proxies, browser history).
  */
-import { React, hooks, SessionManager } from 'jimu-core'
+import { React, hooks, SessionManager, DataSourceTypes, JimuFieldType, EsriFieldType } from 'jimu-core'
 import { type AllWidgetSettingProps } from 'jimu-for-builder'
 import { MapWidgetSelector, SettingSection, SettingRow } from 'jimu-ui/advanced/setting-components'
 import { Button, TextInput, NumericInput, Switch } from 'jimu-ui'
@@ -14,13 +14,17 @@ import { type IMConfig, DEFAULTS } from '../config'
 import defaultMessages from './translations/default'
 import { useTokens } from '../runtime/theme'
 import { cleanServiceUrl, isServiceUrl, guessLayers, parseIdList, type ServiceLayerInfo } from '../runtime/trace'
+import {
+  RESULT_KINDS, outputDataSourceId, esriGeometryType, resultsAsDataEnabled,
+  FIELD_OBJECTID, FIELD_NAME, FIELD_RESULT, FIELD_TRACE, FIELD_CODE, type ResultKind
+} from '../runtime/resultRecords'
 
 const { useState, useCallback, useEffect, useRef } = React
 
 type ReadState = '' | 'reading' | 'ok' | 'noNetwork' | 'failed'
 
 export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.ReactElement {
-  const { id, config, onSettingChange, useMapWidgetIds } = props
+  const { id, config, onSettingChange, useMapWidgetIds, label: widgetLabel } = props
   const t = hooks.useTranslation(defaultMessages)
   const tokens = useTokens()
 
@@ -87,6 +91,40 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
       setReadState('failed')
     }
   }, [urlText, config, id, onSettingChange])
+
+  // Trace results as data: the two output data sources exist only while the switch is on.
+  const resultOutputDataSources = (): any[] => {
+    const field = (name: string, alias: string, type: any, esriType: any): any => ({ jimuName: name, name, alias, type, esriType })
+    const base = String(widgetLabel || 'Trace Network')
+    return RESULT_KINDS.map((kind: ResultKind) => {
+      const dsId = outputDataSourceId(id, kind)
+      const label = `${base} (${kind === 'line' ? t('dataPipes') : t('dataValves')})`
+      return {
+        id: dsId,
+        type: DataSourceTypes.FeatureLayer,
+        label,
+        originDataSources: [],
+        isOutputFromWidget: true,
+        isDataInDataSourceInstance: false,
+        geometryType: esriGeometryType(kind),
+        layerId: dsId + '__layer',
+        schema: {
+          label,
+          idField: FIELD_OBJECTID,
+          fields: {
+            [FIELD_OBJECTID]: field(FIELD_OBJECTID, 'ObjectID', JimuFieldType.Number, EsriFieldType.OID),
+            [FIELD_NAME]: field(FIELD_NAME, t('fieldName'), JimuFieldType.String, EsriFieldType.String),
+            [FIELD_RESULT]: field(FIELD_RESULT, t('fieldResult'), JimuFieldType.String, EsriFieldType.String),
+            [FIELD_TRACE]: field(FIELD_TRACE, t('fieldTrace'), JimuFieldType.String, EsriFieldType.String),
+            [FIELD_CODE]: field(FIELD_CODE, t('fieldCode'), JimuFieldType.String, EsriFieldType.String)
+          }
+        }
+      }
+    })
+  }
+  const setResultsAsData = (on: boolean): void => {
+    onSettingChange({ id, config: (config as any).set('publishResultsAsData', on) }, on ? resultOutputDataSources() : [])
+  }
 
   const hint = (text: string, color?: string): React.ReactElement => (
     <p style={{ margin: '4px 0 0 0', fontSize: '12px', lineHeight: 1.45, color: color || tokens.textSecondary }}>{text}</p>
@@ -210,6 +248,14 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
         {switchRow('enableConnected', t('enableConnected'))}
         {switchRow('enableCopy', t('enableCopy'))}
         {switchRow('showHelp', t('showHelp'))}
+        <SettingRow label={t('resultsAsData')}>
+          <Switch
+            checked={resultsAsDataEnabled(config)}
+            aria-label={t('resultsAsData')}
+            onChange={(e: any) => { setResultsAsData(!!e.target.checked) }}
+          />
+        </SettingRow>
+        <SettingRow flow="wrap">{hint(t('resultsAsDataHint'))}</SettingRow>
         {switchRow('telemetry', t('telemetry'))}
         <SettingRow flow="wrap">{hint(t('telemetryHint'))}</SettingRow>
       </SettingSection>

@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Para \"{name}\", las válvulas rojas en el mapa son las que se cierran y las tuberías naranja pierden agua.",
         helpResult2: "Haga clic en una válvula en la lista para ampliar el mapa.",
         helpResultCopy: "Prensa \"{copy}\"para pegar la lista de válvulas en un correo electrónico o una orden de trabajo.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Prensa \"{clear}\"para quitar los colores del mapa.",
         helpResultConditional: "Una nota amarilla en un resultado significa que la herramienta encontró algo para doble cheque, como una edición que no ha sido validada.",
         helpTroubleTitle: "Si algo sale mal",

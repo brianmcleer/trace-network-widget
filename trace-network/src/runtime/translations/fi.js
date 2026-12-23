@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "\"{name}Kartalla olevat punaiset venttiilit suljetaan ja oranssit putket menettävät vettä.",
         helpResult2: "Napsauta listan venttiiliä zoomataksesi karttaa.",
         helpResultCopy: "Paina \"{copy}\" liittää venttiililista sähköpostiin tai työtilaus.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Paina \"{clear}\" ottaa värit pois kartalta.",
         helpResultConditional: "Keltainen huomautus tulos tarkoittaa työkalu löysi jotain kaksinkertaista tarkistaa, kuten muokkaus, jota ei ole validoitu.",
         helpTroubleTitle: "Jos jokin menee pieleen",

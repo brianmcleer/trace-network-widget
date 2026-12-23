@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Τύποι ιχνών: Συνδεδεμένοι και συνδεδεμένοι με βαλβίδες",
         enableCopy: "Αντιγραφή κουμπιού λίστας",
         showHelp: "Κουμπί βοήθειας και μύτη πρώτης εκτέλεσης",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Όνομα",
+        fieldResult: "Αποτέλεσμα",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Αποστολή ανώνυμων αριθμών χρήσης",
         telemetryHint: "Μετρήσεις και λάθη μόνο, σε ένα τραπέζι σε αυτή την πύλη αν κάποιος είναι στημένος. Δες το README."
       })

@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Typy śledzenia: Podłączane do zaworów",
         enableCopy: "Przycisk Kopiuj listę",
         showHelp: "Przycisk pomocy i pierwsza wskazówka",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nazwa",
+        fieldResult: "Wynik",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Wyślij anonimowe liczby użytkowników",
         telemetryHint: "Liczy i błędy tylko, do tabeli w tym portalu, jeśli jeden jest ustawiony. Zobacz README."
       })

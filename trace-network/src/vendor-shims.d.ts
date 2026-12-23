@@ -36,3 +36,10 @@ declare module 'calcite-components' {
     const mod: any
     export default mod
 }
+
+// Field type enums used by the settings panel to describe the output data sources
+// (Trace results as data). The master shim does not list them.
+declare module 'jimu-core' {
+    export const JimuFieldType: any
+    export const EsriFieldType: any
+}

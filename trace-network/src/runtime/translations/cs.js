@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Pro \"{name}\", červené ventily na mapě jsou ty, které se zavírají a oranžové trubky ztrácejí vodu.",
         helpResult2: "Klikněte na ventil v seznamu přiblížit mapu k němu.",
         helpResultCopy: "Stiskněte \"{copy}\"vložit seznam ventilů do e-mailu nebo pracovní objednávky.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Stiskněte \"{clear}\"aby odstranili barvy z mapy.",
         helpResultConditional: "Žlutá poznámka ve výsledku znamená, že nástroj našel něco k dvojité kontrole, jako je úprava, která nebyla validována.",
         helpTroubleTitle: "Pokud se něco pokazí",

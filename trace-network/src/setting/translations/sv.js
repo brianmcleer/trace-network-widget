@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Spårtyper: Anslutna och anslutna till ventiler",
         enableCopy: "Copy list knapp",
         showHelp: "Hjälp knappen och first-run tip",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Namn",
+        fieldResult: "Resultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Skicka anonym användning räknas",
         telemetryHint: "Räknar och fel endast till en tabell i denna portal om en är inställd. Se README."
       })

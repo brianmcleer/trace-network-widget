@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Trace 유형 : 연결 및 밸브 연결",
         enableCopy: "복사 목록 버튼",
         showHelp: "도움말 버튼 및 첫 번째 실행 팁",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "이름",
+        fieldResult: "결과",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "익명 사용 수를 전송",
         telemetryHint: "계산 및 오류 만,이 포털에서 테이블에 하나 설정하면. README를 참조하십시오."
       })

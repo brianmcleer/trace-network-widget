@@ -121,6 +121,7 @@ export default {
   helpResultIsolation: 'For "{name}", the red valves on the map are the ones to close and the orange pipes lose water.',
   helpResult2: 'Click a valve in the list to zoom the map to it.',
   helpResultCopy: 'Press "{copy}" to paste the valve list into an email or a work order.',
+  helpResultData: 'If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. "{clear}" empties it.',
   helpResult3: 'Press "{clear}" to take the colors off the map.',
   helpResultConditional: 'A yellow note in a result means the tool found something to double check, such as an edit that has not been validated.',
 

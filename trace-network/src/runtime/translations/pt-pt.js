@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Pelo \"{name}\", as válvulas vermelhas no mapa são as que fecham e os tubos laranja perdem água.",
         helpResult2: "Clique em uma válvula na lista para ampliar o mapa para ele.",
         helpResultCopy: "Pressione \"{copy}\" para colar a lista de válvulas em um e-mail ou uma ordem de trabalho.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Pressione \"{clear}\" para tirar as cores do mapa.",
         helpResultConditional: "Uma nota amarela num resultado significa que a ferramenta encontrou algo para dupla verificação, como uma edição que não foi validada.",
         helpTroubleTitle: "Se algo correr mal",

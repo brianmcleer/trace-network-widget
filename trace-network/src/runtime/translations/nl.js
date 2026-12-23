@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Voor \"{name}\", de rode kleppen op de kaart zijn degenen die moeten sluiten en de oranje pijpen verliezen water.",
         helpResult2: "Klik op een klep in de lijst om de kaart erin te zoomen.",
         helpResultCopy: "Pers \"{copy}\" om de kleplijst in een e-mail of werkorder te plakken.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Pers \"{clear}\" om de kleuren van de kaart te halen.",
         helpResultConditional: "Een gele noot in een resultaat betekent dat de tool iets vond om te dubbelchecken, zoals een bewerking die niet is gevalideerd.",
         helpTroubleTitle: "Als er iets misgaat",

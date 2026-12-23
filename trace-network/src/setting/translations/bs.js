@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Vrste praćenja: Spojeno i Spojeno do ventila",
         enableCopy: "Dugme Kopiraj listu",
         showHelp: "Dugme za pomoć i savjet pri prvom pokretanju",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Naziv",
+        fieldResult: "Rezultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Šalji anonimne brojeve korištenja",
         telemetryHint: "Samo brojevi i greške, u tabelu na ovom portalu ako je postavljena. Pogledajte README."
       })

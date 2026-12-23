@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Untuk...{name}\", Katup merah pada peta adalah orang-orang untuk menutup dan pipa oranye kehilangan air.",
         helpResult2: "Klik katup dalam daftar untuk memperbesar peta.",
         helpResultCopy: "Tekan \"{copy}\"untuk menempelkan daftar katup ke dalam email atau perintah kerja.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Tekan \"{clear}\"Untuk mengambil warna dari peta.",
         helpResultConditional: "Sebuah catatan kuning pada hasilnya berarti alat tersebut menemukan sesuatu untuk memeriksa ulang, seperti penyuntingan yang belum divalidasi.",
         helpTroubleTitle: "Jika ada yang tidak beres",

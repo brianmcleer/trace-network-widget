@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "为: \"{name}\",地图上的红色阀门是关闭的阀门,橙色管失去水.",
         helpResult2: "单击列表中的阀门将地图放大到它.",
         helpResultCopy: "新闻 \"{copy}\" 将阀门列表粘贴在电子邮件或工作订单中。",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "新闻 \"{clear}\" 取下地图上的颜色。",
         helpResultConditional: "一个结果中的黄色音符,意味着工具找到一个可以重复检查的东西,如一个未经验证的编辑.",
         helpTroubleTitle: "如果出了问题",

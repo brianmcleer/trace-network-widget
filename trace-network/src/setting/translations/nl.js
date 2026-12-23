@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Trace types: Aangesloten en aangesloten tot kleppen",
         enableCopy: "Lijstknop kopiëren",
         showHelp: "Hulpknop en eerste-run tip",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Naam",
+        fieldResult: "Resultaat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Aantal anonieme gebruiksgegevens versturen",
         telemetryHint: "Telt en fouten alleen, om een tabel in dit portaal als er een is ingesteld. Zie de README."
       })

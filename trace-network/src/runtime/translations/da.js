@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "For \"{name}\", de røde ventiler på kortet er dem at lukke og orange rør mister vand.",
         helpResult2: "Klik på en ventil i listen for at zoome kortet til det.",
         helpResultCopy: "Tryk \"{copy}\"at indsætte ventillisten i en e-mail eller en arbejdsordre.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Tryk \"{clear}\"at fjerne farverne fra kortet.",
         helpResultConditional: "En gul note i et resultat betyder, at værktøjet fundet noget at dobbelttjekke, såsom en redigering, der ikke er valideret.",
         helpTroubleTitle: "Hvis noget går galt",

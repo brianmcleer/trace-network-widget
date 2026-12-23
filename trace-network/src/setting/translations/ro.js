@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Tipuri de urmărire: Conectat și conectat la supape",
         enableCopy: "Copiază butonul listei",
         showHelp: "Buton de ajutor și vârful de prim-run",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nume",
+        fieldResult: "Rezultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Trimite numere anonime de utilizare",
         telemetryHint: "Numără și erori numai, la o masă în acest portal, dacă unul este înființat. Vezi README."
       })

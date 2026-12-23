@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Tipovi tragova: Spojeni i spojeni na ventile",
         enableCopy: "Копирај дугме листе@ info: whatsthis",
         showHelp: "Dugme za pomoć i prvi vrh",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Naziv",
+        fieldResult: "Rezultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Pošalji anonimne brojeve upotrebe",
         telemetryHint: "Samo brojke i greške, do stola u ovom portalu ako je neko postavljen. Pogledajte README."
       })

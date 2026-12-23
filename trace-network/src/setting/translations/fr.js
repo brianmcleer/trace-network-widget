@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Types de traces: connecté et connecté jusqu'aux vannes",
         enableCopy: "Copier le bouton de liste",
         showHelp: "Bouton d'aide et pointe de première sortie",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nom",
+        fieldResult: "Résultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Envoyer des comptes anonymes d'utilisation",
         telemetryHint: "Compte et erreurs seulement, à une table dans ce portail si on est configuré. Voir le README."
       })

@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Tipos de rastro: Conectados y conectados a válvulas",
         enableCopy: "Copie la lista",
         showHelp: "Botón de ayuda y punta de primera ejecución",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nombre",
+        fieldResult: "Resultado",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Enviar cuenta de uso anónimo",
         telemetryHint: "Cuenta y errores solamente, a una tabla en este portal si se establece uno. Vea el README."
       })

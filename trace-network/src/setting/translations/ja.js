@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "トレースのタイプ: 接続され、弁まで接続される",
         enableCopy: "コピーリストボタン",
         showHelp: "ヘルプボタンと初回起動チップ",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "名前",
+        fieldResult: "結果",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "匿名利用回数の送信",
         telemetryHint: "カウントとエラーのみ、このポータルのテーブルに1つを設定している場合。 README を参照してください。"
       })

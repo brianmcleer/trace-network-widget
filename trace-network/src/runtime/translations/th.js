@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "สําหรับ{name}\"วาล์วสีแดงในแผนที่เป็นอันที่จะปิด และท่อสีส้มสูญเสียน้ํา",
         helpResult2: "คลิกวาล์วในรายการเพื่อขยายแผนที่",
         helpResultCopy: "กด \"{copy}\"วางรายการวาล์วลงในอีเมลหรือลําดับการทํางาน",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "กด \"{clear}\"เพื่อแยกสีออกจากแผนที่",
         helpResultConditional: "โน้ตสีเหลืองในผลลัพธ์ หมายถึงเครื่องมือที่พบบางอย่างที่จะตรวจสอบสองครั้ง เช่น การแก้ไขที่ยังไม่ได้รับการตรวจสอบ",
         helpTroubleTitle: "ถ้ามีอะไรผิดพลาด",

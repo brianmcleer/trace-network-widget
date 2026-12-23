@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "お問い合わせ{name}\"、地図上の赤いバルブは、閉じるものであり、オレンジパイプは水を失う。",
         helpResult2: "リストのバルブをクリックしてマップをズームします。",
         helpResultCopy: "プレス \"{copy}\" バルブリストを電子メールや作業注文に貼り付けます。",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "プレス \"{clear}「地図から色を取り出す」",
         helpResultConditional: "その結果、黄色のメモは、検証されていない編集など、ツールが二重チェックに何かを見つけたことを意味します。",
         helpTroubleTitle: "何かが間違っている場合",

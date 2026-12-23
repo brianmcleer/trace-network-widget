@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Για \"{name}\" οι κόκκινες βαλβίδες στο χάρτη είναι αυτές που πρέπει να κλείσουν και οι πορτοκαλί σωλήνες χάνουν νερό.",
         helpResult2: "Κάντε κλικ σε μια βαλβίδα στη λίστα για να ζουμάρετε το χάρτη σε αυτό.",
         helpResultCopy: "Τύπος \"{copy}\" να επικολλήσετε τη λίστα βαλβίδων σε ένα email ή μια εντολή εργασίας.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Τύπος \"{clear}\" να πάρει τα χρώματα από το χάρτη.",
         helpResultConditional: "Μια κίτρινη σημείωση σε ένα αποτέλεσμα σημαίνει ότι το εργαλείο βρήκε κάτι για διπλό έλεγχο, όπως μια επεξεργασία που δεν έχει επικυρωθεί.",
         helpTroubleTitle: "Αν κάτι πάει στραβά",

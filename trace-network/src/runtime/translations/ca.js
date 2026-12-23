@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Per \"{name}\", les vàlvules vermelles del mapa són les que es tanquen i les canonades de taronja que perden aigua.",
         helpResult2: "Cliqueu una vàlvula a la llista per ampliar el mapa.",
         helpResultCopy: "Prem \"{copy}\" per enganxar la vàlvula en un correu o un ordre de treball.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Prem \"{clear}\"per treure els colors del mapa.",
         helpResultConditional: "Una nota groga en un resultat vol dir que l' eina ha trobat alguna cosa per fer doble comprovació, com una edició que no s' ha validat.",
         helpTroubleTitle: "Si alguna cosa va malament",

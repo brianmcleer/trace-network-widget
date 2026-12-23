@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "עבור \"{name}\"השסתום האדום על המפה הם אלה שקרובים והצנרת הכתום מאבד מים.",
         helpResult2: "לחץ על שסתום ברשימה כדי להעביר את המפה אליו.",
         helpResultCopy: "לחץ »{copy}\"לעבור את רשימת השסתום לדואר אלקטרוני או צו עבודה.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "לחץ »{clear}\"לקחת את הצבעים מהמפה.",
         helpResultConditional: "הערה צהובה כתוצאה מכך, הכלי מצא משהו לבדיקה כפולה, כגון עריכה שלא אושרה.",
         helpTroubleTitle: "אם משהו משתבש",

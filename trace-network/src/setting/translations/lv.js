@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Mikroshēmu tipi: Savienoti un savienoti ar vārstiem",
         enableCopy: "Kopēt saraksta pogu",
         showHelp: "Palīdzības poga un pirmās kārtas uzgalis",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nosaukums",
+        fieldResult: "Rezultāts",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Sūtīt anonīmus lietošanas skaitļus",
         telemetryHint: "Skaita un kļūdas tikai, uz tabulu šajā portālā, ja kāds ir izveidots. Skat. LASĪTĀJU."
       })

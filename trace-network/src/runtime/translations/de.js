@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Denn:{name}Die roten Ventile auf der Karte sind diejenigen, die geschlossen werden müssen, und die orangefarbenen Rohre verlieren Wasser.",
         helpResult2: "Klicken Sie auf ein Ventil in der Liste, um die Karte darauf zu zoomen.",
         helpResultCopy: "Presse{copy}\" um die Ventilliste in eine E-Mail oder einen Arbeitsauftrag einzufügen.\"",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Presse{clear}um die Farben von der Karte zu nehmen.",
         helpResultConditional: "Eine gelbe Note in einem Ergebnis bedeutet, dass das Tool etwas gefunden hat, das überprüft werden muss, z. B. eine Bearbeitung, die nicht validiert wurde.",
         helpTroubleTitle: "Wenn etwas schief geht",

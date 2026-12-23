@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Для \"{name}\", червоні клапани на карті є тими, щоб закрити і помаранчеві труби втрачають воду.",
         helpResult2: "Клацніть клапан в списку, щоб збільшити карту до нього.",
         helpResultCopy: "Прес-центр{copy}\" вставити список клапанів в електронний лист або порядок роботи.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Прес-центр{clear}\" знімати кольори з карти.",
         helpResultConditional: "Жовта замітка в результаті означає, що інструмент знайшов щось на подвійну перевірку, такі як редагування, яка не була перевірена.",
         helpTroubleTitle: "Якщо щось йде неправильно",

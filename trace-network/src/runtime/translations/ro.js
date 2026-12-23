@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Pentru \"{name}\", valvele roşii de pe hartă sunt cele care se închid şi conductele portocalii pierd apă.",
         helpResult2: "Faceţi clic pe o valvă din listă pentru a mări harta la ea.",
         helpResultCopy: "Apăsați \"{copy}\" pentru a lipi lista valvei într-un e-mail sau un ordin de lucru.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Apăsați \"{clear}\"să ia culorile de pe hartă.",
         helpResultConditional: "O notă galbenă într-un rezultat înseamnă instrumentul găsit ceva pentru a verifica dublu, cum ar fi o editare care nu a fost validat.",
         helpTroubleTitle: "Dacă ceva nu merge bine",

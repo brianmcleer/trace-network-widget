@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "För \"{name}De röda ventilerna på kartan är de som stängs och de orange rören förlorar vatten.",
         helpResult2: "Klicka på en ventil i listan för att zooma kartan till den.",
         helpResultCopy: "Tryck \"{copy}\"Att klistra in ventillistan i ett e-postmeddelande eller en arbetsorder.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Tryck \"{clear}\"Att ta färgerna från kartan.",
         helpResultConditional: "En gul anteckning på ett resultat innebär att verktyget hittade något för att dubbelkolla, till exempel en redigering som inte har validerats.",
         helpTroubleTitle: "Om något går fel",

@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Spor typer: Forbundet og forbundet op til ventiler",
         enableCopy: "Kopiér liste- knap",
         showHelp: "Hjælp knap og first-run tip",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Navn",
+        fieldResult: "Resultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Send anonyme brugertællinger",
         telemetryHint: "Tæller og fejl kun, til en tabel i denne portal, hvis man er oprettet. Se README."
       })

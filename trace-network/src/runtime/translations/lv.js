@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Par \"{name}\", sarkanie vārsti kartē ir tie, lai aizvērtu un apelsīnu caurules zaudēt ūdeni.",
         helpResult2: "Noklikšķiniet uz vārsta sarakstā, lai tuvinātu karti uz to.",
         helpResultCopy: "Nospiediet \"{copy}\", lai ielīmētu vārsta sarakstu e-pastā vai darba kārtībā.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Nospiediet \"{clear}\"noņemiet krāsas no kartes.",
         helpResultConditional: "Dzeltena piezīme rezultātā nozīmē, ka instruments atrast kaut ko dubultu pārbaudi, piemēram, rediģēšana, kas nav apstiprināts.",
         helpTroubleTitle: "Ja kaut kas noiet greizi",

@@ -59,6 +59,7 @@ trace-network/
 │   ├── load-ts.cjs
 │   ├── trace.test.cjs
 │   ├── help.test.cjs
+│   ├── resultRecords.test.cjs
 │   ├── standards.test.cjs
 │   └── preserved-files.json
 └── src/
@@ -70,6 +71,7 @@ trace-network/
     ├── runtime/
     │   ├── widget.tsx
     │   ├── trace.ts               <- trace request and shutoff logic, no SDK imports
+    │   ├── resultRecords.ts       <- trace results as data: what each record holds
     │   ├── helpSections.ts
     │   ├── theme.ts               <- shared master copy
     │   ├── components/
@@ -114,6 +116,7 @@ If you clone the repository instead of using the zip, delete those two files bef
 | Other point layers | Fittings and the like. Only used to count results. |
 | Name field | The field shown in the valve list, usually an asset ID. |
 | Tools | Turn each trace, the Copy list button, the help guide and telemetry on or off. |
+| Trace results as data | Off by default. Adds two data sources to the app, the pipes and the valves from the last trace, for tables, lists, charts and data actions. |
 
 ## How "Valves to close" works
 
@@ -155,6 +158,25 @@ from layer lists. Nothing is written to the service.
 | Red point | Valve to close |
 | Purple point | Valve found (Connected traces) |
 
+## Trace results as data
+
+Off by default. With **Trace results as data** on in the settings, the widget also
+publishes the last trace as two Experience Builder output data sources:
+
+| Data source | Holds |
+|---|---|
+| Trace Network (pipes) | The pipes the trace found, as lines |
+| Trace Network (valves) | The valves the trace found, as points |
+
+Each record has `AssetName`, `Result` (Out of water, Connected, Valve to close, Valve),
+`TraceType` and `ResultCode` (`dry`, `connected`, `close`, `valve`; the same in every language,
+so use it for filters). Point a Table, List or Chart at them like any other layer. Data actions
+work too, for example exporting the valve list or sending the out of water pipes to a widget
+that builds a mailing list.
+
+The data is replaced on every trace and emptied by **Clear results**. After turning the
+setting on, save the app so the data sources exist.
+
 ## Tests
 
 From the widget folder, with Experience Builder's `node_modules` installed:
@@ -167,6 +189,7 @@ The tests are in the GitHub repo only, not in the release zip. Clone the repo to
 
 `trace.test.cjs` runs the shutoff logic against a small looped network.
 `help.test.cjs` checks the help guide under every feature combination.
+`resultRecords.test.cjs` checks the records published as data.
 `standards.test.cjs` checks versions, compiler settings and that the shared
 files are unchanged.
 

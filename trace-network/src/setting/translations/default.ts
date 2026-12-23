@@ -29,6 +29,14 @@ export default {
   enableConnected: 'Trace types: Connected and Connected up to valves',
   enableCopy: 'Copy list button',
   showHelp: 'Help button and first-run tip',
+  resultsAsData: 'Trace results as data',
+  resultsAsDataHint: 'Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.',
+  dataPipes: 'pipes',
+  dataValves: 'valves',
+  fieldName: 'Name',
+  fieldResult: 'Result',
+  fieldTrace: 'Trace type',
+  fieldCode: 'Result code',
   telemetry: 'Send anonymous usage counts',
   telemetryHint: 'Counts and errors only, to a table in this portal if one is set up. See the README.'
 }

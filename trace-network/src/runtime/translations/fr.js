@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Pour \"{name}\", les vannes rouges sur la carte sont celles à fermer et les tuyaux orange perdent de l'eau.",
         helpResult2: "Cliquez sur une vanne dans la liste pour agrandir la carte.",
         helpResultCopy: "Appuyez sur \"{copy}\" pour coller la liste des vannes dans un email ou un ordre de travail.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Appuyez sur \"{clear}\"pour enlever les couleurs de la carte.",
         helpResultConditional: "Une note jaune dans un résultat signifie que l'outil a trouvé quelque chose à vérifier, comme une modification qui n'a pas été validée.",
         helpTroubleTitle: "Si quelque chose tourne mal",

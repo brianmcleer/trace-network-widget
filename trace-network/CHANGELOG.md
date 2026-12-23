@@ -2,6 +2,15 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.2.0 (2026-12-23)
+
+- Added: Trace results as data, off by default. Turn on "Trace results as data" in the widget settings and the app gets two data sources, one for the pipes and one for the valves from the last trace. A Table, List or Chart can show them, and data actions such as export work on them. Each record has the asset name, the result (Out of water, Connected, Valve to close, Valve), the trace type and a result code that stays the same in every language.
+- The data is replaced on every trace and emptied by "Clear results" and when the map changes. The map layers are drawn as before.
+- Apps with the setting off are unchanged: no data sources are added and nothing is published.
+- Help guide: one new line under "Reading the result", shown only when the setting is on.
+- Tests: `resultRecords.test.cjs` added (11 tests).
+- Seen in a running app (EB 1.22, Chrome): the switch in settings added both data sources, other setting changes kept them, and the widget started them empty. Not yet seen with a real trace: the test app had no trace network service set.
+
 ## 1.1.1 (2026-12-04)
 
 Esri check for Experience Builder 1.22 (ArcGIS Maps SDK for JavaScript 5.2.0, Calcite 5.2.0).

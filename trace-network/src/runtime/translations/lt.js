@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Už \"{name}\", raudonieji vožtuvai žemėlapyje yra tie, kurie uždaryti ir apelsinų vamzdžiai prarasti vandenį.",
         helpResult2: "Spustelėkite vožtuvą sąraše, norėdami padidinti žemėlapį į jį.",
         helpResultCopy: "Paspauskite \"{copy}\"Įdėti vožtuvų sąrašą į elektroninio pašto ar darbo tvarka.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Paspauskite \"{clear}\"nuimkite spalvas nuo žemėlapio.",
         helpResultConditional: "Geltona pastaba rezultate reiškia, kad įrankis rado ką nors dvigubo patikrinti, pavyzdžiui, redagavimo, kuris nebuvo patvirtintas.",
         helpTroubleTitle: "Jei kas nors negerai",

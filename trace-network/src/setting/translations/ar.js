@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "أنواع المسارات: متصلة ومتصلة بالصمامات",
         enableCopy: "زر قائمة النسخ",
         showHelp: "زر المساعدة وبقشيش أول",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "اسم",
+        fieldResult: "النتيجة",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "إرسال أرقام الاستخدامات المجهولة",
         telemetryHint: "العدّات والأخطاء فقط، إلى طاولة في هذه البوابة إذا أُنشئت واحدة. شاهدْ README."
       })

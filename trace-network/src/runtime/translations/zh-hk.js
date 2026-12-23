@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "因 \"{name}\",地圖上的紅門是關閉的,橙色管子失去水.",
         helpResult2: "點擊清單中的阀門來放大地圖 。",
         helpResultCopy: "按: \"{copy}以貼入電子郵件或工作單。",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "按: \"{clear}取下地圖上的顏色",
         helpResultConditional: "結果中的黃色便條表示工具找到要加倍檢查的東西, 例如未驗證的編輯 。",
         helpTroubleTitle: "如果出了事",

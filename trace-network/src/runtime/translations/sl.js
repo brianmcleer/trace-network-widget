@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Za \"{name}\", rdeči ventili na zemljevidu so tisti, ki zaprejo in oranžne cevi izgubijo vodo.",
         helpResult2: "Kliknite ventil na seznamu, da povečate zemljevid.",
         helpResultCopy: "Pritisni \"{copy}\"da se seznam ventilov prilepi v e-pošto ali delovni nalog.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Pritisni \"{clear}\"da odstranim barve z zemljevida.",
         helpResultConditional: "Rumena nota v rezultatu pomeni orodje našli nekaj za dvojno preverjanje, kot je urejanje, ki ni bila potrjena.",
         helpTroubleTitle: "Če gre kaj narobe",

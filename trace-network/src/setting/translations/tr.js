@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Trace türleri: Bağlanmış ve valflere Bağlanmış",
         enableCopy: "Kopya listesi düğmesine",
         showHelp: "Yardım butonuna ve ilk işletilen ipucu",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Adı",
+        fieldResult: "Sonuç",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Anonim kullanım sayıları gönder",
         telemetryHint: "Sayılar ve hatalar sadece, bu portalda bir masaya, eğer biri ayarlandığında. DME'yi görün."
       })

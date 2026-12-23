@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "За \"{name}\" червените клапи на картата са тези, които затварят и оранжевите тръби губят вода.",
         helpResult2: "Щракнете върху клапа в списъка, за да увеличите картата към нея.",
         helpResultCopy: "Натиснете \"{copy}\" да поставите списъка с клапи в имейл или работна поръчка.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Натиснете \"{clear}\"да махне цветовете от картата.",
         helpResultConditional: "В резултат на това жълтата бележка означава, че инструментът е намерил нещо, което да провери двойно, като например редактиране, което не е било валидирано.",
         helpTroubleTitle: "Ако нещо се обърка",

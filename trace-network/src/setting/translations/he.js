@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "סוגי Trace: Connected and Connected to שסתום",
         enableCopy: "רשימת העתק",
         showHelp: "עזרה כפתור וטיפ ראשון",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "שם",
+        fieldResult: "תוצאה",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "שלח פרטי שימוש אנונימיים",
         telemetryHint: "ספירות וטעויות בלבד, בטבלה בפורטל זה אם מישהו מוגדר. ראו את ה-WANME"
       })

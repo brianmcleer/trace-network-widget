@@ -1,4 +1,4 @@
-// VERSION: 1.1.1 Esri check: cancellable requests, popups, keyboard tabs - 2026-12-04
+// VERSION: 1.2.0 Trace results as data (off by default) - 2026-12-23
 /**
  * Trace Network widget runtime.
  *
@@ -20,7 +20,7 @@
  * work: reading the layers once, map clicks, drawing flags and results as client-side feature
  * layers, and the panel.
  */
-import { React, hooks, type AllWidgetProps } from 'jimu-core'
+import { React, hooks, type AllWidgetProps, DataSourceManager, DataSourceStatus } from 'jimu-core'
 import { JimuMapViewComponent, type JimuMapView, loadArcGISJSAPIModules } from 'jimu-arcgis'
 import { Button } from 'jimu-ui'
 import { CalciteIcon } from 'calcite-components'
@@ -38,6 +38,7 @@ import {
   traceUrl, layerUrl, cleanServiceUrl, isServiceUrl, normId, parseIdList, isAbortError, chooseLabelField,
   type RunTrace, type TraceStart, type LineShape, type PointShape, type TraceKind
 } from './trace'
+import { resultsAsDataEnabled, outputDataSourceId, sdkGeometryType, buildResultRows, RESULT_KINDS } from './resultRecords'
 
 const { useState, useEffect, useCallback, useRef, useMemo } = React
 
@@ -127,7 +128,8 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
       enableShutoff: pick('enableShutoff') !== false,
       enableConnected: pick('enableConnected') !== false,
       enableCopy: pick('enableCopy') !== false,
-      showHelp: pick('showHelp') !== false
+      showHelp: pick('showHelp') !== false,
+      resultsAsData: resultsAsDataEnabled(c)
     }
   }, [props.config])
 
@@ -172,6 +174,8 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
   const flagLayerRef = useRef<any>(null)
   const clickRef = useRef<any>(null)
   const beaconRef = useRef<BeaconHandle | null>(null)
+  // Set further down; the view-change handler above it calls through this.
+  const publishRef = useRef<(list: TraceResult[]) => Promise<void>>(async () => {})
   const comboRef = useRef<any>(null)
   // The click handler is attached once per pick, so it reads the live lists from here.
   const liveRef = useRef<{ starts: Flag[], barriers: Flag[] }>({ starts, barriers })
@@ -287,6 +291,7 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     removeResultLayers()
     removeFlagLayer()
     setResults([])
+    void publishRef.current([])
     setStarts([])
     setBarriers([])
     jmvRef.current = jmv || null
@@ -463,6 +468,47 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
 
   useEffect(() => { void drawFlags(starts, barriers) }, [starts, barriers])
 
+  /**
+   * Results as data (off unless turned on in settings): hands the last trace to the widget's
+   * two output data sources so a Table, List or Chart can show it and data actions can use it.
+   * An empty list empties them. The map layers above are separate and are not touched.
+   */
+  const publishRunRef = useRef(0)
+  const publishResults = useCallback(async (list: TraceResult[]): Promise<void> => {
+    if (!cfg.resultsAsData) return
+    const run = ++publishRunRef.current
+    const rows = buildResultRows(list, {
+      role: { dry: t('legendDry'), connected: t('legendConnected'), close: t('legendClose'), valve: t('legendValve') },
+      kind: { isolation: t('typeIsolation'), connected: t('typeConnected'), connectedValves: t('typeConnectedValves') }
+    })
+    const dsm = DataSourceManager.getInstance()
+    for (const kind of RESULT_KINDS) {
+      try {
+        const dsId = outputDataSourceId(id, kind)
+        let ds: any = dsm.getDataSource(dsId)
+        if (!ds) ds = await dsm.createDataSource(dsId)
+        if (run !== publishRunRef.current) return
+        if (!ds || typeof ds.setSourceFeatures !== 'function') continue
+        let features: any[] = []
+        if (rows[kind].length) {
+          const mods = await loadMods()
+          if (run !== publishRunRef.current) return
+          features = rows[kind].map((row) => new mods.Graphic({ geometry: row.geometry, attributes: row.attributes }))
+        }
+        await ds.setSourceFeatures(features, { geometryType: sdkGeometryType(kind) })
+        ds.setStatus(DataSourceStatus.Unloaded)
+        ds.setCountStatus(DataSourceStatus.Unloaded)
+      } catch (e) {
+        // An app saved before the setting was turned on has no output data sources yet;
+        // opening the widget settings and saving the app creates them.
+        beaconRef.current?.error(e, 'results-data')
+      }
+    }
+  }, [cfg.resultsAsData, id, loadMods, t])
+  publishRef.current = publishResults
+  // Start with empty data so a table wired to it shows no rows, not a loading state.
+  useEffect(() => { void publishResults([]) }, [cfg.resultsAsData])
+
   /** Draws the results as two client-side feature layers (lines and points). */
   const drawResults = useCallback((mods: Mods, list: TraceResult[]): void => {
     const view = viewRef.current
@@ -602,9 +648,10 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
   const clearResults = useCallback((): void => {
     removeResultLayers()
     setResults([])
+    void publishResults([])
     setStatusMsg(t('statusCleared'))
     setTab('inputs')
-  }, [removeResultLayers, t])
+  }, [removeResultLayers, publishResults, t])
 
   // ---- Running ----
   const runTraces = useCallback(async (): Promise<void> => {
@@ -683,6 +730,7 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
 
       if (signal.aborted) return
       drawResults(mods, out)
+      void publishResults(out)
       setResults(out)
       setTab('results')
       setStatusMsg(t('statusDone'))
@@ -699,7 +747,7 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
       if (traceAbortRef.current === ctrl) traceAbortRef.current = null
       setBusy('')
     }
-  }, [activeKinds, starts, barriers, cfg, hasSource, loadMods, ensureData, drawResults, stopPicking, zoomTo, t])
+  }, [activeKinds, starts, barriers, cfg, hasSource, loadMods, ensureData, drawResults, publishResults, stopPicking, zoomTo, t])
 
   const copyList = useCallback(async (r: TraceResult): Promise<void> => {
     const heading = r.kind === 'isolation'
@@ -720,6 +768,7 @@ export default function Widget (props: AllWidgetProps<IMConfig>): React.ReactEle
     isolation: cfg.enableShutoff,
     connected: cfg.enableConnected,
     copy: cfg.enableCopy,
+    resultsAsData: cfg.resultsAsData,
     hasSource,
     labels: {
       types: t('traceTypes', { count: String(kinds.length) }).replace(/\s*\(.*\)$/, ''),

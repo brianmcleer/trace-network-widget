@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Tipus de traça: Connectat i connectat fins a vàlvules",
         enableCopy: "Copia el botó de llista",
         showHelp: "Botó d' ajuda i una propina de primer execució",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nom",
+        fieldResult: "Resultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Envia comptadors d' ús anònims",
         telemetryHint: "Només compta i errors, a una taula en aquest portal si n'hi ha un. Mireu el README."
       })

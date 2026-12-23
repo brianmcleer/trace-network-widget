@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Cho \"{name}\"Các van màu đỏ trên bản đồ là những cái để đóng và các ống màu cam mất nước.",
         helpResult2: "Nhấn vào một van trong danh sách để phóng to bản đồ.",
         helpResultCopy: "Nhấn \"{copy}\"để dán danh sách van vào email hoặc lệnh làm việc.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Nhấn \"{clear}\"để tẩy màu khỏi bản đồ.",
         helpResultConditional: "Một nốt vàng trong kết quả có nghĩa là công cụ tìm thấy một cái gì đó để tăng gấp đôi kiểm tra, chẳng hạn như một chỉnh sửa chưa được xác nhận.",
         helpTroubleTitle: "Nếu có chuyện gì",

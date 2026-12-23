@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Za \"{name}\", czerwone zawory na mapie są te do zamknięcia i pomarańczowe rury tracą wodę.",
         helpResult2: "Kliknij zawór na liście, aby powiększyć mapę.",
         helpResultCopy: "Naciśnij \"{copy}\"wkleić listę zaworów w email lub zlecenie pracy.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Naciśnij \"{clear}\"by usunąć kolory z mapy.",
         helpResultConditional: "Żółta notatka w wyniku oznacza, że narzędzie znalazło coś do podwójnej kontroli, np. edycja, która nie została potwierdzona.",
         helpTroubleTitle: "Jeśli coś pójdzie nie tak",

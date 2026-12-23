@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "\"를 위해{name}\",지도에 빨간 밸브는 닫히는 것이고 주황색 관은 물을 잃습니다.",
         helpResult2: "목록을 클릭하면 맵을 확대합니다.",
         helpResultCopy: "보도자료{copy}\"이메일 또는 작업 순서로 밸브 목록을 붙여 넣기.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "보도자료{clear}\"지도에서 색상을 가져 가라.",
         helpResultConditional: "결과에 노란색 메모는 도구가 검증되지 않은 편집과 같은 더블 체크에 무언가를 발견한다는 것을 의미합니다.",
         helpTroubleTitle: "뭔가 잘못되었는지",

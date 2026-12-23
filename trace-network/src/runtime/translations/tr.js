@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "For \"For For For \"{name}\", haritadaki kırmızı kapaklar yakın olanlar ve portakal boruları suyu kaybeder.",
         helpResult2: "Haritayı ona yaklaştırmak için listedeki bir valf tıklayın.",
         helpResultCopy: "Basın \"{copy}\" valf listesini bir e-postaya veya iş düzenine yapıştırmak.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Basın \"{clear}\"Renkleri haritadan çıkarmak için.",
         helpResultConditional: "Sonuç olarak sarı bir not, aracın çift kontrole bir şey bulduğu anlamına gelir, örneğin doğrulamadığı bir düzenleme gibi.",
         helpTroubleTitle: "Bir şey yanlış giderse",

@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Sest{name}Punased ventiilid kaardil on need, mis sulguvad ja oranžid torud kaotavad vett.",
         helpResult2: "Klõpsa nimekirja klapil, et kaarti suurendada.",
         helpResultCopy: "Vajuta{copy}\" kleepida klapiloend e-posti või töötellimusena.\"",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Vajuta{clear}\" et võtta värvid kaardilt maha.",
         helpResultConditional: "Tulemuses kollane noot tähendab, et tööriist leidis midagi topeltkontrollimiseks, näiteks redigeerimist, mida ei ole valideeritud.",
         helpTroubleTitle: "Kui midagi läheb valesti",

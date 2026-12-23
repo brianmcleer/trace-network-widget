@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "ประเภท: เชื่อมต่อและเชื่อมต่อกับวาล์ว",
         enableCopy: "คัดลอกปุ่มรายการ",
         showHelp: "ปุ่มช่วยเหลือและเคล็ดลับการทํางานครั้งแรก",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "ชื่อ",
+        fieldResult: "ผลลัพธ์",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "นับจํานวนการใช้ไม่ระบุชื่อ",
         telemetryHint: "การนับและความผิดพลาดเท่านั้น ที่โต๊ะในประตูมิตินี้ ถ้ามีการจัดตั้งขึ้น ดูหนังสือเรียน"
       })

@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "追蹤類型: 連接到阀門",
         enableCopy: "复制清單按鍵",
         showHelp: "說明按鈕與第一跑提示",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "名稱",
+        fieldResult: "結果",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "傳送匿名用法數量",
         telemetryHint: "只有數數和錯誤, 才會被建立到此入口的表格中 。 看那本書"
       })

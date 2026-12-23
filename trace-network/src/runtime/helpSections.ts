@@ -8,6 +8,8 @@ export interface HelpFeatures {
   isolation: boolean
   connected: boolean
   copy: boolean
+  /** Trace results as data is on in settings. */
+  resultsAsData?: boolean
   hasSource: boolean
   /* names exactly as the interface shows them */
   labels: HelpLabels
@@ -82,6 +84,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
       ...(f.isolation ? [t('helpResultIsolation', { name: L.isolation })] : []),
       t('helpResult2'),
       ...(f.copy ? [t('helpResultCopy', { copy: L.copy })] : []),
+      ...(f.resultsAsData ? [t('helpResultData', { clear: L.clear })] : []),
       t('helpResult3', { clear: L.clear }),
       t('helpResultConditional')
     ]

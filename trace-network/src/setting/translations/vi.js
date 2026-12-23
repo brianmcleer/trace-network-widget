@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Kiểu vết: đã kết nối và kết nối với van",
         enableCopy: "Chép nút danh sách",
         showHelp: "Nút Trợ giúp và mẹo chạy đầu",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Tên",
+        fieldResult: "Kết quả",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Gửi số đếm dùng vô danh",
         telemetryHint: "Đếm và sai chỉ, đến một bảng trong cánh cổng này nếu một trong những được thiết lập. Xem bản dịch ReadME."
       })

@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Traťové typy: Připojeno a připojeno k ventilům",
         enableCopy: "Zkopírovat tlačítko seznamu",
         showHelp: "Tlačítko Nápověda a tip pro první spuštění",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Jméno",
+        fieldResult: "Výsledek",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Odeslat anonymní počet využití",
         telemetryHint: "Počítá se pouze s chybami v tabulce v tomto portálu, pokud je nastaveno. Viz README."
       })

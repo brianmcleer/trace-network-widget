@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Per \"{name}\", le valvole rosse sulla mappa sono quelle da chiudere e i tubi arancio perdono acqua.",
         helpResult2: "Fare clic su una valvola nell'elenco per ingrandire la mappa.",
         helpResultCopy: "Stampa \"{copy}\" per incollare l'elenco delle valvole in un'email o un ordine di lavoro.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Stampa \"{clear}\" per togliere i colori dalla mappa.",
         helpResultConditional: "Una nota gialla di conseguenza significa che lo strumento ha trovato qualcosa per il doppio controllo, come una modifica che non è stata convalidata.",
         helpTroubleTitle: "Se qualcosa va male",

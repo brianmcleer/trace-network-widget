@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Sportyper: Koblet til og koblet til ventiler",
         enableCopy: "Kopier listeknapp",
         showHelp: "Hjelpeknapp og førstekjøringstips",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Navn",
+        fieldResult: "Resultat",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Send anonyme brukstal",
         telemetryHint: "Teller og feil bare til en tabell i denne portalen hvis en er satt opp. Se README."
       })

@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "من أجل{name}الصمامات الحمراء على الخريطة هي التي تغلق وأنبوب البرتقال يفقد الماء",
         helpResult2: "قم بلعق صمام في القائمة لتقسيم الخريطة إليها",
         helpResultCopy: "الصحافة{copy}\"لإعطاء قائمة الصمامات إلى البريد الإلكتروني أو أمر العمل.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "الصحافة{clear}لخلع الألوان من الخريطة",
         helpResultConditional: "Aصفر note in a result means the tool found something to double check, such as an edit that has not been validated.",
         helpTroubleTitle: "إذا حدث شيء خاطئ",

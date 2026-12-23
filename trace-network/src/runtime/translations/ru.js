@@ -106,6 +106,7 @@ System.register([], function (e) {
         helpResultIsolation: "Для \"{name}\", красные клапаны на карте закрываются, и оранжевые трубы теряют воду.",
         helpResult2: "Нажмите на клапан в списке, чтобы увеличить карту до него.",
         helpResultCopy: "Нажать.{copy}\"вставить список клапанов в электронное письмо или рабочий приказ.",
+        helpResultData: "If this app has a table or list for trace results, it fills with the pipes and valves from the last trace. \"{clear}\" empties it.",
         helpResult3: "Нажать.{clear}\"чтобы снять цвета с карты.",
         helpResultConditional: "Желтая заметка в результате означает, что инструмент нашел что-то для двойной проверки, например, редактирование, которое не было проверено.",
         helpTroubleTitle: "Если что-то пойдет не так",

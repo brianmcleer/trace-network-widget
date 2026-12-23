@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Nyomtípusok: szelepekhez csatlakoztatva és csatlakoztatva",
         enableCopy: "A lista másolásának gombja",
         showHelp: "Súgó gomb és első futás tipp",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Név",
+        fieldResult: "Eredmény",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Névtelen használati számok küldése",
         telemetryHint: "Számok és hibák csak, egy táblázat ebben a portálban, ha van egy. Lásd a Readme."
       })

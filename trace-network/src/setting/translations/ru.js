@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Типы следов: подключены и подключены к клапанам",
         enableCopy: "Кнопка списка копий",
         showHelp: "Кнопка помощи и первый запуск",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Имя",
+        fieldResult: "Результат",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Отправить анонимные подсчеты использования",
         telemetryHint: "Подсчеты и ошибки только для таблицы на этом портале, если она настроена. Смотрите чтение."
       })

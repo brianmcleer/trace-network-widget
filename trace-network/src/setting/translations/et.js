@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Jäljetüübid: ühendatud ja ühendatud klappidega",
         enableCopy: "Kopeeri nimekirja nupp",
         showHelp: "Abinupp ja esimese käigu otsik",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nimi",
+        fieldResult: "Tulemus",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Saada anonüümsed kasutusloendid",
         telemetryHint: "Loeb ja veab ainult selle portaali tabelisse, kui see on seadistatud. Vaata seda."
       })

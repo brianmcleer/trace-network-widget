@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Типи лотків: Підключення та підключення до клапанів",
         enableCopy: "Копіювати список кнопка",
         showHelp: "Допомогти гудзику і наконечнику",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Назва",
+        fieldResult: "Результат",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Відправити анонімне використання",
         telemetryHint: "Кількість і помилки тільки, до таблиці в цьому порталі, якщо це встановлено. Дивись резюме."
       })

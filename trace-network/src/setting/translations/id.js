@@ -30,6 +30,14 @@ System.register([], function (e) {
         enableConnected: "Tipe trace: Terhubung dan Terhubung ke katup",
         enableCopy: "Tombol daftar salinan",
         showHelp: "Tombol bantuan dan tip first-run",
+        resultsAsData: "Trace results as data",
+        resultsAsDataHint: "Adds two data sources to the app: the pipes and the valves from the last trace. Tables, lists, charts and data actions can then use them. Off by default.",
+        dataPipes: "pipes",
+        dataValves: "valves",
+        fieldName: "Nama",
+        fieldResult: "Hasil",
+        fieldTrace: "Trace type",
+        fieldCode: "Result code",
         telemetry: "Kirim jumlah penggunaan anonim",
         telemetryHint: "Menghitung dan hanya kesalahan, ke meja di portal ini jika salah satu diatur. Lihat README tersebut."
       })

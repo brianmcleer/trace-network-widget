@@ -23,6 +23,8 @@ export interface Config {
   enableCopy: boolean
   /** Show the help button and the first-run hint. */
   showHelp: boolean
+  /** true publishes the last trace as two output data sources (pipes, valves). Off unless set. */
+  publishResultsAsData?: boolean
   /** false turns usage telemetry off for this app (see src/shared/beacon.ts). */
   telemetry?: boolean
 }
